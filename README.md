@@ -18,6 +18,16 @@ Tradução de fãs de **Shinsetsu Samurai Spirits: Bushidou Retsuden** (SNK, Neo
 | Siglas HP, SP, EXP, STR, SPD, ATK, DEF, EVD e LCK | Mantidas de propósito |
 | Vozes | Em japonês, sem dublagem |
 
+## Onde funciona
+
+| Onde | Situação |
+|---|---|
+| Neo Geo CD | A beta 3 funcionou no console. A beta 4 ainda não foi testada nele |
+| Emuladores (RetroArch com NeoCD, MAME) | A beta 4 abre e roda |
+| **MiSTer FPGA** | **Não funciona por enquanto.** O jogo para com "ADDRESS ERROR" depois da primeira tela, tanto em `.chd` quanto em `.bin/.cue` |
+
+A causa do erro no MiSTer ainda não foi encontrada. Se você joga nele, [conte](../../issues/new/choose) se a versão em inglês 1.10, sem alterações, também para.
+
 ## O que já foi testado e o que não foi
 
 **No Neo Geo CD de verdade:** a beta 3, que tinha só a primeira campanha, abriu e rodou traduzida.
@@ -29,8 +39,6 @@ Tradução de fãs de **Shinsetsu Samurai Spirits: Bushidou Retsuden** (SNK, Neo
 - As duas campanhas jogadas do começo ao fim.
 - Lojas, batalhas da segunda campanha, chefes e telas finais.
 - A beta 4 no Neo Geo CD de verdade.
-
-**Problema conhecido:** no MiSTer FPGA, a beta 3 parou com "ADDRESS ERROR" depois da primeira tela. A causa ainda não foi encontrada. Se acontecer com você, conte também se a versão em inglês 1.10, sem alterações, abre.
 
 Por isso, salve com frequência e em mais de um espaço.
 
