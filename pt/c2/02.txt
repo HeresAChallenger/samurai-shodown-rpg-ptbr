@@ -1,0 +1,297 @@
+868 Não sei o que eu deveria ter previsto para mim!|Será que você adivinha o que vou perguntar?
+869 Achei que veria o senhor Gaira desta vez...|Mas acho que ele não está por aqui agora.
+870 Edo foi mesmo atacada por demônios?|Que tempos difíceis nós vivemos...
+871 Eu sabia... está vindo do norte!|Os Kyuuin estão fazendo algum tipo de magia!
+872 Os Kyuuin podem não dar conta desse demônio...|Acho que vão acabar destruindo a si mesmos...
+873 Malditos Kyuuin... metendo a Corte Imperial nisso... Bah.|Ah, isso me lembra...
+874 O herdeiro da casa Ayanokouji, ao norte, está muito doente...|E, desde então, eles se envolveram com os Kyuuin!|Ah, isso me lembra...
+875 Mas... o senhor Gaira sumiu de novo... Será que foi beber|no norte de Kyo...?
+876 O senhor Gaira é muito forte, por sua devoção a Buda.|Ele honra mesmo o legado do avô.
+877 Opa! Que bom que chegaram!|Querem saber dos adivinhos, não é? Escutem...
+878 Há duas escolas de adivinhação em Kyo: Caffeine e Kyuuin.|É meio complicado, mas vou resumir...
+879 Os Kyuuin cuidam das defesas espirituais de Kyo há muito|tempo e mantêm a barreira em volta da cidade.|Com tanta atividade demoníaca ultimamente, começaram|a buscar outros meios de lidar com os demônios.|Agiram tanto que agora controlam Kyo.
+880 Mas os Caffeine, com a ajuda do meu avô, Nicotine,|preferem cuidar da vida que construíram.|Não buscam influência nem poder. Uns esquisitões fechados.|Nesse ritmo, os Kyuuin vão expulsá-los de Kyo...
+881 Diante disso, os Caffeine estão tentando ficar|de olho nos Kyuuin...
+882 Senti a energia espiritual parar, e isso me trouxe a Kyo...|Fazia anos que não vinha, e até eu vejo que há algo errado.|Não gosto nem um pouco disso.
+883 Devem ter notado que as coisas andam estranhas aqui, né?|Eu ajudo vocês...|Aquele velho teimoso nem se deu ao trabalho de me avisar...|Heh, e eu sou neto dele. Não combina com ele...
+884 Você deve ter viajado bastante, não é?|Como ele ia entrar em contato com você?
+885 Gaira, você não viajou bastante?|Como ele ia entrar em contato com você?
+886 Bem, Gaira, você não viajou bastante?|Como ele ia entrar em contato com você?
+887 Você foi a um monte de lugares, né, Gaira?|Como o seu Nicotine ia falar com você?
+888 Bem, Gaira, você não viajou bastante?|Ele só não deve ter conseguido encontrá-lo.
+889 Hunf...|Talvez ele lhe sirva ainda menos do que a mim.
+890 Ah, qual é. Você também com esse papo...|Só não acho bom ficar parado sem fazer nada.|Enfim...|Esses Sinos da Alma dão energia a Mizuki, certo?|Aposto que os Kyuuin têm algo a ver com isso.|Acho melhor nos separarmos para procurar.|Ah, é...
+891 Heh! Dá um tempo! Enfim...|Esses Sinos da Alma dão energia a Mizuki, certo?|Aposto que os Kyuuin têm algo a ver com isso.|Acho melhor nos separarmos para procurar.|Ah, é...
+892 Vou esperar um pouco aqui e juntar mais informações!
+893 Hum? Ué, ainda estão aqui?
+894 Opa! Que bom ver vocês inteiros!|É só avisar se precisarem da minha ajuda!
+895 Hummm? Oh, @!|Por favor, vá à Grande Ponte! O senhor Gaira está esperando!
+896 Parece que devemos uma a vocês!|Estamos mais decididos do que nunca a defender a cidade!
+897 Muito obrigado por salvarem Kyo!|Aliás, descobrimos o nome do demônio de Kanto!|Nossos colegas em Edo conseguiram adivinhar...!|Ao que parece... ele se chama Ungou.
+898 Você é o assassino conhecido como Genjuro?
+899 Trabalho com apostas... e o meu nome é Ochou...|Eu era da casa de jogos Agehacho...
+900 E o que quer comigo?
+901 Queria lhe pagar uma bebida.
+902 ... Estarei na pousada...
+903 Então... o que me diz?
+904 Heh... tanto faz!
+905 Ora, vamos...! Não precisa ser tão pouco romântico...
+906 Hunf.
+907 Tenho um favor a pedir...
+908 Chega... vai estragar o meu saquê.
+909 Não preciso que mate ninguém...|Queria que me deixasse ver a cicatriz nas suas costas...|A ferida quase mortal de Genjuro, o assassino...
+910 Só pode estar brincando...
+911 Hahaha! Não é bom beber em companhia?|É que eu gosto de ver cortes de espada...|Quanto mais fundos e graves, mais eu gosto...
+912 As moças da noite de Edo contam histórias sobre você...|Dizem que os seus sonhos são muito reais.|Que tem pesadelos...|Você é famoso por isso... acorda encharcado de suor...
+913 ...! Quê?! O que você pôs no saquê. . .
+914 Agora, mostre essa cicatriz nas costas!|Você não se lembra de nada!
+915 Não é nada como me lembro da minha mãe...|Aquele pesadelo de quando eu era pequeno...
+916 Era minha mãe que andava com homens tão desprezíveis?|Eram lágrimas de alegria...|Era ela que me abraçava com tanta ternura?|Seriam lágrimas de tristeza.
+917 Genjuro... Genjuro... me ajude! Ele vai me matar!
+918 Eu mato você...! Vou matar você!!
+919 Morra por mim...! Genjuro!
+920 Os gritos... os maus-tratos... e toda a dor...
+921 Naquele dia... eu desisti de tudo.
+922 Você matou alguém...
+923 Heh... como se isso fosse novidade...
+924 Devíamos estar atrás de Mizuki! Não matando a esmo!
+925 Não me venha com essa... você não vai matar Mizuki?|É simples...|Mais simples do que se livrar de pesadelos.
+926 Sou Shamisen Tarou... apenas um humilde viajante...|Vieram ver o meu show?
+927 Sinto cheiro de sangue em vocês... Já mataram muito, não?|Têm lutado contra demônios, eu suponho. Haha... uau.
+928 Para ser sincero, estou meio perdido...|Será que devo lutar contra os demônios ou não...?
+929 Ainda bem que a casa Ayanokouji bloqueou a cidade...|Mas algo parece errado.|Sinto que os demônios estão nos enganando...
+930 Mas não tenho mesmo gosto pela espada...|Então, o que devo fazer?
+931 Este amiguinho é o Mikemaru.|Para quem toca shamisen, gatos são deuses. É meu melhor amigo.
+932 Espero ver vocês de novo...
+933 Se puderem, passem no teatro...|Vou me apresentar lá, e dizem que a minha voz é ótima.|Acho que... vocês vão gostar.
+934 Dizem que as terras a leste de Ise estão cheias de demônios.|Acho que isso é o fim de Edo...|Vai ver o xogum não está tão preocupado com Mizuki...
+935 Mesmo assim, nós vamos.|Eu também queria ajudar na luta contra Mizuki...|Mas o Mikemaru sumiu... Vocês o viram?|É o meu gato... meu melhor amigo.
+936 Onde será que o Mikemaru se meteu...?
+937 Bem-vindos! Que tal comprar o melhor saquê que existe?|MegaSaquê! Feito antes da Guerra Onin, há 320 anos!|Esta bebida notável pode ser sua por só 3500 GP!>Sim>Não
+938 Obrigado! Vejo que vocês sabem dar valor às coisas!
+939 Ah... tudo bem, então...
+940 Oh, céus... O dinheiro não é suficiente...
+941 Eu venderia com prazer, mas não cabe mais na sua bagagem!
+942 Bem-vindos...|$0 GP para passar a noite. Querem ficar?>Sim>Não
+943 Oh, céus... o dinheiro não é suficiente...
+944 Esta é a residência dos adivinhos Caffeine.|Aqui estudamos o Yin e o Yang, além do combate.|Não somos como os Kyuuin. Eles se dedicam a lutar...|Nós preferimos nos concentrar na adivinhação.
+945 Nesta era de caos, nós, adivinhos, temos que nos impor!
+946 Sabem quem eu sou?>Sim>Não
+947 Vão me ajudar? Obrigada!!
+948 Já fiz a minha estreia, mas é só o começo.|Vou dar o melhor de mim!
+949 Estou de folga e vim aqui para relaxar...|Aí Edo foi tomada pelos demônios...|Claro que não posso voltar por um tempo...|Espero que meu pai esteja bem...
+950 Entendo...|Eu vou cantar com a Machi em Edo!|Vocês deviam ver o show, se puderem!
+951 Hisamaro tentou matar vocês?!|Droga... os Kyuuin nos passaram a perna desta vez...
+952 Hummm...
+953 Entrar no salão de treinamento?>Sim>Não
+954 Quer saber a cor da sua alma?>Sim>Não
+955 A cor do espírito pode mudar a cada dia...|Às vezes é bom olhar bem de perto.
+956 Como quiser...
+957 O seu espírito... arde em vermelho vivo, como o fogo.|É forte, mas pode ser selvagem.|Cuide para que ele não consuma tudo o que você ama...
+958 As chamas da sua ira afastam os demônios... porém...|É perigoso depender de uma emoção tão instável.|Você se arrisca a virar um demônio também...
+959 O seu espírito é carmesim, como um fogo violento...|Embora seja poderoso, nunca se esqueça...|Até o material mais duro pode ser bem frágil.
+960 Já viu a cor da sua lâmina quando mata um demônio?|É escarlate como aquele sangue.|Esse poder corre nas suas veias como a própria vida.
+961 O seu espírito... é vermelho-escuro, como sangue velho.|Se pode ser salvo de cair nas trevas...|isso eu não consigo ver...
+962 Como você veio a ter um espírito assim...?|Não compreendo, mas vejo um vermelho-escuro.|Desconfio, porém, que você mesmo buscou essa cor.
+963 O seu espírito... é cristalino, como uma fonte pura.|Brilha com uma suave luz azul...|Como a chuva traz bênçãos, a sua alma também traz...
+964 Você tem um coração nobre de verdade.|Sua alma refresca como água para um homem no deserto.|Apesar de tudo isso, o seu destino me preocupa.
+965 O seu espírito é... extremamente calmo e tranquilo.|É azul como o céu limpo... Até os demônios o admirariam.
+966 Você acalma os outros, como o som das ondas do mar.|Mas o mar, assim como acalma, também pode matar.|Por favor, fique sempre alerta.
+967 O seu espírito é... uma maravilha de se ver.|Eu não esperava mesmo esta cor!|Que caminho você escolheu na vida?
+968 Vejo uma pequena luz em um mar de trevas.|A cor do espírito é bem o oposto da cor da sua pele.|Isso não é ruim por si só, mas...|Esse conflito pode destruir a sua verdadeira natureza.
+969 Quanto a mim...|Sou filha do Hatamoto que você matou como um inseto.|Vou seguir essa cicatriz... e abri-la de novo!!
+970 Lembro das minhas costas em chamas... Todos... devem morrer!!
+971 @... precisamos mesmo entrar aqui?|Devíamos estar caçando Mizuki!|Acha mesmo que temos tempo ou dinheiro para gueixas?!
+972 Se nos dá licença, @...|Vamos, Reon.
+973 Ei, você irritou Reon para valer, @!|E com toda a razão!|Vamos, Reon... vamos embora!
+974 Reon tem razão... não é nada decente visitar um lugar assim,|ainda mais na companhia de uma mulher...|Vamos, Reon.
+975 Hum...|@, que nojo! Vem, Reon! Vamos!
+976 Bem, se insiste em entrar, não vou impedir!|Acho que me enganei com você, @!!
+977 Ei, espere aí!
+978 Nãããão! Entenderam tudo errado! Esperem!!
+979 Ack! P-por favor, esperem!!
+980 O que vai fazer?>Ir atrás>Entrar
+981 @...|Você sabe que lugar é este...?
+982 Hum?|Ah...
+983 Vamos indo...?
+984 Hã... Cham Cham... é que...|...|Sabe, quando meninas entram num lugar destes,|o Lorde Quetzalcoatl fica muito bravo!
+985 Nossa! Sério?!|Eita! Vem, Reon, vamos sair daqui!
+986 Desculpem, mas não podemos receber mais clientes agora...|Detesto recusar gente nova...|Quem sabe outra hora...?
+987 (suspiro)...
+988 Ichigen??
+989 (cof)...
+990 Eu sinto muito mesmo...
+991 Viram? Não temos por que ficar aqui. Vamos.
+992 Não há por que temer demônios em Kyo!|Com os adivinhos protegendo a cidade, ficaremos bem...
+993 O que será que houve...?|Aquelas pessoas... os demônios...|Eu... não acredito nisso...|Acho que preciso me recompor.
+994 Ah, não! Ah, não! Isto é terrível...!|Tem um demônio enorme na Grande Ponte, no norte de Kyo!|Melhor se esconder e esperar! Querem ficar aqui?
+995 É simplesmente inacreditável...|Quem diria que criaturas assim apareceriam em Kyo?|Que mundo perturbador este em que vivemos.
+996 Entendo... bem, voltem outra hora, então.
+997 Miaaaau...
+998 Miau?
+999 Purrrrr...
+1000 Há um cartaz aqui.|Quem quiser treinar precisa antes da permissão da|residência dos Caffeine.
+1001 Sabem onde está o senhor Gaira? É um homem enorme,|que leva um rosário gigante... Deve estar comendo lá|no lado norte da cidade...
+1002 Rokuren nunca está aqui quando Gaira vem à cidade.|São velhos companheiros de bebida.
+1003 Se quiserem, podem treinar aqui ao lado.|Temos um lugar muito bom, sabiam?
+1004 O senhor Gaira voltou das suas andanças sem rumo...|Deve estar se empanturrando no restaurante do norte.
+1005 Tenho medo de sair...
+1006 Por ordem dos Kyuuin, Kyo está sob bloqueio.
+1007 |Faz um tempo que não vejo o mestre...|mas ele parecia meio preocupado.|O que será que me espera lá...?
+1008 |Eu posso sentir... a Mãe Natureza está gritando...|O desespero e o pavor tomam conta de mim...|O que pode estar acontecendo em Izumo?
+1009 |Planos sombrios me chamam de algum modo...|Eu sinto! Já fiquei todo animado!|Os ventos da justiça estão soprando!|Vamos livrar o mundo do mal! Vamos lá, Poppy!
+1010 Ainda não achei a Flor Suprema que tanto busco...|e não sei quanto tempo ainda me resta.|Praga ou tormento... para mim, são a mesma coisa.|Mesmo assim, não posso deixar que me abalem...
+1011 |Puxa, como eu queria uma banana! São tão gostosas!|Vamos para Izumo, Pak Pak! Vai ver você também gosta!
+1012 |Hunf. Não acredito que aquele velho tolo me chamou...|Bem, talvez eu me divirta um pouco em Izumo...|Acho que vou dar uma olhada...
+1013 Dizem que, há muito tempo, os deuses se reuniam em Izumo.|Mas hoje em dia só se fala em demônios.
+1014 Vocês também vieram acabar com os demônios?|Muitos guerreiros têm se reunido aqui ultimamente...|Então vocês são fortes?
+1015 Um velho monge está hospedado na minha casa.|Algo estranho está acontecendo, mas não sei o que é!|Ouvi dizer que há demônios nos arredores da cidade...|É verdade?
+1016 Ouvi que vem alguém do governo para cá!|Aposto que ele vai garantir o fim de todos os demônios!
+1017 Um monge especialista em matar demônios veio para cá.|Veio até Izumo...|Espero que as nossas casas fiquem seguras.
+1018 O mar está agitado demais para pescar...|E os peixes estão morrendo. O que está acontecendo?!
+1019 Juro que a ilha de Oki parecia estar se mexendo...|Só pode ser obra dos demônios!
+1020 Minha filha é sacerdotisa no Grande Templo.|Espero que ela esteja bem... estou tão preocupada...
+1021 Hein...? Essa estátua acabou de falar?
+1022 O que é isto...? Sinto... algo nesta estátua!
+1023 Quê? Essa estátua acabou de falar ou o quê?
+1024 Hum... a estátua acabou de dizer algo...
+1025 Ué?? Que esquisito! Ouvi uma voz!
+1026 Quê? Ouvi uma voz vindo da estátua...
+1027 O sino de bronze...|É um tesouro sagrado, usado desde sempre para prender|os demônios e purificar os seus espíritos...|Mas, se o seu poder for mal usado...|pode virar uma arma terrível para os demônios...
+1028 Será que eu imaginei isso?
+1029 Aquela voz de antes... seria a Mãe Natureza?
+1030 De onde veio essa voz?!
+1031 Aqui é Izumo... onde os deuses se reúnem...|As criaturas malignas estão juntando esse poder...
+1032 Eiiii! Você estava dormindo?
+1033 Hum... devo estar ouvindo coisas...
+1034 Sou sacerdote do Grande Templo de Izumo...|mas os demônios ergueram uma barreira mística.|Não consigo entrar e não faço ideia do que há lá dentro.
+1035 Por ordem do governo, aquele samurai pôde entrar...|Mas, desde então, ninguém mais conseguiu.
+1036 Quem é você, afinal?
+1037 Ah, eu estava esperando.|Você deve ter treinado com muito afinco...|Sinto em você um espírito especialmente severo...
+1038 Ah, eu estava esperando.|O seu espírito continua adorável e firme como sempre.|É muito animador, de fato...
+1039 Ah, eu estava esperando.|O seu espírito ainda arde com o senso de justiça...
+1040 Ah, eu estava esperando.|Sinto que você não mudou muito...|A calma ainda esconde a tempestade que há por dentro.
+1041 Ah, eu estava esperando.|O seu espírito continua claro e alegre como sempre.
+1042 Como o senhor consegue ficar tão calmo? O que houve?|Exijo uma explicação!
+1043 Quanto tempo, mestre Nicotine!|O que está havendo? Izumo está metida em algum plano?
+1044 É! Quanto tempo, seu Nicotine!|Recebi o seu recado, claro! Então, o que houve?
+1045 Quanto tempo, Nicotine. Pelo tom da sua carta,|há uma influência do Inferno agindo aqui em Izumo...
+1046 Oi, vovô! Tem banana aí? Eu amo banana!
+1047 Sem pressa...|Agir às pressas só nos levará à derrota.|Agora, fique em silêncio e escute...
+1048 Eu sabia que entenderia... mas há mais.|Agora, escute com atenção...
+1049 De fato, chegou a hora de a justiça mostrar a sua face.|Agora, escute com atenção...
+1050 De fato. Sei que você também se interessa pelo assunto.|Agora, escute com atenção...
+1051 V-você ganha uma banana depois.|Na verdade, Izumo corre um grave perigo.|Preciso que escute com atenção o que vou dizer.
+1052 Sem dúvida, nossos inimigos não são deste mundo.|O próprio Inferno está nos invadindo...|Izumo recebeu presságios da catástrofe ainda piores|do que eu julgava possível...
+1053 Mas escute, @! Desta vez o inimigo é temível.|Peça a mais uma pessoa que se junte a você na missão.|Dizem que há guerreiros do mundo todo na cidade...|Devem estar no bar... por que não vai até lá?
+1054 Depois explico mais...|Também tenho deveres a cumprir.|Depressa... temos pouco tempo!
+1055 Conhece Yagyu Jubei? Ele veio aqui a Izumo...|Não consegui detê-lo... foi sozinho ao ninho dos demônios.|Se não corrermos...|Que tal dar uma olhada pela cidade?
+1056 Também tenho deveres a cumprir.|Aproveite para dar uma volta pela cidade.
+1057 Heh! Está bem, vou fazer um pouco de turismo.
+1058 Silêncio! Está me distraindo!|Estou fazendo um talismã para romper a barreira mística!
+1059 O samurai que entrou antes ainda não saiu...|Espero que esteja bem...
+1060 Ainda não reconheço a sua habilidade com a espada, Genjuro!|Infelizmente, temos muito pouco tempo...
+1061 Tenho deveres a cumprir no momento.|Por enquanto, investigue a cidade!
+1062 Enfim começa o Lamento das Flores Pálidas.|Você deve escolher um único companheiro.|Como só pode levar um, escolha bem...
+1063 Parece que achou um ótimo companheiro.|Tem certeza da sua escolha?>Sim>Não
+1064 Então os demônios estão mesmo atacando aqui!
+1065 Ei, dá mesmo para matar esses demônios com espadas?
+1066 Acabar com demônios?|Bem que eu achei que havia algo estranho por aqui!|Busco inimigos fortes, mas os humanos já não têm graça...|Parece que pode ser divertido.|Tudo o que eu quero é umas boas lutas...
+1067 Meu nome é Haohmaru! Que tal irmos juntos?
+1068 Tudo bem, então...|Acho que vou ter que achar companheiros por conta própria!
+1069 Ei, você já tem companhia. Cuide bem dela primeiro.
+1070 Vim porque senti um desastre ameaçando a Natureza...|E, como pensei... algo está acontecendo.|Por favor, vamos viajar juntos! Sinto em você...|um poderoso espírito sagrado...
+1071 Eu sou Nakoruru. É um prazer!
+1072 Entendo... Desculpe o incômodo.
+1073 Ah, mas você já tem companhia.
+1074 Acabar com demônios?!|É bem a minha praia!|Pode contar comigo! Foi por isso que vim! Pela justiça.|Vou ajudar com todo o prazer!
+1075 Certo! Combinado!|Eu sou Galford, e esta é a minha amiga, Poppy!
+1076 Que pena...|Acho que Poppy e eu vamos esperar mais um pouco.
+1077 Então não vai dar para eu ir junto.|Boa sorte na viagem!
+1078 Busco a Flor Suprema, que floresce às portas do Inferno...|Eliminar demônios no caminho é... só um bônus.|Nada mudou. Minha técnica é pobre, mas vou ajudar.
+1079 (cof) Meu nome é Tachibana Ukyo... vamos? (cof)
+1080 Entendo.
+1081 Você já tem... (cof)|um companheiro... (cof cof)
+1082 Este tal de Jipang é meio esquisito!|Mas lá em casa também está esquisito! Por isso viemos!|A gente vai com você! Mas arruma comida para nós?
+1083 Eu sou a Cham Cham! E este é o Pak Pak!|Então vamos! Já podemos ir?
+1084 Hein? Não quer? Mas por quê...?
+1085 Ah, você já tem amigo! Vou procurar um para mim também!
+1086 Boa viagem a vocês dois. Ah, sim...|Se me virem de novo por aí, podem vir falar comigo.|Vou registrar a sua jornada para que possam descansar.|Pois bem... cuidem-se.
+1087 Muito bem, então vá escolher de novo, mas pense bem.|Esta jornada pode ser longa e árdua.
+1088 A França, minha terra, está sendo tomada pelo mal...|E a origem parece estar no Japão! Vamos unir forças?|Afinal, foi por isso que vim!
+1089 Obrigada. Meu nome é Charlotte.|Pode contar comigo.
+1090 Que pena... parece que perdi meu tempo.
+1091 Parece que você já tem um ótimo companheiro.
+1092 Extermínio de demônios? Muito interessante!|Eu não me importaria de mostrar aos lacaios do Inferno...|as mil sutilezas da minha lâmina dançante!
+1093 Ah, excelente! Meu nome é Senryo Kyoshiro.|Partamos agora mesmo!
+1094 Oh, céus! Que pena...
+1095 Ah, você já tem um amigo. Isso é um tesouro!
+1096 Ainda sou uma sacerdotisa inexperiente...|Mas não posso ficar parada diante deste desastre!|Por favor! Me leve com você!
+1097 Eu sou a Rimururu! Muito prazer!|Então, vamos indo?
+1098 Tá bom, então! Vou achar outra pessoa...
+1099 Ah... você já tem companhia. Que chato!
+1100 Aceitar?>Sim>Não
+1101 Nakoruru! Eu sabia!|Você foi embora assim, de repente!
+1102 Você não está pronta para isto! O que tinha na cabeça?!|Volte para casa, em Kamuy Kotan!
+1103 Não! Quero lutar ao seu lado! Me leve com você!
+1104 Por favor! Me deixe ir com você!
+1105 Ah, está bem. Mas é para fazer o que eu mandar!
+1106 Ebaaa! Eu te amo, mana!
+1107 Chega disso! Isto não é uma brincadeira!
+1108 Ah, Nakoruru... você já tem companhia.|Puxa, que sem graça.
+1109 Então, vamos derrotar essa criatura juntos!
+1110 Certo, mostre do que você é capaz!
+1111 Muito bem! Vamos!
+1112 O mais forte de todos os demônios...|Nicotine e eu viemos a Izumo atrás dele.
+1113 Demônios de pura angústia...|Ou de completo desespero...
+1114 Eles devem morrer! Está à altura da missão...?
+1115 Eu não devia ter trazido a Rimururu!
+1116 Scriiii!
+1117 Quer saber como funciona o ferreiro?>Sim>Não
+1118 Bem, além de temperar a espada para deixá-la mais forte,|também dá para pôr nela vários atributos de elemento.
+1119 Com <3> na espada, ela fica mais forte contra <4>.|E, claro, o contrário também vale.|<5> causa muito dano em <3>, mas aqui o inverso não vale.|Aliás, nada é muito forte contra inimigos de vento.
+1120 Os elementos <7><619><8> são fortes um contra o outro, claro.|E o último, <2>, é um pouco fraco contra todos os outros.|Ou seja, é sempre bom usar algum elemento.|Se o inimigo for do mesmo tipo que a sua espada,|um anula o outro. Então, tome cuidado...
+1121 Eu já temia isto há algum tempo...|E agora, de repente, começou para valer...
+1122 Bem, ouvi boatos estranhos por todo o caminho...|Dizem que vem aí uma seca enorme ou algo assim...|Todos parecem apavorados.
+1123 Eu já desconfiava...|Senti algo maligno em Izumo ao me aproximar.
+1124 Bem, Izumo me deu um mau pressentimento desde que cheguei.|Há algo opressivo no ar...
+1125 Uma invasão do Inferno...? Muito interessante mesmo.
+1126 É mais importante até que banana?
+1127 E é por isso que chamei você aqui...|Para ajudar a eliminar a origem desse mal!
+1128 Eu imploro, não recuse. Pelo bem desta cidade...|Acho que já enfrentei o líder dessa trama...|Se não me engano, lutamos há vinte anos.|Detesto admitir, mas naquela vez fui derrotado...!
+1129 E não pretendo perder uma segunda vez!|Mas, para isso... preciso da sua ajuda.|Por favor... abra o coração e lute ao meu lado!
+1130 Heh, acho que pode ser divertido...
+1131 Eu vou, tudo para proteger a Mãe Natureza...
+1132 Sem problema! No fim, a justiça sempre vence!
+1133 De fato, se o Inferno está metido nisso, não há escolha.
+1134 Eu amo banana, mas odeio gente má!|Eu cuido deles!
+1135 Recebeu o Talismã Maligno!
+1136 O que é isto?
+1137 É um talismã de poder das trevas.|Só pode ser usado uma vez, para romper uma barreira!|Quero que vá ajudar Jubei!
+1138 Jubei? Quer dizer Yagyu Jubei?!
+1139 Jubei... seria Yagyu Jubei?
+1140 Jubei... Hum. Yagyu Jubei, suponho...?
+1141 Suponho que seja Yagyu Jubei?
+1142 Jubei? Aquele samurai velho?
+1143 Sim, ele veio a Izumo... com o mesmo objetivo que você.|Não quis me ouvir e foi ao covil dos demônios...|Vá ao Grande Templo de Izumo agora mesmo!
+1144 Depressa! Logo toda Izumo será envolta pelo mal...|Nem é preciso imaginar o que vem por aí!
+1145 Ah, Genjuro! Então você veio, como um bom discípulo!
+1146 Não vim a Izumo por causa da sua carta.
+1147 Bem, tenha um pouco de paciência comigo, então.|Agora, vamos à questão principal...|Você pensaria em tentar matar um demônio?
+1148 Esse demônio é forte...?
+1149 Muito. O mais forte de todos, até onde sei.|E creio que não é exagero...|É ele que quero que você elimine...
+1150 Hah! Não foi você que me expulsou do templo, Nicotine?|E só por não gostar do jeito como uso a espada!|E agora tem a cara de pau de me pedir um favor?!
+1151 Ei, calma lá! Quem disse que aceitei alguma coisa?
+1152 Bem, se não quiser, acho que vou pedir a Haohmaru.|Por mais que isso me preocupe...
+1153 Espere... Haohmaru? Não brinque comigo, velho!|Está bem. Continua o mesmo manipulador de sempre.|E onde está Jubei, afinal?
+1154 Ah, muito bem. Então, fique com isto...|Aqui está.
+1155 E onde ele está?
+1156 E onde ele está agora?
+1157 Certo! E onde ele está?
+1158 Muito bem... e onde posso encontrá-lo?
+1159 Ele corre perigo? Aonde devo ir procurá-lo?
+1160 No Grande Templo de Izumo.|Vá para lá agora mesmo!
+1161 Ah, muito bem. Então, fique com isto...|Aqui está.
+1162 Para quê!
+1163 Quantas perguntas... Genjuro, está ficando nervoso?
+1164 Quê...? Nicotine, seu velho encolhido maldito!|Maldito monge...|Um dia, você me paga este favor... com sangue!|Agora diga logo onde está Jubei!

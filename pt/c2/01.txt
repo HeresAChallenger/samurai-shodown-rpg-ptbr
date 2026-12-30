@@ -1,0 +1,427 @@
+156 A ambição de Mizuki deu em nada.|Agora os guerreiros podem s
+442 A mansão Ayanokouji fica a nordeste do pagode de cinco andares.
+443 Todas as estradas da região de Sanyo estão fechadas...|Seja lá o que for, pode ser o nosso fim!
+444 Osaka não é como aqui... Não é tão decadente!|Na verdade, é um lugar lindo de verdade!|Vocês deviam ir visitar um dia!
+445 Esperamos que tenham gostado. Voltem sempre! Recuperou HP!
+446 Esta torre pertence aos Kyuuin...|É a fortaleza dos adivinhos.|Ela parece normal, mas... sinto algo demoníaco...
+447 Os Kyuuin sempre usaram um tipo peculiar de magia...|Usam demônios para defender a cidade, de algum jeito.|Isso não me parece certo...
+448 Em todo lugar é sempre a mesma coisa...|Boatos de demônios revivendo lá no leste...|É verdade?
+449 Kyo já não é segura... Os demônios vêm mesmo para cá?
+450 Esta torre pertence aos Kyuuin...|É a fortaleza dos adivinhos.|O poder demoníaco que senti antes... sumiu...
+451 O que será que aconteceu?
+452 Kyo ficou bem mais tranquila ultimamente...
+453 Ninguém pode entrar na mansão Ayanokouji...
+454 Hund redme gash ock!|Que estranho... parecem palavras mágicas.
+455 Esta torre pertence aos Kyuuin...|Era a fortaleza dos adivinhos.|Não deve ter sobrado ninguém para passar as técnicas...
+456 Meu sonho...|Eu sonho com uma enorme tela prateada!|Inferno? Demônios? Hah! Esta cidade está enlouquecendo!|Não tenho nada com isso! Mas vocês me deixam curioso...|Estão mesmo lutando contra os lacaios do Inferno?|Ah, a propósito...
+457 Gostam dos meus lindos bonecos?>Sim>Não
+458 Bah! Ignorantes...
+459 Excelente, excelente! Vocês têm mesmo bom olho!|Pois bem...
+460 Finalmente está pronta!|Minha obra-prima! Meu melhor trabalho! Uahaha! Querem ver?|Sei que querem...
+461 Fariam uma pequena contribuição financeira?|Mostro o que os meus bonecos fazem... só 1200 GP!>Está bem>Nem pensar
+462 Acham que a minha obra é um boneco qualquer...?|Vocês não têm muita imaginação.|Nunca serão bons jogadores com essa atitude!
+463 Que pena... infelizmente, não vendo fiado.
+464 Ah! Excelente, excelente!|Certo, virem para aquele lado e sorriam!
+465 Hã, que lado?
+466 Hum, que lado...?
+467 Que lado?
+468 Que lado quer dizer?
+469 Que lado...?
+470 Para lá! Agora, digam xis!
+471 . . . Quê?
+472 Deem uma olhada...
+473 Perfeito!
+474 Isto se chama fotografia!
+475 Este é o Teatro Hashimoto.|Temos o famoso cantor Shamisen Tarou!|Ou teremos... ele ainda não apareceu...|Artista é assim mesmo...|Deve estar na pousada, brincando com aquele gato...
+476 Meu marido é muito amigo do meu pai.|É muito divertido estar com ele...
+477 Haohmaru... sempre rezarei pela sua segurança...
+478 Sinto muito... mas o saquê está acabando!
+479 E daí? Não tem mais nenhum freguês aqui!|Pode trazer!
+480 Não temos mais saquê! Aquele monge bebeu tudo!
+481 Ei! Viajantes! Kyo é bem sem graça, não é?|Seria bom poder sair daqui, hein? Hahahahaha!
+482 |Meu nome é Gaira!|Caffeine Gaira, para ser exato! E não divido meu saquê!|Hahahahahahaha!
+483 Caffeine? Então você deve ser do mestre Nicotine...
+484 Caffeine? Então você deve ser do Nicotine...
+485 Caffeine? Então você deve ser do seu Nicotine...
+486 Nicotine?
+487 É... Não falei dele para você?|É o meu mestre... Está preso em Izumo agora.|...
+488 Nunca falei dele?|É um senhor bondoso... e muito forte...|Ele está nos esperando... em Izumo.
+489 Ah! Nunca contei?|Ele está em Izumo... virou pedra porque...|Porque eu não tive força suficiente...
+490 Você não conhece, Reon? É um velhinho muito engraçado!|Está em Izumo agora... acabou virando pedra...
+491 Nunca falei dele para você?|É um ancião... Finge ser caduco, mas é muito forte.|Virou pedra em Izumo para deter um demônio...|(cof)
+492 Bah... só um monge velho e bobo.|É bom não ter mais que ouvir o que ele diz.|Desde que virou pedra, pelo menos...
+493 Opa! Vocês conhecem o velho, é? Legal!|Que tal um trago? Mas do meu saquê, não!
+494 Hein?? Como assim?|Contem mais, então! E bebam! Mas do meu, não...!
+495 Quê?! Sério?|O mundo está louco... mas não sabia que era tanto.|Pena que não dá para eu ir a Izumo agora.|O senhor Ayanokouji anda aprontando algo suspeito aqui...
+496 O velho deve estar bem! Ei, vocês têm dinheiro?|Confio em vocês para pagar a conta!
+497 Opa, calma lá... Não pode ser sério...
+498 Oh, céus...
+499 Ei, calma lá...
+500 Certo! Somos amigos, afinal!
+501 Só pode estar brincando...
+502 O quê...?!
+503 O que... o que há com ele...?
+504 Teve que pagar 2000 GP...
+505 Gostei de vocês! Apareçam na residência dos Caffeine!|Digam que fui eu que mandei, e vão ser bem recebidos!
+506 Aqui não é lugar para gente como vocês! Saiam, por favor!
+507 Então temos que invadir o lugar? Parece divertido!
+508 Só que... eu também sou um Caffeine. Não posso invadir.|Se eu passar dessa porta, minha família paga o preço.
+509 Argh! Queria tanto partir para a briga!
+510 Eu faço vocês passarem pelo portão da frente!|Pensem nisso como o pagamento pelo saquê!
+511 . . . . . . . . . Iaaahh!!
+512 Quem se atreve?!|A sede dos Kyuuin é o próprio coração de Kyo!|Grrr... vão pagar por isso!
+513 Agora é com vocês! Deem uma pancada neles por mim!
+514 Valeu! Fico devendo uma!
+515 Obrigada, Gaira!
+516 Valeu, Gaira!
+517 Uaaaau! Foi incrível, Gaira!
+518 Muito grato!
+519 E agora? Vai para Osaka?
+520 Aham...
+521 De fato...
+522 Eu vou ficar por aqui.|Ainda não confio naqueles idiotas dos Kyuuin...|Talvez a gente se veja de novo, se o destino quiser!
+523 Não há ninguém aqui...|Anda tão quieto sem o mestre Senkaku...|Os Kyuuin acabaram... e eu?|Talvez eu tente voltar para os Caffeine...
+524 Oh, @!|Por favor, depressa! Há um demônio na Grande Ponte!
+525 Demoraram, pessoal! Temos que fazer alguma coisa!|...?|Parecem mais fortes desde a última vez que os vi!|Bem, seja lá o que houve, conto com vocês!
+526 Precisamos de toda a nossa força só para conter isso!|Eu imploro! Por favor, acabem com essa criatura!
+527 Aquilo é Mizuki?! Não damos conta sozinhos!|Por favor, ajudem!
+528 Pela minha vontade...!|Por este som...|Destrua este receptáculo do mal!
+529 @! O que devemos fazer, @?
+530 Vai lutar contra Haon?>Claro!>Tentar trazê-lo de volta!
+531 Acho que lutar é a nossa única opção...
+532 Está bem...! Vamos acabar com isto...!
+533 Vamos, Reon! É agora!
+534 Acho que temos que lutar.
+535 Espero que isto enfim lhe traga um pouco de paz...
+536 Iaaaaahhh! Vou ajudar vocês!
+537 Haon... é o Sino da Alma?!
+538 Não... Haon é o Sino da Alma?!
+539 Haon... virou o Sino da Alma!
+540 Espere... quero tentar fazer ele se lembrar!
+541 Espere, por favor... talvez ele consiga se lembrar!
+542 Me deixe tentar falar com ele!
+543 Que diabos está pensando?!
+544 Você não pode estar falando sério!
+545 Fazer ele se lembrar... Acha que vai escutar você?!|E isso não traz de volta as almas que ele devorou!
+546 As memórias dele são de duzentos anos atrás!|É inútil!
+547 Mesmo assim... talvez reste um pouco do Haon que conheço...|Preciso tentar!
+548 Não acredito nisso... e não vou lutar contra ele!|Ele vai se lembrar... eu sei!
+549 Não! Ainda sinto nele um espírito justo!|Volte para nós, Haon!
+550 Tudo bem! Ele também ficou amigo do Pak Pak!|Sei que vai se lembrar!
+551 Não... quero tentar trazê-lo de volta ao que era!
+552 Você consegue!|Talvez ele lembre quem são os amigos!
+553 Também acho...|Mesmo sendo um demônio... farei como a minha irmã faria.|Tenho certeza... certeza absoluta!
+554 Seguir às cegas o caminho da fé parece ser o nosso jeito.|Mas não adianta reclamar... vá em frente!
+555 O que se pode esperar de um demônio?|Ainda assim... gostaria de ver isto...
+556 Se está tão decidido, nada vai mudar a sua cabeça.|Faça como quiser!
+557 Então você também ouve o grito da alma dele!|Eu confio em você! Tem que tentar!
+558 Certo! Vamos fazer do seu jeito!
+559 Sério? Nossa, que legal!|Ainda mais se der certo!|Quem sabe vira amigo dele, como eu e o Pak Pak?
+560 O seu coração claramente já se decidiu!
+561 Droga! Mizuki, sua desgraçada!
+562 Muito bem...
+563 Que diabos aconteceu? Bah, façam o que quiserem!
+564 Grrrraaaaggggrrhhhh!!!
+565 Ainda não consegue me ouvir?!
+566 Ainda não consegue me entender?!
+567 Ei! Não me entende? Nem a Poppy?!
+568 Não me entende?! O Pak Pak também está aqui!
+569 Não se lembra de mim? Que lástima...
+570 Certo... vamos nos divertir um pouco.|Heh... pelo jeito, não se lembra mesmo de mim...
+571 Cale a boca...
+572 Saia da frente...
+573 O que... o que está fazendo?!
+574 Que diabos aconteceu?! Bah, façam o que quiserem!
+575 Grrraaaggggrrrrrhhh!!
+576 Hah!
+577 Grrrggggh! Gaaaahhh!
+578 Seu nome é Haon! Precisa se lembrar de Bizuki!!
+579 Seu nome é Haon! Tem que se lembrar de Bizuki!!
+580 Vamos, Haon! Você se esqueceu da Bizuki?!
+581 Seu nome é Haon...! Não se recorda do nome Bizuki?!
+582 Chega desse barulho!
+583 Grgg... grrraah...! Grroooaah... Bi... zu... ki...?|Rrgggh... Eu... sou... Ha... on...
+584 Não adianta, @! Eu vou atacar!
+585 Desistir?>Que escolha há...?>Só mais um pouco...
+586 Acho que é tarde demais... Haon... Temos que lutar!|Não me odeie por isto...!
+587 Está bem...!! Vamos lutar, então!|Me perdoe, Haon...!
+588 Haon, seu bobão!!
+589 Acho que não há saída... Talvez seja o destino.|Adeus... Haon...!
+590 No fim, você sempre foi só um demônio...?|Patético...
+591 Certo! Vamos nessa!
+592 @... Eu... grrraaaagghh... me lembro... de tudo...|Me... perdoe...
+593 Haon... era o Sino da Alma?!
+594 Não pode ser... Haon era o Sino da Alma...?
+595 Haon virou o Sino da Alma!!
+596 Espere! Reon!!
+597 Espere, Reon! Só um momento!
+598 Reon, espere!!
+599 Calma lá... a diversão está só começando.|Não se mexa...
+600 Haon!!
+601 Grgg! Rrraaaggghh... Ha... oh... ma... ru...?
+602 Isso mesmo! Sou eu, Haohmaru! Você lembra, não é...?
+603 Haohmaru...? O cheiro da senhora Bizuki...!
+604 Haon! Você demorou...
+605 Grgg! Grrruuuhhh... Na... ko... ru... ru...?
+606 Isso mesmo! Sou eu! Por favor, lembre-se! Haon!
+607 Nakoruru... O cheiro da senhora Bizuki?|...! O cheiro da Nakoruru!!
+608 Haon...!
+609 Grgg! Grrauhhh... P... Poppy...?|Galford...?
+610 É isso! Sou eu! Você se lembra?|Sei que você me entende, Haon...
+611 Poppy... Galford... O cheiro da senhora Bizuki...?!|...! Poppy! Galford!
+612 Isso aí, Haon! Está tudo bem! É isso!
+613 Grgg! Grrauhh... P... Pak... Pak...?
+614 Isso mesmo! Ele é o Pak Pak! Você se lembra de mim?
+615 Cham Cham...? O cheiro da senhora Bizuki?!|...! O cheiro da Cham Cham!
+616 Isso! Muito bem, Haon!!
+617 Grgg! Grraaauhhh... Uk... Ukyo...
+618 Sim! Sou eu! Você me entende, Haon...
+619 Ukyo... O cheiro da senhora Bizuki?!|...! O cheiro... do Ukyo!
+620 Haon! Você se lembrou!
+621 Grgg! Grraauhhh... Genjuro...?
+622 Hah! Ainda não se lembra?
+623 Genjuro... O cheiro da senhora Bizuki...!|...! O cheiro do Genjuro!|Eu... eu odeio esse cheiro!
+624 Heh! Você também não cheira a flores...!
+625 Ohhh... Eu... fiz... coisas... boas...|Muitas... almas... para a senhora... Bizuki...|Grrgg!
+626 Haon... você...
+627 Haon, você...
+628 Onde... está a senhora Bizuki...?
+629 Quer dizer que... não se lembra de nada?
+630 Quer dizer que... não se lembra?
+631 Eu fiz... muitas coisas boas...|Sou demônio... mas queria... ajudar as pessoas...
+632 Haon... está... acabado...
+633 O quê?! É a voz de Mizuki!
+634 Não pode ser! É a voz de Mizuki!
+635 @! Grrggghhh!! O que significa|isto?!
+636 Dê para mim! Toda a sua energia maligna...!!|Hahahahaha! Haon!!|Seu desespero e remorso cresceram por dois séculos!
+637 Mizuki! Grrrrggghh! É você, Mizuki?!
+638 Esqueceu? Você é o próprio Sino da Alma encarnado!|Hahahaha! Exatamente como desejou!
+639 Grgg! Gruhhh...!|Como... assim...? Eu sempre lutei contra você...
+640 Haon... é o Sino da Alma?! Não pode ser!|Ele está lembrando...! Haon enfim está se lembrando!
+641 Haon... era o Sino da Alma?! Não...!|Ele se lembra! Enfim sabe quem é de novo!
+642 Haon é o Sino da Alma?! Ah, meu Deus!!|Ele se lembra! Enfim sabe quem é de novo!
+643 Haon... é o Sino da Alma?! Que loucura!|Ele enfim voltou a ser bonzinho! Achei que íamos brincar!
+644 Haon... é o Sino da Alma? Não pode ser!|Mas ele se lembra! Enfim sabe quem é de novo!
+645 Haon é o Sino da Alma?! Não brinque comigo!|Está só fugindo de novo, Mizuki! Sua covarde!
+646 Atenção! Temos que eliminar o sino!|É perigoso demais deixá-lo assim! Destruam-no já!
+647 Haohmaru!!
+648 Nakoruru!!
+649 Galford!!
+650 Cham Cham!!
+651 Ukyo!!
+652 Genjuro!!
+653 Droga!!
+654 Eu sinto tanto...
+655 Você está louca!!
+656 Sua boba!!
+657 Nãããããão!
+658 Bah!
+659 @... Mizuki... me venceu...? Eu fiz... tanto mal...?|Se fiz... me perdoe! Grgg... A... adeus...!
+660 Nakoruru...
+661 Galford...
+662 Cham Cham...
+663 Ukyo...
+664 Por favor... cuide... da senhora... Bizuki!!
+665 Harraaaaaahhhhh! Hahahaha!|Eis o destino de quem ousa se opor a mim!|Eu os espero no Templo Negro de Osorezan!|Venham, se querem apressar o seu fim inevitável!|Hahahaha!
+666 Maldita Mizuki!!!|Não acredito nisso...!|Espere só, seu monstro desprezível!|Quando eu acabar, não vai sobrar nada para enterrar!
+667 Para que acha que existem os corações e as almas?!|Você despreza a vida... mas nós temos um propósito!|Pela graça da Mãe Natureza, seguimos vivendo!|Você vai pagar por isto! Eu juro!!
+668 Grrrrr...! Maldita Mizuki!|Não vou deixar você escapar desta!|Eu juro... em nome da justiça, você vai pagar!!
+669 Grrraaaaahhhh! Agora fiquei brava de verdade!|Espere só!|Vou bater tanto que nem as formigas vão querer você!
+670 Maldita Mizuki! Farei você pagar por isto!|O seu reino de terror acaba aqui!|Meu corpo falha... mas acharei forças para enterrá-la!
+671 Mizukiiii!! Por que não luta comigo de uma vez?!|Por que sempre foge?! Me enfrente, covarde!
+672 O que foi aquilo?|Tem muita coisa aqui que não entendo...|Mas tudo bem. Obrigado pela ajuda.
+673 Foi magnífico! Muito obrigado!|Talvez agora as coisas comecem a voltar ao normal!
+674 ...Haon...
+675 Sem os demônios... e sem os Kyuuin também...|Agora vamos ver mudanças de verdade por aqui!
+676 Não seja tão ingênuo!
+677 Eu vou ficar aqui...
+678 Se precisarem de mais alguma coisa, é só gritar...|Ou melhor, apareçam quando quiserem!|Cuidado por aí...|Até mais...
+679 Vão indo para a pousada... tenho que fazer uma coisa...
+680 Oshizu! É você?!
+681 Ha... Haohmaru!
+682 O que está fazendo aqui?
+683 Eu pergunto o mesmo... mas estou tão feliz em ver você!|Ainda mais são e salvo, com toda essa confusão...
+684 Como assim?
+685 Você não sabia? Edo foi atacada por demônios...|A situação lá é terrível!
+686 Muita gente veio se refugiar aqui...|Todas as estradas para o leste foram fechadas!
+687 Sério?
+688 Bem, não havia ninguém aqui para ajudar!
+689 Acho que sim...
+690 Ah, não me olhe assim! Você, mais do que ninguém, sabe:|é o meu jeito de ser...
+691 Mas eu me preocupo com você...
+692 É que eu... hã... (suspiro)...
+693 Ah, você...
+694 Quando eu partir, vou matar a origem dos demônios...
+695 Não há recompensa, a não ser fazer o bem para o povo.|Parece estranho...?
+696 Não... é bem o que você diria.
+697 Oshizu... este mundo é enorme!|Estive em outros países!|Vi e aprendi tanta coisa!|Um dia, conto tudo para você!
+698 . . . Está bem!
+699 Já resolveu o que tinha para fazer, Haohmaru?
+700 Já... puxa, que dia lindo, não?|Ninguém é dono do céu, eu acho...
+701 Com sua licença... poderia ir na frente até a pousada?|Preciso resolver uma coisa...
+702 Kei! É você?
+703 ...?! Ukyo!
+704 Eu... vim com o meu pai. Mas estou tão feliz em vê-lo...|Senti a sua falta...!
+705 Kei...! Volte para Osaka imediatamente, eu insisto!|Não devia estar viajando agora.
+706 Apenas busco a Flor Suprema...|Aquela que floresce nas profundezas do próprio Inferno...
+707 Ukyo... você lembrou que eu disse que amo flores...!
+708 Você iria tão longe para me fazer feliz...!
+709 Eu ainda não estava pronto para vê-la...
+710 Ukyo...|Você é mais importante para mim do que qualquer flor...
+711 Kei... tudo o que sempre busquei foi a sua felicidade.|Nem mais, nem menos...
+712 Se for possível... volte para casa, por favor!|Com licença.
+713 Ukyo!
+714 Ukyo...|Por favor, cuide-se... estarei esperando por você...
+715 Ukyo... já resolveu o que tinha para fazer?
+716 Sim...|Na cidade das flores... a mais doce de todas...|fica sempre sozinha.
+717 Ukyo... você está ainda mais pálido que de costume...|Está tudo bem?
+718 Aqui é a mansão de Ayanokouji Hisamaro.|O que desejam?
+719 Quero saber o motivo do bloqueio!
+720 Vim fazer uma pergunta...|Mais exatamente, o motivo do bloqueio da cidade.
+721 Eu esperava descobrir o motivo do bloqueio.
+722 Queremos saber por que a cidade foi bloqueada!
+723 Viemos perguntar a ele por que bloquearam a cidade.
+724 Quero saber por que a cidade toda está fechada.|Então, por quê?
+725 Ah, entendo... bem, é só uma defesa contra os demônios.|Se precisam mesmo passar, então entrem!|O senhor Hisamaro terá prazer em explicar tudo.
+726 Entrem, por favor. O senhor Hisamaro está lá dentro.
+727 Olá! Hoje temos arroz com matsutake!|Só 100 GP a porção! O que me dizem?>Sim>Não
+728 Olá! Que tal arroz com broto de bambu?|Só 50 GP a porção! O que me dizem?>Sim>Não
+729 O que acharam? Gostoso, não é? Recuperou SP!
+730 Ei, opa! O dinheiro não é suficiente.
+731 Ah, tudo bem...
+732 Sinto muito... não temos mais nada para vender...|Peço desculpas pelo incômodo.
+733 Ah, viajantes... de onde vocês vêm?|Já que ninguém pode sair da cidade, que tal descansar?
+734 Os Kyuuin e o senhor Ayanokouji estavam por trás de tudo...|Estou pasmo.
+735 Foram vocês que venceram o monstro na Grande Ponte...|Foi um trabalho incrível! Obrigado!
+736 Entendo...|Bem, esperamos vê-los de novo.
+737 Obrigado!
+738 A lâmina que você trouxe cheira a sangue.|Nada do que temos aqui chega perto dela...|Receio que não possamos ajudar...
+739 Estou ocupado com a próxima obra! Essa vai espantar todos!
+740 Oh, céus... o dinheiro não é suficiente.
+741 Não deixem de vir dar uma olhada!
+742 Não acha que está quieto demais por aqui?
+743 É um pouco estranho...
+744 Sim... o ar está estranho...
+745 Não me diga que perdeu a coragem!
+746 Estou com um mau pressentimento...!
+747 Eiiiii! Moço! Diga alguma coisa!
+748 Ora, o que temos aqui? O que os traz a mim?|Dada a situação atual...|eu teria que dar uma permissão especial para saírem.
+749 Que besteira é essa?! Temos que achar o Sino da Alma!|Se não for destruído, o seu bloqueio não serve de nada!
+750 Ah, vocês são bem espertos, mas Kyo está em boas mãos!|É protegida por adivinhos da mais alta ordem!|E já procuramos o Sino da Alma há algum tempo!
+751 O quê?!|Então você sabe onde está?!
+752 Hahaha! Como são ingênuos! Ainda não perceberam?
+753 Venham, então! Corram de cabeça para a sua ruína!
+754 Droga... parece que Hisamaro fugiu! E agora?
+755 Hisamaro escapou... e agora, o que fazemos?
+756 Ei! Ele fugiu... que frustrante...
+757 Bah, que covarde! Ele escapou...
+758 Droga! Hisamaro acha que pode fugir dos olhos da justiça!
+759 Hein? Aonde foi o velho? Que estranho...
+760 Que diabos está acontecendo nesta cidade?|Que tal investigar o pagode ao norte?
+761 Vamos destruir aquele sino!
+762 Acho que... não temos escolha...
+763 Alto lá!|Todas as coisas estranhas que os poderosos têm feito|estão ligadas aos Kyuuin!
+764 Se os Kyuuin estão metidos nisso, tenho ainda mais|motivos para dar uma boa surra neles!
+765 Hah hah hah hah hah hah!|Sinto o cheiro! O fedor! O fedor do demônio!!
+766 Vocês! Demônios, todos vocês!! Hah hah hah hah hah hah!!
+767 Ou iam pagar... se tivessem tanto dinheiro.
+768 Aquele monge grandão não tem jeito mesmo!
+769 O senhor Hisamaro está lá dentro...
+770 O senhor Ayanokouji Hisamaro está por aqui.
+771 E então? Não é incrível? Eu chamo de...
+772 Boneco instantâneo... o único e inigualável Neo Print!
+773 Um dos meus melhores trabalhos!
+774 ...É só isto?
+775 Hã...!
+776 Vamos, vamos embora.
+777 ...Acho que está na hora de ir.
+778 Vamos sair daqui.
+779 Vamos, pessoal!
+780 ...Vamos indo?
+781 ...Que coisa mais idiota.
+782 Voltem logo! Estou fazendo algo ainda mais incrível!
+783 Entrar?>Sim>Não
+784 Esta é a mansão Ayanokouji, mas o senhor Hisamaro saiu.|Talvez possam voltar em outra hora.
+785 O qu...! Ukyo!|Você está envolvido com essa história de demônios?
+786 É... uma jornada egoísta, confesso...
+787 No fim, voltarei para o seu lado...|Isto eu juro, com os céus por testemunha...
+788 O que aconteceu?
+789 Maldita Mizuki! Que diabos o xogunato está pensando?!
+790 Oh, céus... Haohmaru... você está metido nisso?
+791 Ei, vamos tomar um saquê!|Faz tempo demais que não bebemos juntos!
+792 Meus companheiros Caffeine estão no limite!
+793 E a senhora Bizuki?
+794 Oh! Temos que protegê-la...
+795 E onde está Hion? Grgghh!|Por... por que...?
+796 O que... aconteceu comigo?
+797 Que lugar é este? Onde está a senhora Bizuki?
+798 Se não estivéssemos aqui... essa história de Haon e Kyuuin|ainda estaria acontecendo! Aquele último era...|só um comparsa de Mizuki! Mas quem...
+799 Tenho que admitir, gosto de vocês!|Nada mal, nada mal mesmo! Hahaha! Se bem que...|nós, Caffeine, não temos espíritos fortes como os seus...
+800 Espere um momento!
+801 Reon... Já chega... Não diga mais nada...
+802 Reon...! Já chega...
+803 Reon! Já chega...
+804 Reon! Acho que já chega...|Nada mais precisa ser dito...
+805 Reon! Já chega... Não diga mais nada...
+806 Em nome de Kamuy, o que está fazendo aqui?|Você me assustou.
+807 Ah, bem-vindos ao Teatro Hashimoto!|Com a cidade bloqueada, os viajantes querem diversão!|É para isso que estamos aqui! E temos o incrível...|O sensacional Shamisen Tarou no palco!|Só 200 GP a entrada! Podem entrar!
+808 Venham, honrados clientes! Se virem um só show em Kyo...|que seja o de Shamisen Tarou!|Se perderem, vão se arrepender pelo resto da vida!|Só 200 GP a entrada! Uma pechincha!
+809 Pensei em descansar depois da confusão na ponte...|Mas o Teatro Hashimoto está lotado!|Já ouviram a doce voz de Shamisen Tarou?|A entrada é uma ninharia! Só 200 GP!
+810 Entrar?>Por que não?>Não quero
+811 Podem entrar...
+812 Sinto muito... Shamisen Tarou é assim mesmo...|Talvez isto compense o incômodo...
+813 Pelo visto, o senhor Tarou não está a fim de cantar...|Então posso tirar um cochilo... heh heh...
+814 Hoje temos um dos melhores artistas do Japão!|Com vocês, o estimado... Shamisen Tarou!|Ouçam-no cantar o coração dos samurais!
+815 É... acho que não estou com vontade de cantar agora.|Desculpem.
+816 Quando houver paz de novo, eu canto!
+817 Oh, céus! Oh, céus!
+818 Mil desculpas! Não há justificativa para isto!
+819 Por favor, não fiquem bravos!
+820 Recebeu de volta o valor da entrada.
+821 Mas, quando houver paz de novo... não tenho dúvida...|Shamisen Tarou vai cantar Para o Céu para vocês...
+822 Nasci em Kyo... Será que estava sonhando de novo?
+823 Meu pai era um nobre? Ora! Nem conheço o rosto dele...
+824 Tem um grandalhão no refeitório... Quem será ele?|Acho que disse ser dos Caffeine... hum.|Pode ter dito que se chama Gaira... eu acho.
+825 Pensei em dar uma volta lá fora...|mas tenho muito medo de sair da cidade!
+826 Quê... estamos em Kyo?!
+827 Voltamos até o Japão!
+828 Estamos... de volta ao Japão...
+829 Ei, vejam! Voltamos até o Japão!
+830 Voltamos... até o Japão!
+831 Japão! Japão! Voltamos!
+832 Ao que parece... voltamos ao Japão...
+833 Hein...?! Sinto um Sino da Alma!
+834 Shamisen Tarou estreia nova canção no Teatro Hashimoto!
+835 Ruptura Sagrada!!
+836 Estou esperando aqui há um tempo, pois queria agradecer.|Temos uma grande dívida por salvarem a nossa cidade...|E por mostrarem a todos o verdadeiro espírito samurai.|Talvez nunca cheguemos aos seus pés,|mas vocês nos deram um exemplo a seguir!
+837 Samurai, é...?
+838 Samurai... você diz...?
+839 Samurai...!
+840 Samurai... você diz...
+841 Samurai? Puxa! Que legal!
+842 Heh... me poupe.
+843 ...Samurai...
+844 Estamos mais decididos do que nunca a proteger Kyo.|Com Kanto toda destruída pelos demônios, temos medo...|E ainda há Rashoujin Mizuki, mas vamos resistir!|O espírito samurai sempre vencerá!
+845 Quer ir para o lado norte da cidade?>Sim>Não
+846 Por ordem do senhor Ayanokouji, ninguém pode sair da cidade!|Peço desculpas, mas vocês têm que voltar!
+847 Adivinhação... Caffeine ou Kyuuin...
+848 Os nobres querem capturar algum tipo de monstro...|Para ser sincero, não entendo direito.
+849 Gaira é boa gente, mas tem pavio curto...|Hoje mesmo brigou feio com um amigo!|Acho que ele gosta de discutir...
+850 Que confusão... estou tão confuso...
+851 Kyo está envolta em uma espécie de barreira espiritual...|Sei não... para mim, parece coisa de demônio!|O que os adivinhos estão fazendo?
+852 Não há demônios lá fora de verdade... né?
+853 Os Caffeine andam muito ocupados...|É hora de mostrar o que sabemos fazer!|Passem pelo lado norte da cidade!
+854 Vem muito barulho do lado norte da cidade...|Me dá arrepios...
+855 Parece que todos os Caffeine foram para o norte...|O que será que está havendo?
+856 Estou confuso... e isso está me enlouquecendo!
+857 A barreira espiritual de Kyo está agindo estranho!|Mais do que o normal! Algo está acontecendo...
+858 Os adivinhos Caffeine... estão protegendo a cidade!
+859 Vocês deviam relaxar e aproveitar.
+860 Esses Caffeine são bem durões...|Mais do que eu imaginava!|Agora a cidade pode relaxar um pouco de novo...!
+861 Longe... no sul de Kyo... um poder das trevas cresce...
+862 Podem levar um recado? Preciso de uma adivinhação!|Mais exatamente: que cor de roupa devo usar em Osaka?
+863 Eu... preciso ver o senhor Caffeine Gaira...
+864 Kyo foi bloqueada bem quando o senhor Gaira voltou!|O que houve?
+865 Há demônios na cidade! Onde vamos nos esconder?!|Por favor! Vocês têm que me dizer!
+866 O s-senhor Gaira está lutando com os demônios...|O que vamos fazer?! Será que ele vai ficar bem?
+867 Ai, céus! Ai, céus!|O senhor Gaira foi ao norte lutar com demônios! Que aflição!

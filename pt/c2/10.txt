@@ -1,0 +1,391 @@
+3908 Sir Sieger... não pode!
+3909 Não, não! Você tem muito o que fazer aqui!|Deixe Mizuki com a gente!
+3910 Não deve! Ainda há tanto para você fazer aqui!|Por favor, deixe Mizuki conosco!
+3911 Não, não, não! Você ainda tem uma missão importante!|Deixe que a gente cuide de Mizuki!
+3912 Você ainda tem muito a cumprir na sua missão.|Permita que nós resolvamos as contas com Mizuki.
+3913 Nã-não! Nada de deixar a sua esposa triste!|Deixe Mizuki com a gente!
+3914 Heh... Mizuki é minha. E só minha.|Acha mesmo que você teria alguma chance?
+3915 D-de todo modo, ainda há tanto a fazer aqui...|Por favor, deixe Mizuki conosco.
+3917 O Escudo Xianbara começou a ressoar em resposta!
+3945 Finalmente, o Sino da Alma!
+3946 Pelo toque deste sino...|que a minha vontade seja feita!
+3947 Este lugar está infestado de monstros!|Fiquem alertas! Não será fácil derrubar esta criatura!
+3948 Estou preocupado com Lou, então vou na frente!
+3949 Agora, morram!! Libertem o seu medo e o seu desespero!
+3950 Mmrrrrgghh... St... Ger...main...
+3951 Mmrrgggghh... a... mais forte... criação...|Rrggghh...
+3952 Hum... entendo...|Bem, por ora, ao menos, podemos descansar um momento!
+3953 Vamos lá, pessoal!|Ao menos por enquanto, temos o que comemorar!|Deem-me a honra de tirar todos nós daqui.|A bebida é por minha conta! De volta à hospedaria!
+3954 Heh heh... agora falou a minha língua!
+3955 Sim... se puder, por favor.
+3956 Uhuu! Parece uma festa bem divertida!
+3957 Haha... um convite mesmo irresistível.
+3958 Ebaa! Hora de comer!|Bater nos malvados sempre me dá uma fome danada!
+3959 O que me diz, Genjuro...?
+3960 Nem pensar. Não tenho interesse em beber com vocês.
+3961 Entendo... bem, é uma pena...
+3962 Eu... com licença, Sir Lou! Maldito Genjuro... espere!
+3963 Esta igreja virou um parque de diversões de demônios...
+3964 Então a sombra de St. Germain chega até Paris...
+3965 A coisa parece feia, Sir Sieger.
+3966 É aqui que isto acaba, St. Germain!|A ameaça que varre toda a Europa morre aqui, em Paris!
+3967 Parece que eles também lutam contra Mizuki...
+3968 Ah, que bom... aliados são sempre bem-vindos!
+3969 Esperem! Tem alguma coisa... aqui...
+3970 Ei, vamos brincar de esconde-esconde! Não sou eu quem|procura! Tá, vou me esconder!
+3971 Vocês... dão um pouco de medo. Mas posso pedir uma coisa...?
+3972 Hein? Qual é a dessa criança?
+3973 O que... o que uma criança faz aqui?
+3974 Ah! Ei, criança, é perigoso aqui!
+3975 O que uma criança estaria fazendo aqui...?
+3976 Hein? E essa criancinha? Hum...
+3977 Ei... aqui não é perigoso para uma criancinha?
+3978 Ih! Me acharam!|Tá, querem que eu procure vocês agora?
+3979 Haha, que pena! Estou aqui!|Agora têm que me procurar de novo!
+3980 Uau! Me acharam?! Tá, a próxima vai ser bem difícil!
+3981 Nossa, vocês são bons! Só mais uma vez, tá?
+3982 Obrigado por brincarem comigo.|Eu... eu tenho que ir agora...
+3983 No começo, tive medo... mas vocês são bem legais.
+3984 Bem... foi divertido...|A d e u s . . .
+3985 Esperem! Sinto alguma coisa!|É algum tipo de magia!
+3986 O quê...? Bem, não tem jeito.|Vamos ter que seguir em frente!
+3987 Como se isto fosse me deter.
+3988 A estrada é longa, e muitas as barreiras...|Envolta em névoa, com inimigos à beira...|Acharemos o nosso caminho.
+3989 Bem, não podemos deixar isto nos deter.
+3990 Que diabos...?|Ah, bem... vamos em frente!
+3991 Opa! O que é isto...?|Ah, bem... o jeito é seguir em frente!
+3992 Muito bem, seus vagabundos! Escutem!|Deve ter muito mais tesouro bom dentro do|Palácio de Versalhes.
+3993 Uhuu! É isso... chefe?|A garota de antes tinha uma joia com cara de cara!
+3994 É! Aposto que vale uma fortuna!
+3995 Imbecil! Compre todo o sorvete que ela quiser depois!|Depois que a gente saquear o palácio!
+3996 Boa, chefe! Você é o cara mais esperto do mundo!
+3997 Pode apostar!
+3998 Hã... Pa... Paris é muito bonita, não é?
+3999 Já falei, você tem que dizer très bien!
+4000 Hein...? Quem diabos são vocês? Humanos aqui...?|Nunca pensei que alguém teria peito de vir nos achar...
+4001 E o que vocês querem? A relíquia dos Corday?|Não vi, não.
+4002 Não vimos, não!
+4003 O quê, isto aqui?
+4004 Ahhh, essa relíquia. Como será que veio parar aqui?!|Bem, se querem, venham pegar!
+4005 Earthquake! Eu sabia que você estava metido nisto!
+4006 Ué, agora sou famoso? Como você me conhece?
+4007 Desculpa! Desculpa! Calma aí!|Está aqui a tal relíquia! É toda sua! Pode levar!|Só não me mate!
+4008 Fiquem com essa porcaria! Eu vou dar o fora!
+4009 Vamos dar o fora! Vamos dar o fora!
+4010 Isso não vai ficar assim! Não vai ficar assim!
+4011 Tá, desta vez a gente pega leve! Que pena...
+4012 Recuperou a Relíquia Corday!
+4013 Heh heh, vocês não são ruins! Mas agora vão ter que me encarar!
+4014 O quê, de novo...?! Bem, não temos escolha. Vamos!
+4015 Há baús escondidos em volta desta igreja... miau...
+4016 Os humanos lá dentro são tão barulhentos... miau...|Dá para fazer alguma coisa...?
+4017 Miau! Já sabem?|Uma celebridade humana de Paris serve aos demônios! Miau!
+4018 Miau!
+4019 (ronrom)... miau?
+4020 Miau...
+4021 @ obteve MegaErva!
+4022 @ obteve Pedra da Alma!
+4023 @ obteve Brincos do Ladrão!
+4024 @ obteve Cachecol!
+4025 @ obteve Botas de Couro!
+4026 Venham logo ao Templo do Sol! E que o Sino da Alma de|Mizuki beba até se fartar do seu medo...
+4027 Para abrir a porta do Templo do Sol...|vocês vão precisar da Banana de Ouro.
+4028 O sino que os demônios trouxeram está enlouquecendo tudo.|Por favor, tomem muito cuidado.
+4029 O demônio no topo está enlouquecendo os espíritos!|Costumam ser pacíficos, mas agora atacam quem virem!
+4030 O pesadelo sem fim enfim acabou...|Vocês têm a minha eterna gratidão!
+4031 Agora o Monte Halehale pode voltar ao normal!|Obrigado!!
+4032 Ainda há demônios vagando lá fora!|Por favor, tomem cuidado!
+4033 Antigamente, havia muitas bananas aqui.|Mas os demônios andam comendo todas!
+4034 Eu vi! Eu vi a Banana de Ouro! Estava no topo da montanha!
+4035 Nós, espíritos, estávamos sob uma vontade demoníaca...
+4036 Muito obrigado por nos libertar!
+4037 Abençoados sejam os guerreiros!
+4038 Obrigado pelo seu heroísmo aqui!
+4039 Quem busca a Banana de Ouro deve passar neste teste...|Ela só será dada a quem for bravo e leve de coração!
+4040 Quem busca a Banana de Ouro deve passar neste teste...|Só os corajosos serão levados pelo Deus Sol!|Prepare-se!
+4041 Quem busca a Banana de Ouro deve passar neste teste...|Arme-se de coragem e atravesse o vazio!|Prepare-se!
+4042 Certo! Vamos nessa!
+4043 Não vou desistir tão fácil! Vamos lá!
+4044 O poder da justiça vai me guiar!
+4045 Estou com um pouco de medo... mas vou! Yaaaahh!
+4046 Uaaaahhh... bananas!!
+4047 Mãe Natureza... por favor, olhe por nós...
+4048 Mãe Natureza... por favor, atenda ao meu chamado!
+4049 Uma banana...? Será mesmo a Flor Suprema...?
+4050 Você só pode estar brincando.
+4051 Vamos, Genjuro!!
+4052 Ei, espera um segundo...!!
+4053 Já chega desta maluquice.|Se quiser ir, vá sozinho.
+4054 Mais uma vez, Genjuro!
+4055 Está querendo nos matar?!
+4056 Opa! Que diabos... a gente não caiu?!
+4057 Uau! Inacreditável!!|A justiça abre o caminho mais uma vez!
+4058 Pak Pak! A gente está voando! Que máximo!
+4059 Não consigo ver, mas sinto...|Deve ser a vontade da Mãe Natureza...
+4060 Não caímos...?! Isto é...
+4061 Hein?!
+4062 Oh!!
+4063 Ai!
+4064 Aiii!!
+4065 Como eu suspeitava...
+4066 O que está fazendo, Genjuro? É para o outro lado!
+4067 É aqui! O Lago das Enguias! A enguia elétrica está aqui!
+4068 Nossa, parece tão quentinho... Ei...|Que tal a gente parar aqui um pouquinho?
+4069 Rimururu!|Isso não é nada apropriado!|Não viemos até aqui para você tomar banho!
+4070 Ah, vai, mana... que mal tem? Sério!
+4071 O que eu faço com você...? Ah, tudo bem.
+4072 Acho que uma pausa não faria mal!
+4073 Melhorei depois de comer uma enguia daqui!
+4074 As enguias elétricas daqui não são perigosas?
+4075 Ah, não vai acontecer nada!
+4076 Quem disse isso...?!
+4077 Obteve Banana de Ouro!
+4078 Você ouve a voz dos espíritos, não é?|É naquela árvore flutuante que nasce a Banana de Ouro.
+4079 Meus amigos foram todos mortos pelos demônios.|Consegui chegar até aqui, mas agora estou preso...|Diz a lenda que, se alguém corajoso falar no penhasco lá|em cima, terá resposta. E sei que há uma pedra sagrada lá...
+4080 Eu imploro!|Por favor, matem os demônios que infestam esta montanha...|e devolvam a paz a toda Greenhell!
+4081 Uau! Essa é a Banana de Ouro!
+4082 Só quem traz a Banana de Ouro pode ver Lorde Quetzalcoatl.|Com ela, dá para entrar no Templo do Sol.|Deve ficar acima das nuvens, no topo da montanha...
+4083 Este é o domínio sagrado de Lorde Quetzalcoatl...|Nenhum ser ou ato maligno é permitido aqui...
+4084 Portadores da chave sagrada... a Banana de Ouro!|Fé aos de coração forte!
+4085 Devo agradecer por abrirem a porta para mim!|Sou Xibalba, e entreguei esta montanha aos demônios!|Só o templo ainda me barrava!|Fico grato! Agora vou destruí-lo por Mizuki!|Ahahahaaa!
+4086 E o Sino da Alma também já está no lugar!|Será perfeito para reunir desespero e medo...!
+4087 Ei, desgraçado! Espere aí!
+4088 Volte aqui, covarde!
+4089 O quê?! Não vou deixar isso acontecer!!
+4090 Ei! Espere! Não vou deixar você fazer isso!
+4091 !|Parado aí! Aonde pensa que vai?!
+4092 Em outras palavras... você só me usou para o que queria.|Vai pagar por isso.
+4093 Heeheehahahahaha...|Almas cheias de terror, afogadas no medo... venham a mim!
+4094 Tudo por Mizuki!
+4095 Então os humanos vieram ser a minha comida! Ahahahaaa!
+4096 Hahaha!|Sabia que viriam aqui! Desculpem a demora!
+4097 Sieger!
+4098 Seu idiota!!
+4099 Parece que cheguei bem na hora!|Com esta montanha não se brinca!
+4100 Saia daqui!
+4101 Que delícia! Mais oferendas para Mizuki!
+4102 O quê...?! Vim para ver Mizuki destruída pelas minhas mãos!
+4103 Fiquem alertas!
+4104 Mais oferendas para Mizuki! Que delícia!
+4105 Quem diabos pediu a sua ajuda?|Saia do meu caminho!
+4106 Bah! Só me importa esmagar Mizuki eu mesmo!
+4107 Atrapalhe, e eu corto você como a qualquer inimigo!
+4108 Claro!|Só lembre que essa lâmina corta dos dois lados!
+4109 Já chega, vocês dois! Vamos!
+4110 Meu espírito sombrio... para Mizuki...!
+4111 Afastem-se. O Sino da Alma é responsabilidade minha.
+4112 Para trás!
+4113 Quê...?! Uma mulher? Quem diabos é você?!
+4114 Opa! Nossa, ela me dá arrepios!
+4115 ...! Uma aura tão incrível de maldade...|Será que é...!
+4116 Quem é você...?!
+4117 ...Uma mulher? Que estranho...
+4118 Hahahahaha!!! Meu nome é Rashoujin Mizuki!|O desespero... medo... ódio... e rancor do mundo...|me trouxeram de volta das profundezas do abismo!|Hahahaha!|Enfim, as pedras mágicas são minhas! Agradeço!!
+4119 Você é Mizuki...?!
+4120 Mizukiiii!!
+4121 Mizuki...?|É você quem está fazendo mal a toda essa gente!
+4122 Eu sabia! Mizuki!!
+4123 Você é... Mizuki...
+4124 Quê...|Então Mizuki é uma mulher?! Interessante!
+4125 Hahahahaha!|A Pedra Palenque vai me alimentar de poder...|E a Pedra Tanjir vai me deixar corromper até a mais|sagrada das energias...|Hahahahaha!|Venham a mim!
+4126 Droga!
+4127 Hahahaha!|A energia das duas pedras agora me pertence!|Hahahahaha!
+4132 Então você está por trás de tudo... Juro que vou destruí-la!
+4133 Mizuki! Vou ter a sua cabeça!
+4134 Hahahaha! Vocês, humanos, nunca deixam de me divertir!|E agora... vão me dar mais do que diversão!|Hahahahahaha! Parados!
+4135 Quê... que diabos...?!
+4136 Sieger!!
+4137 Que espírito poderoso! Que ele se una ao Sino da Alma!
+4138 Aaaaarrrrrggghhh!!!!
+4139 Esqueça de mim! Destrua logo essa coisa maldita!|Reon!!!
+4140 Mm! Nada é tão delicioso quanto a alma de um bravo em desespero!
+4141 Pelo toque deste sino...|que a minha vontade seja feita! (Adeus... Sieger!)
+4142 Esse sino...?! Você... Rakkkkkk?!|E s s e   s i n o . . . ? Esse sino... Esse sino!|Como você tem isso?!
+4143 Mesmo que eu morra... só quero que os meus amigos vençam!|Sempre quis uma morte nobre em solo estrangeiro... Adeus!
+4144 Siieeegeeerrrr!!
+4145 Siieeegerrrr!!
+4146 DROGA!!
+4147 O sino de Reon foi destruído...
+4148 Eu... eu...|Eu falhei com ele... Eu o matei...
+4149 Re... Reon?
+4150 Ei...?
+4151 ???? Reon?
+4152 Reon...?
+4153 Por que não riem de mim?! Falhei quando ele mais precisou!|Todos esses anos... todo esse treino... e para quê?|Sempre tive orgulho da minha missão... do meu sangue...|E, no fim, não tive nenhum poder para salvá-lo...
+4154 Ele se foi... e o meu sino também foi destruído!
+4155 Até o meu sino sagrado foi destruído...
+4156 Você não pode se culpar por tudo...|Você não estava só no que aconteceu... entendeu?
+4157 Reon, escute! Eu entendo como se sente...|Todos entendem. Mas você fez o que era preciso.|Temos que seguir em frente... Ninguém mais tem chance.|Não desista de nós agora...
+4158 Reon! Eu...|...
+4159 Reon! Quer dizer que vai desistir agora?!|Não podemos parar, e você sabe disso melhor que ninguém!
+4160 Reon... a morte é uma das poucas certezas deste mundo...|Não escolhemos quando... mas temos alguma voz no como.|Sieger morreu por um motivo... Vai tirar isso dele?|A morte não nos é dada a conhecer...|como a cerejeira não sabe quando a sua flor vai cair...
+4161 Sentimentalismo tolo. O fraco morre e o forte vive.|Nem mais, nem menos.
+4162 Desculpe... Nakoruru...
+4163 Você tem a força para repelir a escuridão que avança...|Precisa acreditar nas suas próprias chances...
+4164 Sieegeeerrrr!
+4165 Sir Sieger!!
+4166 Cale a boca! Chama isso de desespero?!|Reon, o que está fazendo?! Destrua o sino...|ou muitos mais vão sofrer!|Vai deixar Mizuki ficar com esse poder?!|Você sabe o que tem que fazer!
+4167 Que droga...
+4168 Reon!!!
+4169 Homem estúpido...
+4170 Hahahaha... mais humanos, sedentos de ouro...|Mas aqui só a morte os espera... e eu a darei.|Hahaha... afoguem-se nas profundezas do terror!
+4171 Urrrrggh... Entrego a minha alma ao Sino da Alma de Mizuki...!
+4172 Bah... era só isso?
+4173 Nas minhas mãos, uma onda terrível de lâminas,|tudo para matar um deus. Venha!
+4174 Reon! Vamos lá!
+4175 Tenho que fazer isto... para derrotar Mizuki...|É tudo pelo que sempre vivi...
+4176 Unnngh...|Pela minha vontade...!|Por este som...|que se destrua este vaso do mal!
+4177 Obteve Chave de Muu!
+4178 Obteve 1300GP!
+4179 Obteve 500GP!
+4180 Obteve 1400GP!
+4181 Obteve 770GP!
+4182 Obteve 850GP!
+4183 Obteve 640GP!
+4184 Obteve 3200GP!
+4185 Obteve 1000GP!
+4186 Obteve 730GP!
+4187 Obteve 1280GP!
+4188 Obteve 520GP!
+4189 Obteve 980GP!
+4190 Obteve 460GP!
+4191 Agora dá para voltar a trabalhar na ponte em segurança...!|E tudo graças a vocês!
+4192 Ei! Fiquei sabendo... Foi incrível!|Nunca pensei que alguém mataria os demônios.|Sabem, há muito tesouro escondido por aqui.|Deviam levar com vocês.
+4193 Achei que não íamos sobreviver, mas agora...|Obrigado.
+4194 Mandou bem, Reon!
+4195 Heh... conseguiu mesmo...
+4196 Muito bem... Ótimo trabalho, Reon!
+4197 Muito bem, Reon!
+4198 Você conseguiu! Conseguiu, Reon!
+4199 É! Excelente!
+4200 Então isso deve resolver as coisas...|Devemos estar prontos para o próximo também!
+4201 Admito que você ficou um pouco mais forte.
+4202 Ei, Reon... você tem companhia nisto!|Pode contar com a gente.
+4203 Reon... entendo como se sente.|Mas você conseguiu!|Eu juro, vamos derrotar Mizuki!
+4204 Acho que eu também consigo! Agora a gente vai ganhar!
+4205 Viu, Reon? Eu disse!|A justiça nunca dá as costas a quem acredita de verdade!
+4206 É isso! Espere só, Mizuki...|Agora tenho companheiros!
+4207 Consegui!
+4208 Será que consigo mesmo...?
+4209 Estavam procurando alguma coisa?
+4210 Droga! Se ao menos eu tivesse o meu sino!|Não há como fazermos nada assim!
+4211 Reon...|Acho que precisamos achar outro jeito!
+4212 Bah!|Bem, isso foi inútil...
+4213 Reon...|Deve haver outra coisa que substitua o sino...
+4214 Reon...|Temos que achar outra coisa que sirva!
+4215 Reon...|Precisamos achar outro poder que substitua o sino!
+4216 Reon...|Precisamos achar outra coisa para conseguir...
+4217 Hein? O que é isto...?
+4218 O que será isto...?
+4219 O que é esta coisa?
+4220 Não funcionou...?
+4221 Hunf! Tudo isso e você não conseguiu nada!
+4222 Não... deixe-me tentar de novo!
+4223 ...Não funcionou?
+4224 Não aconteceu nada...?
+4225 Esta é a Floresta Ibara... não é um lugar agradável.|Cuidado para não tocar nas plantas, ou vão se ferir.
+4226 Obteve Maçã de Ouro!
+4227 Hah! Então esta é a Maçã de Ouro, hein?
+4228 Hunf... só pode ser brincadeira...
+4229 Deve ser a Maçã de Ouro de que o santo homem falou...
+4230 Então esta é a Maçã de Ouro!
+4231 Ah! É a Maçã de Ouro! Legal!
+4232 Você deve ser Youkihi...!
+4233 Sim! Isso mesmo! Ah, que almas deliciosas vocês têm!|Adoro a alma de um guerreiro! Ainda mais temperada...|com desespero sem fim! Agora, venham a mim...
+4234 Que interessante! E que encanto! Vocês fazem o meu coração|palpitar! Tentem ficar vivos! Tragam as suas almas aos meus|aposentos... Estarei esperando!
+4235 Meu nome é Wan-Fu!
+4236 Meu nome é Wan-Long!
+4237 Vamos à batalha!
+4238 Opa! Os dois estão sendo controlados por magia?!
+4239 Ah, não...|Os dois estão sob controle mágico!
+4240 Ah, caramba! Os dois passaram para o lado das trevas!
+4241 ...! Os dois estão sob algum controle demoníaco!
+4242 Os dois estão possuídos, ou algo assim?!|Droga! Isso me deixa muito brava!
+4243 Bah! Tolos, os dois!
+4244 Não temos escolha a não ser lutar!
+4245 Unnnngggghhh... o que houve? Eu sou... Wan-Fu...!|Onde... onde estou?! O que andei fazendo?!|Ah... dama Youkihi...|Ai, minha cabeça... não me lembro de nada!
+4246 Bah! Fracotes inúteis!
+4247 Wa... Wan-Long?!|Meu irmão! O que você fez?! E por quê?!
+4248 O que está dizendo?|Nós dois queríamos unir e governar a China!|Ah... chega disto! Você sempre foi um tolo!
+4249 Então você é Wan-Fu... Que bom ver que está bem.
+4250 Enfim se livrou do feitiço de Mizuki, hein?|Já o seu irmão, não se pode dizer o mesmo...
+4251 Enfim se livrou do feitiço de Mizuki...|Mas... o seu irmão...
+4252 Parece que o feitiço de Mizuki se quebrou!|Para você e o seu irmão!
+4253 Parece que você não é mais a marionete de Mizuki...|Infelizmente... do seu irmão não se pode dizer o mesmo.
+4254 Eba! Mizuki não controla mais o senhor!|Mas acho que o seu irmão ainda está com problemas, né?
+4255 Enfim se livrou do feitiço de Mizuki, hein? Imbecil.|Mas parece que foi só você, e não o seu irmão.|Uma pena mesmo...
+4256 Quê...? Mi... Mizuki...?
+4257 É, e não é só Pequim, não.|Ela quer devorar o mundo inteiro.
+4258 Sim... mas não se trata só de Pequim...|O mundo inteiro está mergulhando nas trevas...|O inimigo quer destruir a própria base da natureza...
+4259 Sim... mas não é só Pequim que corre perigo, cara.|O mundo inteiro logo vai ter problema com demônios.|Temos que deter Mizuki, em nome da justiça!
+4260 Sim... mas Pequim não é a única terra assim aflita.|O mundo inteiro se encherá dos servos do Inferno...|Minha busca pela Flor Suprema veio em má hora.
+4261 Aham!|O mundo inteiro logo vai ter demônio por toda parte!|Se isso acontecer... nunca mais vou poder comer banana!
+4262 Hunf... o mundo está virando o próprio Inferno.|Com a mente controlada, você nem deve ter notado!
+4263 Rrrraaaggghh!! Então quer dizer...|que eu e meu irmão... servimos a essa criatura?!|Tudo por obra da dama Youkihi...|Que vergonha sem fim! Tenho que livrar meu irmão!|Grrrrrr... Mizuki! Porei a cabeça dela numa estaca!
+4264 Mas primeiro...|Você devia dar uma passada no seu dojo!|Estão todos muito preocupados com você...
+4265 Ming Ming! Meu filho! Mas... este é o caminho do homem!|Preciso pôr ordem na minha terra, a começar por...|arrancar a cabeça da dama Youkihi!|Só então poderei aliviar o sofrimento do meu povo!|Não tentem me impedir!
+4266 Não minta para si mesmo, Lorde Wan-Fu! Eu entendo, mas...|O que é a paz? O que é a união de uma nação...?|Isso não começa num lar firme e seguro?|Ou Lorde Wan-Fu não é homem de acreditar nisso?|Deixe isto conosco, senhor! Cuide da sua família!
+4267 Hummmmmm... muito bem!|Vou deixar isto com vocês e recuar, por enquanto!|E, em troca...|vocês cuidarão da dama Youkihi... e do meu irmão!|Curvo a cabeça e lhes suplico!
+4268 Poderosos guerreiros!|Que tal receberem poderes da grande Mizuki?|Fiquem e ajudem a governar a China... o que me dizem?
+4269 Seu completo imbecil...|Eu lá tenho cara de quem quer unir uma nação?
+4270 Poder das trevas nunca deve ser usado para governar!
+4271 Nem morto! De que serve a lei se você vende a alma a Mizuki?|O único que quer governar aqui é você!
+4272 Mancharia o fundo da sua alma com a tinta do Inferno?|O que ganharia com isso?
+4273 Poder de demônio é poder do mal! Não quero nada disso!
+4274 Hah! Acho que não quero favor nenhum de um demônio!
+4275 Por favor, meu irmão! Lembre-se de quem você é!
+4276 Silêncio! Eu não tenho irmão!|Você não tem o direito de me chamar assim!|Não serei da família de um covarde desses!
+4277 Que tal superar isso e acordar de uma vez?!
+4278 Por favor! Você precisa acordar!
+4279 Vamos! Acorda, cara!
+4280 Abra os olhos!
+4281 Eeeei! Acorda, moço!
+4282 Até quando vão ficar aí falando?!|Venham cá e morram logo!
+4283 Esta nação precisa de um soberano forte que a una...|E esse soberano serei eu!|Se preciso das trevas para vencer... que assim seja.|Tenho uma causa... maior que essa moral mesquinha!
+4284 Está errado!|É mesmo essa a nação que quer construir?|Subiria ao trono pisando nas costas do povo?|Isso não é certo!
+4285 Não me dê sermão, covarde! Olhe à sua volta!|Tempos desesperados pedem medidas desesperadas...
+4286 Uma magia demoníaca está controlando você...|E você nem percebe!|Está satisfeito com alguém puxando as suas cordas?
+4287 Que triste...|Você se deixa dominar pelo mal...|Por que não consegue entender?
+4288 As palavras do senhor Wan-Fu não chegaram até você?!|O poder de Mizuki fez de você uma marionete!
+4289 O poder de Youkihi tem tanta força assim sobre você?!
+4290 Grrrrr!! Quando é que você vai acordar, hein?!
+4291 Bah... é óbvio que não adianta falar com você.|Ainda está praticamente dormindo.
+4292 Maldito Wan-Long...!|Por que tem que ser tão teimoso?|Muito bem. Se a palavra não alcança, talvez o aço alcance.|Vou surrar você como a um cão!
+4293 Hahahahahaha! Silêncio, seu tolo patético!|Muito bem! Você terá a morte de porco que merece!
+4294 Wan-Looooong!
+4295 Wan... Wan-Fu...? Acho... que eu estava mesmo dominado...|Que... que tolo eu fui...
+4296 Escute, Wan-Fu... Cuide do seu irmão.
+4297 Wan-Fu? Vamos deixá-lo cuidar do seu irmão agora...
+4298 Wan-Fu...? Vamos deixar vocês dois se acertarem.
+4299 Cuide do seu irmão agora, tá?
+4300 Hunf! Não estou aqui para bancar a babá!
+4301 Aaaaaaaarrrrrrgggghhh...!! Wan-Long...
+4302 Ah, vieram! Eu sabia que podia contar com vocês!|Suas almas serão uma bela oferenda ao Sino da Alma!|E então toda a China afundará numa onda de desespero!
+4303 Rrrrroooaaaaagghhh!|Dividam comigo o desespero de uma vida perdida por Mizuki!
+4307 Finalmente...|o Sino da Alma!
+4308 Pelo toque deste sino...|que a minha vontade seja feita!
+4309 Escute, irmão! Você precisa acordar!!
+4310 Wan-Long! Espere! Aonde vai?!
+4311 Espere aí, Wan-Fu!|Ele não está ouvindo você!
+4312 Wan-Fu!|Não podemos detê-lo... não agora.
+4313 Espera, Wan-Fu!|Talvez... ele não consiga ouvir você.
+4314 Contenha-se, Lorde Wan-Fu!|Parece que ele nem consegue ouvi-lo!
+4315 Espera, Wan-Fu!|Acho que ele não ouviu nada do que você disse!
+4316 Ah, desista de uma vez!|É óbvio que ele não ouve uma palavra sua!
+4317 Q... quê...?! Quem... quem são vocês...?
+4318 Eyaaaaaaaahhh!
+4319 Wan-Fu?!
+4320 Hum... não precisam me olhar assim...|Vou avisar à minha família que estou bem!|Porém...
+4321 Ahhhh, que delícia... uma verdadeira iguaria!|Desespero tão encorpado... medo tão rico e macio!|Mais... preciso de mais destas belas almas!|Esta noite não será esquecida...
+4322 Esperem... há algo errado... Essa não é a dama Youkihi...|Não a que eu conheço...|É um demônio... um demônio com a forma dela!!|Sem dúvida aquele monstro a assassinou!|Por favor, viajantes... eu imploro...|A morte dela não pode ficar sem vingança!
+4323 Senhor...!|Youkihi deve ter sido trocada durante uma patrulha.
+4324 Droga! Alguém vai pagar por isto!
+4325 Então um demônio atormentava o povo...|Sob o disfarce de uma inocente...|Essa criatura vai pagar.
+4326 Demônio maldito...|Hora de acabar com você de uma vez por todas!
+4327 No botão que floresce há só um fruto seco... hum.|Então não precisamos ter piedade dela.
+4328 Ugh...! Isso tudo me dá dor de cabeça!|Eu já achava que ela era má mesmo!|Vamos pegá-la, turma!
+4329 Heh... bem, é uma pena... mas não faz diferença.|Ela já não pode agradecer a sua devoção mesmo.
+4356 Ora, ora... ousam mesmo nos desafiar?|Admiro a coragem... mas ela não vai mantê-los vivos!
+4357 Grrrrrr...|A dama Youkihi proibiu os humanos de portar armas!|E eu posso comer quem for burro de quebrar as regras!
+4358 Obrigado! Estamos salvos!|Ainda há prisioneiros lá em cima!|Podem ir ajudá-los? Sou o melhor ferreiro de Pequim!|Passem na minha loja, para eu poder retribuir!
+4359 Já colhemos todo o medo e desespero possível,|ao menos sem matar os prisioneiros...|Grrrrrrrr...|No mínimo, vocês merecem uma morte rápida!|A dama Youkihi vai adorar saber disso, com certeza!

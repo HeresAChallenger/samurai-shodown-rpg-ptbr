@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Samurai Shodown RPG em português: beta 4</title>
+<style>:root{color-scheme:light dark}body{font:17px/1.55 system-ui,sans-serif;max-width:38rem;margin:0 auto;padding:2rem 1.25rem}
+label{display:block;border:2px dashed #888;border-radius:10px;padding:1.25rem;margin:1.25rem 0}input{display:block;margin-top:.6rem;font:inherit;max-width:100%}
+#erro{font-weight:600;color:#c0392b}a.b{display:inline-block;background:#4c2c7d;color:#fff;padding:.7rem 1.1rem;border-radius:8px;text-decoration:none;font-weight:600}</style></head><body>
+<h1>Samurai Shodown RPG em português: beta 4</h1>
+<p>Esta versão traduz o jogo inteiro: as duas campanhas, itens, golpes, menus, telas de carregamento, abertura e logotipo.</p>
+<p>Tudo acontece no seu computador. O arquivo original não é alterado.</p>
+<label>Escolha o <strong>Track 01 (.bin)</strong> da versão em inglês 1.10<input type="file" id="f"></label>
+<p>Para conferir uma pasta já montada, escolha aqui o Track 01 dela: a página diz se ele já está em português.</p>
+<p id="erro" role="alert"></p><p id="ok" aria-live="polite"></p>
+<script>
+const TAM=@@TAM@@,LISTA=@@LISTA@@,DADOS="@@DADOS@@";
+const T=new Uint32Array(256).map((_,i)=>{for(let k=0;k<8;k++)i=i&1?i>>>1^0xEDB88320:i>>>1;return i>>>0});
+const crc=d=>{let c=~0;for(const x of d)c=T[(c^x)&255]^c>>>8;return ~c>>>0};
+const $=i=>document.getElementById(i);let url;
+$('f').onchange=async e=>{const f=e.target.files[0];$('erro').textContent=$('ok').textContent='';if(!f)return;
+try{
+ if(f.size!==TAM)throw Error('Este não é o Track 01 da versão em inglês 1.10 (o tamanho é diferente). Descompacte o arquivo do jogo e escolha o .bin de cerca de 287 MB.');
+ $('ok').textContent='Conferindo e aplicando…';
+ const z=Uint8Array.from(atob(DADOS),c=>c.charCodeAt(0));
+ const s=new Uint8Array(await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer());
+ const p=[];let pos=0;
+ for(let i=0;i<LISTA.length;i++){const[l,c]=LISTA[i],o=l*2352,v=new Uint8Array(await f.slice(o,o+2352).arrayBuffer());
+  if(crc(v)!==c){
+   let ja=true;for(const j of[0,LISTA.length>>1,LISTA.length-1]){const q=LISTA[j][0]*2352;if(crc(new Uint8Array(await f.slice(q,q+2352).arrayBuffer()))!==LISTA[j][2])ja=false}
+   if(ja){$('ok').textContent='Este arquivo JÁ ESTÁ em português (beta 4). É ele que deve ficar na pasta do jogo.';return}
+   throw Error('O conteúdo não confere com a versão em inglês 1.10. O arquivo pode já estar modificado ou ser de outra versão.');}
+  for(let k=0;k<2352;k++)v[k]^=s[i*2352+k];
+  if(crc(v)!==LISTA[i][2])throw Error('Falha ao aplicar a tradução. Recarregue a página e tente de novo.');
+  p.push(f.slice(pos,o),v);pos=o+2352}
+ p.push(f.slice(pos));if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(new Blob(p));
+ const a=document.createElement('a');a.className='b';a.href=url;a.download=f.name;a.textContent='Baixar o Track 01 em português';
+ $('ok').textContent='Pronto. Coloque o arquivo baixado numa cópia da pasta do jogo, no lugar do Track 01 antigo e com o mesmo nome. Se o navegador acrescentar “(1)” ao nome, apague esse trecho. ';$('ok').append(document.createElement('br'),a);
+}catch(x){$('ok').textContent='';$('erro').textContent=x.message}};
+</script></body></html>

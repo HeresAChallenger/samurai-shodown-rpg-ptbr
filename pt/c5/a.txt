@@ -1,0 +1,678 @@
+1 A floresta... está chorando!
+2 Hein? Sinto alguma coisa...! Deve ser...|Pai!
+3 Nakoruru...?
+4 Pai!
+5 Os lacaios... do Inferno... voltaram a se agitar...
+6 Inferno...? O que quer dizer?
+7 Vá... para Edo... e fale... com Yagyu... Jubei...
+8 Edo?! Mas por quê? E quem é Yagyu Jubei?!
+9 Ele... pode explicar... mais... do que eu... ungh!!
+10 Pai! Por favor... aguente firme!
+11 Vão destruir a Mãe Natureza. Você é forte, Nakoruru...|Você consegue...
+12 O que é aquilo?! Não pode ser...
+13 Outro castelo sob o Castelo de Edo?!|Mas está de cabeça para baixo... que diabos...?!
+14 Ah, é você! Achei que talvez viesse...|Terei que entrar naquele castelo invertido...|Você não deve me seguir!|Está claro?!
+15 Você?! Achei que talvez viesse aqui...|Terei que entrar naquele castelo invertido...|Você não deve me seguir!|Está claro?!
+16 Quem é você?! E para que serve este castelo?!|Você é a Dama Ushiwaka?|Está por trás dessa história de Lorde Ambra!
+17 Hahaha... correto... Sou mesmo a Dama Ushiwaka!|Bem-vindos ao meu castelo...!
+18 Então o surto de demônios... e os terremotos...|foi tudo obra sua?!
+19 Ahahahaha! Toda a superfície será transformada!|Então foram vocês que mataram Sankai Doushi no Monte Fuji?|Um esforço valente, mas, infelizmente, em vão!|As energias do Fuji já foram cortadas!|As defesas de Edo... ou melhor, do Castelo de Edo...|eram mantidas pelo poder espiritual do Fuji!|E os ensinamentos de Ambra já se espalharam bastante...|Os tolos adoram suas pedras, e as orações se transformam|no mais vil dos poderes, reunido aqui...|Chegou a hora! O meu castelo emergirá para reinar!
+20 O quê?! Este lugar vai subir para a superfície?!|Não permitirei que isso aconteça!
+21 Agh?!
+22 O meu plano é perfeito!!|Todos na superfície morrerão, graças a este castelo!|Mas vocês, humanos... Acho que eu mesma vou eliminá-los!
+23 Perdoem a intromissão!
+24 Hanzo...?!
+25 Responda, demônia! Onde está Amakusa Shiro?!
+26 Não lhe devo resposta alguma!
+27 Aaaaaaaaggghhh!!
+28 Maldito... Maldito!
+29 Agora, explique-se!
+30 Não...! Ainda não fui derrotada!
+31 Já basta... Ushiwaka...
+32 Amakusa Shiro?!
+33 Você é Amakusa Shiro!
+34 Amakusa? Não pode ser!
+35 Você! Você roubou a Pedra Palenque...!
+36 Lorde Amakusa!
+37 Você deve ser bem forte para derrotar Ushiwaka...|Que tal emprestar essa força a mim, então...?|Garanto que valeria a pena...
+38 Cale-se, alma penada!|Eu nunca me aliaria a um miserável como você!
+39 Hahahahahaha... Muito bem...|Um dia, todos vocês vão se curvar diante de mim...
+40 Encarreguei Ushiwaka de erguer este castelo invertido|e de levá-lo à superfície...|Infelizmente, ela falhou... Mas foi divertido!|Por ora, nos retiramos... A minha vingança só começou!|Se saírem com vida, contem aos outros lá em cima!|Contem da ressurreição de Amakusa Shiro Tokisada!|E da ruína que virá do próprio Inferno!!
+41 Espere! Fique e me enfrente!
+42 Amakusa, espere!
+43 Vingança...?|Então é verdade... é o mesmo Amakusa!
+44 Ei! Devolve a Pedra Palenque!
+45 Hahahahahahaha!
+46 Maldito Amakusa! Não vai escapar tão fácil!
+47 Ah, não! Temos que sair daqui agora!
+48 Então você derrotou Ushiwaka...|Talvez seja mais capaz do que imaginei...|O que me diz? Gostaria de se juntar a mim?
+49 Hah! Não me faça rir!
+50 Não sabemos do que ela é capaz, então, atenção!|Vamos!
+51 Vim aqui em perseguição a Amakusa...|Esta parece ser uma das servas dele! Tenha cuidado!
+52 Mestre Jubei, o senhor está bem?
+53 Hanzo...? Você também está atrás dos lacaios do Inferno?
+54 Digamos que... tenho um interesse pessoal nisso.
+55 O que pensa que está fazendo?! Vamos!
+56 Por que está perdendo tempo?! Quer morrer aqui?
+57 Estamos quase fora! Depressa!
+58 Por aqui! Subam a escada e estaremos a salvo!
+60 Quanta maldade...! Quem é você?!
+61 Hein? O que está havendo? Quem é esse esquisitão?!
+62 Que maldade extrema...! Será este o fedor do Inferno?
+63 É impressionante que tenha derrotado Ushiwaka, garota...|Ora, ora... que alma radiante você tem! Quem é você?|Não gostaria de emprestar a sua força a mim...?|Garanto que valeria a pena...
+64 É impressionante que tenha conseguido derrotar Ushiwaka...|Hum? Onde foi que já vi esse macaco...?
+65 Uuh uuh uuh!
+66 Você era aquele guerreiro irritante da aldeia onde|encontrei a Pedra Palenque!|Que delícia! Haha, ver você reduzido a isto!
+67 A floresta... está chorando? Alguém está ferindo a Terra.
+68 Sankai Doushi foi derrotado, mas a montanha ainda sofre.|Como pensei, há um mal maior agindo aqui!
+69 Sou um adivinho e tento acalmar as forças demoníacas|desta floresta do Monte Fuji...|É muito perigoso daqui em diante... Por favor, voltem!>Sim>Não
+70 Sábia decisão...|Fico feliz que tenham ouvido o conselho de um estranho.|Haha! O meu mestre, Sankai Doushi, cortaria a minha cabeça!|Eu não gostaria nada de ter que lhe dar a notícia!
+72 Por favor. Digo a verdade.|Vocês têm que ir embora!>Sim>Não
+73 Entendo... Então não vão ouvir o meu aviso...?|Assim, não me deixam escolha...|O mestre despreza quem se recusa a aceitar a doutrina!|Vocês não passarão!
+74 Haahahahah! Morram aqui! A mim, minha aberração arbórea!
+75 Per... perdoe-me... grande... Sankai Doushi...
+76 Hummm... são viajantes...?
+77 Sinto... como se eu tivesse sonhado...|Ah, sim. Viajantes... já foram ao campo de treino?|Fica no topo da montanha...
+78 Como? Ah, querem adorar o Lorde Ambra?|O santuário fica no meio da montanha.|O mestre Sankai Doushi já está lá!
+79 Esta é a montanha do Lorde Ambra!|Um lugar severo para quem não tem fé!|Não digam uma só palavra... Voltem já para Oshino!
+80 Há um campo de treino no alto desta montanha!|A senhora de lá é uma grande amiga minha!
+81 Ei, sabiam? Este caminho para baixo é um atalho!|Por ele, dá para evitar a floresta inteira!
+83 Cuidado! Esta floresta transborda energia demoníaca!|Fique alerta!
+84 Lorde Ambra...? Deve ser algum truque de Amakusa!|Tenha cuidado!
+85 Ho ho ho! Não se pode ignorar a assombração deste bosque!|Creio que vou ajudar...
+86 Esses dois eram meros peões... mas de grande poder sombrio!|Coragem, e muito cuidado!
+87 Espere! Esta energia sinistra chegou até aqui...?|Eu vou ajudar!
+88 Esta terra... ainda está infestada de demônios.|Tenho certeza de que nos veremos de novo!
+89 Espera aí! Isso parece divertido!!|Deixa comigo! Com o grande Caffeine Gaira!!
+90 Que luta foi essa?! Bah, inimigo fraco é um saco.|Até mais!
+91 Hah hah hah hah hah!!|Os demônios... eles cantam para mim!!
+92 Hah hah hah hah hah...|Onde está? Onde está o demônio?!
+94 Este é o campo de treino do Fuji...|Vieram em busca de novos poderes?
+95 Você já sabe tudo o que se pode aprender aqui.
+96 Então, está em condições de treinar?>Sim>Não
+97 Vejamos como se sai contra isto, então!
+98 Entendo... Então, cuidem-se na viagem.
+99 Muito bem! Agora, abra a mente para os novos segredos!|O espírito intangível dentro de você foi refinado...|Contemple a sua nova dádiva!
+100 Rezarei por uma travessia segura pelo Monte Fuji.
+101 Volte quando tiver mais força, e haverá treino.
+102 Hum... que caverna estranha. Para que lado devo ir?
+103 Você...?! Haohmaru, não é?
+104 Sou Yagyu Jubei. O que tem isso?
+105 O quê?!|Veio de tão longe só para me ver?|Inferno, você diz? Quer mesmo se envolver?|Sim... procuro um homem chamado Sankai Doushi.|Creio que seja um dos lacaios do Inferno...
+106 A relíquia ali em cima é igual ao ovo do tal Lorde Ambra.|Deve ser a origem desses ensinamentos bizarros...
+107 Mesmo assim, devo pedir que vá embora já.|Não fique no meu caminho. Com licença...!
+108 Ohn Wooooomgghh!|Jugare, jugare... Poder do Fuji! ... Hum?!|Quem está aí?!
+109 Ninguém vai interferir!|Almas... perfeitas para a Dama Ushiwaka!|Por vontade dela, o Fuji é meu! Sou o terceiro dos Kaizou,|Sankai Doushi!
+110 Morram!!
+111 Yagyu Jubei, a serviço do xogunato!|Fale, lacaio!|Por que está aqui?!
+112 Bah! O xogunato logo deixará de existir!
+113 Gaaaaaaaahhhh! Mal... malditos!|Mas... o Castelo de Edo... já está condenado...|... Urrggh, uh, Dama Ushiwaka!!
+114 Bem, você parece mesmo querer se envolver nisto...|Então, agradeço a ajuda de agora há pouco.|Ainda assim... o que ele disse me preocupa.|Devo voltar já ao Castelo de Edo! Talvez nos vejamos de novo.
+115 Dama Ushiwaka?! O que vai acontecer com o Castelo de Edo?!
+116 Então é disso que trata essa história de Ambra?!
+117 Sim... sou eu... Mitsurugi Doukou.|Eu sabia que viriam... Hahahahaha...|Aqui, posso usar à vontade o poder que o Lorde Amakusa|me deu! Agora... morram!
+118 Vocês foram bem durões...|Então vou mostrar... do que eu sou capaz...!|Nuaaarrgghh!
+119 Vejam o meu poder sombrio!
+120 Como... como eu pude perder?!
+121 Shikuruu! Espere aqui!
+122 Au!
+123 Aí está você, Shikuruu! Obrigada por esperar!
+124 (assobio)
+125 O quê? O que foi...?
+126 (assobio!) (pio!)
+127 Será que você precisa da minha ajuda...?
+128 Mamahaha! Obrigada!
+129 (assobio!)
+130 Mamahaha?! Você vem comigo?|Obrigada!
+131 Quiiiii!
+132 Volto logo...!
+134 Aquilo é... um demônio?! Os golfinhos estão lutando com ele?|Já vi o bastante. Deixem o resto comigo!
+135 Mas... tudo bem.|Vamos lutar juntos!
+136 Então vocês também estão nesta guerra...|Mas não se preocupem...|Eu prometo, vamos dar um jeito nisso!
+138 (assobio!) (assobio!)
+139 Adeus!|Eu prometo... Vamos achar um jeito de vencer!
+140 Agora, vamos embora...|A Mãe Natureza ainda chora por este crime...
+141 Obteve Coríndon!
+142 Recuperou HP e SP!
+146 Então o fim chegou! Venha com toda a sua força!
+147 Você não é nada mau...
+148 Você luta bem...
+149 Você vai... mesmo quebrar o selo...?!
+150 Genjuro... é você!
+151 Haohmaru? Hahahahahaha!|Ah, essa é boa demais!|O poder das trevas que esses tolos selaram nesta torre|agora obedece a mim...
+152 Com isto, ninguém vai me deter!|Posso matar qualquer um que olhe torto para mim!
+153 Genjuro!
+154 Tenho que admitir, você chegou na hora certa.|Deve ter melhorado um pouco desde a última vez.|Então, que tal me ajudar a testar o meu novo poder?
+157 Sempre achei que teria que acertar as contas com você...|Um dia...|Tenho que travar esta luta sozinho...
+158 Não se metam!
+159 Por mim, ótimo!|Fomos interrompidos antes, mas agora vamos resolver de vez!
+160 Haohmaru!
+161 Haohmaru...
+164 Bem-vindos ao campo de treino dos adivinhos!|São três provas, uma por andar.|Eis a primeira: enfrentem estes adversários!
+165 Muito bem...|Então, por favor, sigam para o segundo andar!
+166 Vão desistir? Bem, voltem se mudarem de ideia...
+167 Eis a segunda prova... derrotem os seus oponentes!
+168 Hum... impressionante mesmo. Por favor, subam|para a terceira e última prova!
+169 Vão desistir? Bem, voltem se mudarem de ideia...|E faltava só um fio de cabelo para conseguirem...
+170 Aprendeu supertécnicas!
+178 Não pode ser!
+179 Como... Como eu perdi...?
+180 Genjuro...|As trevas deixaram você mais forte...|Mas será que esse poder é mesmo seu...?|Sabe... assim você nunca vai me vencer.
+181 Mate-me logo!
+183 Vou embora.
+184 Haohmaru... Não vou esquecer este dia...|Eu juro... Um dia...|vou fazer você se arrepender de ter me poupado...
+186 Quem está aí? Ninguém pode entrar aqui!|Um grande poder das trevas está selado nestas profundezas!|Vá embora agora mesmo!
+187 Ora, ora... não me diga. Parece interessante.
+188 Do que está falando?! Nenhum humano suportaria esse poder!
+189 Saia da frente! Ou eu estripo você feito um peixe!
+190 Uaaarrgh!
+191 Nenhum humano suportaria... Quanta frescura.|Fica no subsolo?
+192 Deve estar aqui embaixo... Sinto o poder...
+195 Eu sou o poder.|Liberte o meu poder.|Aceite o meu poder.
+196 E então você será o meu poder.
+197 Quebre o selo dos adivinhos!
+198 Quebrar o selo?>Sim>Não
+199 Hahahaha! Hahahahaha!|Muito bem, mortal...! Agora, conheça a minha força!
+200 Ohhhh... Você superou o meu poder das trevas?|Então ele será seu... Use-o...|e reivindique o mundo!
+201 Aprendeu uma supertécnica!
+202 Você... você libertou o poder das trevas...!
+203 Hmpf... não era nada tão impressionante, mas fiquei com ele...
+204 Não vamos permitir! Esse poder tem que ficar selado!
+205 Por quê? Eu vou usá-lo...|Para destruir Amakusa!
+206 Amakusa? Então você enfrenta mesmo as forças do Inferno...|Bem, deve ter um espírito muito forte|para portar, sem sofrer, uma espada corrompida pelas trevas.
+207 Certo... faça como quiser.
+208 Então você conhece o nome de Amakusa Shiro?
+209 Ele morreu há mais de um século...|Foi o líder de uma revolta popular em Shimabara.|Ultimamente, falam muito que o fantasma dele voltou|para se vingar da própria morte, imagine...|Dizem até que ele planeja derrubar o xogunato...
+210 Parece que o seu destino está ligado ao de Amakusa...|Então talvez devamos deixá-lo com você...|A nós cabe proteger Kyo do senhor das trevas...
+211 Leve isto com você...
+212 Recebeu a Corda Sagrada.
+213 Usamos essas cordas sagradas para selar o poder das trevas.|Nós não ousamos enfrentá-lo diretamente...
+214 Shimabara fica em Kyushu, e lá é mais provável descobrir|algo sobre Amakusa do que em qualquer outro lugar...|Mas só dá para chegar de barco...|Com toda essa confusão, todas as estradas foram fechadas.
+215 Não sei onde conseguiu isso, mas essa corda sagrada|serve para selar o poder das trevas.|Nós não ousamos enfrentá-lo diretamente.|Por favor, trate-a com o máximo cuidado...
+216 Hmpf...
+217 Por que tentam me impedir?! Vou usar este poder|para derrotar as forças do Inferno!
+218 Acho que... você não deu conta, hein?
+219 Não vou desistir agora!
+220 O poder das trevas...? O que você fez, Genjuro?!
+221 Ora, ora... então romperam a barreira de Toki?|Excelente! Que esplêndido virem tão longe para morrer!|Vou me banquetear... com a sua alma!
+222 Ushiwaka! O que pensa que está fazendo?
+223 O que está tramando, demônia vil?
+224 Ushiwaka! O que pretende fazer aqui?!
+225 Dama Ushiwaka! Isto é um erro!|Não vou deixar que faça isso!
+226 O que você pensa que está fazendo aqui, afinal?!
+227 Viram a cidade, não...? O poder do Inferno muda as pessoas.|E o poder que invoco aqui transformará todo o Japão!|Mas, primeiro...
+228 Vou lhes mostrar... a dádiva do Lorde Amakusa para mim!
+229 Hahahahaha! Agora entendem o meu poder?
+230 Que tolice!
+231 Haah?! Haaaahh?!
+232 Maldição! Maldição!!
+233 Não... não pensem que acabou...
+234 O que é isso? Será cheiro de flores?
+235 Sim... com certeza são flores.|Desculpem, mas poderiam esperar aqui um momento?
+236 Desculpem a espera...|Pelo visto, esta não é a entrada do Inferno...
+237 Bem, então... vamos...?
+238 Dama Yomi...
+240 Você não pode me matar, tolo!
+241 Desista e venha aqui! Não chegue perto dessa árvore horrível!
+242 Uma maçã...?!
+243 Parece que... tenho exatamente o que preciso...|para manter você longe.
+244 O quê?!
+245 Aaaaaaaaaaggggghhhhh!
+246 Maldito... maldito!
+247 Ora... É tão raro eu receber visitas aqui.
+248 E a senhorita é?
+249 Por favor, me chame de Yomi. Moro aqui, em Yugenkyo.
+250 Yugenkyo?|Então... esta não é a Flor Suprema que procuro.
+251 Por favor, não olhe para a flor, mas para mim...!
+252 Não... Receio que eu deva seguir viagem agora mesmo.
+253 Ah, por favor, não seja tão frio, meu bom senhor...|Este lugar é um paraíso...|Fique e viva os seus dias aqui, comigo.
+254 Ficar com a Dama Yomi?>Sim>Não
+255 Hahahahaha! E, agora, você é meu prisioneiro!
+256 Hahahahaha!
+257 Bem...
+258 Não posso deixar você partir!|Ficará aqui, como meu escravo eterno!
+259 Você será meu!
+260 Sim, eu gostaria... porém, o meu coração já tem dona.|Receio que eu deva partir. Com a sua licença.
+261 Você nunca conseguirá voltar diante do meu poder!
+262 Vim tantas vezes na esperança de ver o meu amado...|Tanto desespero... tanta dúvida... Eu me perdi...|Virei um monstro e não pude voltar a ser quem eu era...
+263 Então a maçã... era a sua verdadeira alma?
+264 Sim... o meu amado era esta mesma árvore...|Ele deu este fruto quando me tornei um monstro...|na esperança de me devolver a humanidade...|Esta é a minha alma sombria... Obrigada...|Adeus...|Agora, ficaremos juntos para sempre...
+265 Fale, demônia! Diga onde está Amakusa!|Ou morra!
+266 Onde está Amakusa...? Onde está ele?!
+267 Aha! Então você é um dos lacaios do Inferno!|Maldito seja o seu espírito imundo!
+268 Não há fúria no Inferno que se compare, etc. He!
+269 Esta deve ser a fonte da energia maligna!|É preciso cortá-la!
+270 Talvez a verdadeira fonte esteja mais a oeste...|Nós nos veremos de novo!
+271 Espere aí!|Nunca pensei que viria parar num lugar destes...!
+272 Que mulherzinha terrível! Até mais!
+273 Hah hah hah hah hah hah!|Eu ouço! Ouço a voz de Amakusa!
+274 Amakusa! Amakusa, cadê você?! Amakusaaaaaaa!
+275 Espere! Como ousa perturbar o descanso dos mortos?|Não vou deixar isso impune!
+276 A fonte da aura do mal foi cortada!|Devo continuar a investigação. Com licença!
+277 Pois bem...!|Sintam toda a força... do meu ódio pelo Castelo de Edo!
+278 Conseguimos?|As energias malignas daqui parecem ter sumido...
+279 Era só isso...? Hmpf!
+280 Conseguimos?|Talvez agora Osaka volte ao normal...
+281 Conseguimos?|Agora Osaka pode voltar ao normal!
+282 Conseguimos...?|Sinto que o poder sombrio de Ushiwaka se foi...|Agora a Mãe Natureza pode purificar este lugar...
+283 Hein? Não devia ter um corpo aqui?|Mas tudo bem! O povo da cidade agora deve ficar bem!
+284 Ora, ora... então rompeu a barreira de Toki?|Excelente! Que esplêndido vir tão longe para morrer!|Vou me banquetear... com a sua alma!
+285 Desculpem, mas esperem aqui um momento, por favor.
+286 Ah, mas que homem encantador é você...
+287 Por favor, venha por aqui...
+288 Então...
+289 Es... estou salva! Como fez isso?!|Este lugar estava bem fechado por uma rocha!
+290 Então... há flores por aqui?
+291 Hã... então você também procurava as flores?|Fui atraída por aquele cheiro... mas que lugar estranho!
+292 Então, talvez... tenha ligação com o próprio Inferno!
+293 Você pode ter razão...|Mas, se pretende mesmo ir mais longe, tenha cuidado!|Tem uma demônia esquisita lá atrás!|Não importa quantos golpes leve, ela não morre!|Desculpe, mas eu vou cair fora daqui...
+294 Preciso ter certeza... Pode ser a Flor Suprema...
+295 Ah, a propósito... deixe eu ajudar.|Entendo um pouco das artes da cura!|Pronto!
+296 Ukyo recuperou todo o HP e o SP!
+297 Muito obrigado...
+298 Até mais... mas quem será que tirou a rocha dali...?
+299 Arrgh!!
+300 Será uma das armadilhas do Inferno?!
+301 Uma macieira? O que ela faz aqui...? Que coisa estranha...|Hum? O que é isto? Não é uma macieira comum...
+302 Seria esta... a Flor Suprema?
+303 Não... não é... hum?
+304 Então... ela é mesmo imortal...?
+305 Talvez só me reste fugir... Será demais para mim?|O que ela está fazendo?
+306 Até quando isto vai durar...?|O que ela pretende, afinal...?
+307 Não pode ser...
+308 He he he he...
+309 Olha só, mais uns bobos querendo me pegar!|Pra cima deles, rapazes!
+310 D-d-d-desculpa! Mas me ouve antes de me matar!|Que tal se eu devolver?
+311 Eu devolvo tudo o que a gente roubou...|Só me deixa viver...
+312 Valeu, parceiro!
+313 Ah, tá bom, então! Acho que vou indo!
+314 Este é todo o tesouro da aldeia?|Hein? O que é esta estatueta de mulher...?|Estranho... Ei, será que era disto que eles falavam...?
+315 Essa tralha é que é o tesouro?|Hum? Uma estátua de mulher...?|Tanto faz... se me der o que preciso, ótimo.
+316 Não parece haver nada de valor aqui...|Hum? Que estátua é esta?|Esta é... a Virgem Maria...
+317 Oh! Ei, esta é a Virgem Maria...|Pensei que fosse proibido ter imagens dela no Japão.
+318 O tesouro deve ser este... É uma estátua de mulher.|Ela parece tão bondosa...! Temos que devolvê-la logo.
+319 Ei, Pak Pak... O que é este negócio?
+320 >Poupá-lo>Não poupá-lo
+321 He he he he... e aí, mocinha...|Quer ser a minha garota...? A gente ia se divertir...
+322 Não! Fique longe de mim! Quero ir para casa!
+323 Ah, qual é, pra que isso?!|Vamos... o que me diz... o que me diiiiz...?!
+324 Earthquake!
+325 Hein...? Ah, é você, Galford!
+326 Então é para isto que usa o seu treinamento ninja?!
+327 Ah, cala essa matraca! Eu sempre fui ladrão!|Por que não vai sumir atrás de uma folhinha, hein?
+328 Né nãããão?
+329 Por favor! Me ajudem!
+331 Nem pensar! Você vai devolver tudo o que roubou!|Inclusive a garota!
+332 Você não vai atrapalhar o nosso amor, seu idiota!
+333 É, para de ter ciúme!
+334 Para de ter ciúme!
+335 Para de ter costume!
+336 Para de ter legume! ...Peraí, o quê?
+337 Não quero nada com você! A garota disse não!
+338 He... Galford!|Você não entende nada de mulher, né?!|Sabe, às vezes elas dizem não querendo dizer sim.|É só charminho. Você nem deve saber o que é isso.
+339 Não é não! Um monte de não! Um mundo de não! Não, não e não!
+340 Ah, bem, há exceções.
+341 Por envergonhar assim o nosso mestre...|farei com que seja punido em nome da justiça!|Vamos nessa!
+342 Mas, antes...
+343 Solte a garota.
+344 Tá bom, você me pegou, Galford...!!
+345 Este deve ser o tesouro do ancião...
+346 Recuperou o tesouro da aldeia!
+347 Recebeu Unguento.
+348 Certo, vamos lá!
+349 Pode vir! Dou conta de você brincando!
+350 E aí, valentão? Pensei que ia me dar uma surra!
+351 Bem, fazer o quê? O meu pai me disse, no leito de morte...|que os melhores momentos da vida devem ser saboreados!
+352 Quer saber de uma coisa?|Nunca gostei dessa sua cara convencida!
+353 Hah! Olha quem fala!|Se existe cara mais feia que a sua,|eu não quero conhecer a lesma que é dona dela!!|Você é um espertinho de merda, sabia?|Vem logo, bisteca!
+354 Tá, chega dessa palhaçada. Vamos acabar com isso...!|Vou fazer geleia de você e desse vira-lata!!
+355 Desculpe, mas hoje não vai rolar!
+356 Haaaaaahhhhh!!
+358 Eu devolvo todo o resto...|Só me deixa viver...>Poupá-lo>Não poupá-lo
+359 Nunca mais use as artes ninja para roubar.
+360 Valeu, parceiro! Prometo que vou me esforçar!
+361 Acha que eu deixaria alguém como você escapar?
+362 Ah, vai ser assim, é? Beleza, então eu vou nessa!
+363 Muito obrigada! Devo a minha vida a você!
+364 Agora você está a salvo.
+365 Nunca poderei agradecer o bastante... mas aceite isto.
+366 Mais uma vez, obrigada...
+367 He he... até que não é ruim! Mas agora é a minha vez!
+368 Que porcaria é essa?! Vocês dois! Entrem lá!
+369 Seus filhos da... Ah, agora chega! Perdi a paciência!
+371 Sério? Essa vai ser divertida!
+372 Esses golpes ninja iam ser ótimos pra roubar...!
+373 Não vai atrapalhar a nossa amizade...!
+374 Não vou permitir! Jurei ao meu pai no leito de morte...|que acabaria com o mal onde quer que o encontrasse!
+375 Se existe cara mais feia que a sua,|eu não quero conhecer a lesma que é dona dela!!|Você é um espertinho de merda, sabia?|Vem logo, seu porcalhão!
+376 Tá, já aguentei demais essa palhaçada!!
+377 Desculpe, morrer hoje não está nos planos!
+378 Achou uma Pastilha de Força!
+379 Achou uma Agulha Cirúrgica!
+380 Achou uma Maquiagem de Fogo!
+381 Obteve um Brasão!
+382 Obteve um Chá do Dragão!
+383 Obteve um Pó de <5>!
+384 Obteve uma Lança de Chumbo!
+385 Obteve uma Panaceia!
+386 Obteve um Kit Mago!
+387 Obteve um Grampo!
+388 Amakusa deve estar no Castelo Celeste que ela mencionou...|Bem, aquele templo secreto foi todo destruído...|Enfim, vamos sair daqui!
+389 Amakusa deve estar no Castelo Celeste que ela mencionou...|Bem, aquele templo secreto foi destruído...|A Natureza grita mais alto do que nunca... mas temos que ir!
+390 Amakusa deve estar no Castelo Celeste que ela mencionou...|Pena que aquele templo secreto foi destruído...|Podíamos ter achado mais pistas lá... Enfim, vamos!
+391 Amakusa deve estar no Castelo Celeste que ela mencionou...|Pena que aquele templo secreto foi destruído...|Talvez houvesse mais pistas lá... Mas vamos!
+392 Então o Amakusa está no Castelo Celeste que ela falou!|Pena que o templo secreto ficou todo destruído...|Enfim, vamos sair daqui!
+393 Aquele templo secreto foi destruído... bah!|Então Amakusa está no Castelo Celeste de que Toki falou.|Hmpf... é melhor eu sair daqui...
+394 Este deve ser o templo secreto de Amakusa...!
+395 Era o que eu procurava...
+396 Estranho... mas talvez isto leve à Flor Suprema...
+397 Talvez haja aqui algo para restaurar a alma de Amakusa...
+398 Deve ter alguma coisa aqui, né...?
+399 Ora, ora... o que temos aqui?
+400 Deve ser aquele tal de crucifixo!
+401 O que é isto? Um crucifixo...?
+402 Um crucifixo...?
+403 O quê? Que coisa é essa em forma de cruz?
+404 Olha, que legal... mas o que é?
+405 Meu Deus! É um crucifixo!
+406 Devolvam-me a cruz sagrada! Ela não lhes diz respeito!
+407 Dama Toki!
+408 Dama Toki...
+409 Dama Toki?
+410 Ah! Oi, Dama Toki!
+411 Não interfiram com o Lorde Amakusa!
+412 Por favor... não quero ferir ninguém...|Saiam deste lugar agora mesmo!
+413 Essa luz... é a estátua de Maria?
+414 Mas o quê...? É a estátua de Maria!
+415 Oh! A estátua de Maria está brilhando!
+416 Hein? A estátua de Maria está brilhando?
+417 O quê...? A estátua de Maria!
+418 Oh... Santa Mãe!
+419 Venerada Maria...|Por favor... dediquei tudo o que sou ao Lorde Amakusa...
+420 Oh... Lorde Amakusa...|O Castelo Celeste já está em movimento!
+421 Castelo Celeste?!
+422 Castelo Celeste?! (cof)
+423 Castelo Celeste...?
+424 Eu imploro! Vocês têm que deter o Lorde Amakusa...!|Ele não pode continuar sendo um lacaio do Inferno!|Por favor... precisam... salvá-lo...
+426 O que foi aquilo? Vamos, temos que correr!
+427 O que ela estava resmungando? Droga!
+428 Hein...? Temos que sair daqui!
+429 Hein...? Este lugar é perigoso!|Vamos andando!
+430 Não entendo o que está acontecendo aqui...|Mas vamos!
+431 O que foi aquilo...? É melhor sairmos daqui!
+433 Usou a Chave do Templo!
+434 Achou a Cruz de Amakusa!
+435 Droga! Não dá para chegar mais perto dela!|E agora, o que fazemos?!
+436 Não dá para chegar mais perto... e agora, o que fazer...?
+437 Não dá para chegar mais perto... e agora, o que fazemos?
+438 Não conseguimos chegar mais perto dela!
+439 Droga! Não consigo chegar perto dela!|E agora?!
+440 Ah, não! E agora, o que a gente faz?!|Não dá para chegar perto dela!
+455 Oh... o que...|O que foi que eu fiz?!
+456 Santa Mãe...|As minhas asas ficaram negras...!|Como poderei reparar tudo o que fiz...?
+457 !! Oh...|Esse calor que cura...
+458 Ainda há perdão para mim?|Santa Mãe! Sagrada Virgem Maria!
+459 A Chave do Templo quebrou!
+460 A porta está selada!
+461 Sou uma demônia, revivida para servir ao Lorde Amakusa!
+462 Mas... não entendo...
+463 On... onde estou...?|Como... como cheguei aqui?|Por que estou usando as... da minha irmã?
+464 Toki... Toki!
+465 Sim...?
+466 Aí está você...|O meu castelo está pronto! Logo realizarei os meus sonhos!
+467 Tudo será destruído! O mundo definhará em desespero!
+468 Lorde Amakusa...
+469 Agora, Toki...!|Já destruí as forças do odioso xogunato.
+470 Enfim, os fracos que tremem em eterno pavor...|conhecerão a glória e a força do Senhor das Trevas!|Porém...
+471 Logo teremos visitas, que pretendem se opor a mim!|Pode recebê-las no meu lugar?
+472 Sou a sua humilde serva, Lorde Amakusa...
+473 Hahaha! Excelente, Dama Toki...
+474 Com isso, volto ao castelo! Confio isto a você.
+475 Não entendo...
+476 Ushiwaka...?!
+477 Ahahaha!|Achavam mesmo que eu estava morta...?
+478 Gyaaaaaaaahhhhhh!!!!
+479 Ahahahaha!|Vocês vieram! Eu estava à sua espera...!|Aqui termina essa sua intromissão irritante...|Com a sua morte! Ahahahahahahahahaha!
+480 Ahahaha!|Mais uma vez, a vida me foi concedida!
+481 Ahahaha!|Chega de brincadeira... é aqui que vocês morrem!
+485 Ei, valeu...|Vim aqui acabar com o Amakusa...|Mas me pegaram... Enfim, ele está em algum lugar lá em cima.
+486 Obrigado.|Acho que me meti numa pequena encrenca!|Né, Poppy? Au!! Valeu pela ajuda.
+487 Obrigada! Me pegaram e me puseram aqui.|O Amakusa dava medo!
+488 Ah, obrigada...|Vim aqui para deter Amakusa.|Infelizmente, fui capturada...
+489 Rimururu?! Que vergonha...|Vim deter Amakusa, mas fui capturada...
+490 (cof)... Obrigado...|A Flor Suprema está lá em cima?
+491 Merci...!|Vim da França para deter os demônios!
+492 Ei, obrigado!|Vim deter o Amakusa, mas acabaram me pegando...
+493 Obrigada. Você conhece a minha irmã?
+494 Nakoruru?! Me desculpe!|Mas viu só? Eu disse que sabia lutar!
+495 Ah, obrigado... Sou ferreiro, sabem?|Bem famoso em Kyushu... mas me jogaram aqui.|Será que posso ajudar vocês contra esses demônios?
+496 Espero que o meu trabalho seja útil neste lugar...|Já libertaram todos os outros?
+497 Amakusa Shiro foi morto em Shimabara, há muito tempo.|Por causa da ira, o fantasma dele conseguiu voltar...
+498 Alguma divindade das trevas deve tê-lo tentado...|Ele era um homem altruísta, que vivia para ajudar o povo.|Nunca agiria dessa maneira...|O poder das trevas o enlouqueceu...
+499 Uup uuh!
+500 Au!
+501 Mas o quê...?!|É a pedra que aqueles fanáticos esperavam...|Será só mais um ídolo deles? Ou não... está viva?|É... é um ovo? O qu... o que é essa coisa?
+502 Uau! Ei, já vi isso antes!|É a pedra que aqueles malucos do Ambra esperavam!|Não é só uma pedra... está viva!|É uma espécie de ovo! De algum deus do mal, sei lá!
+503 Será uma das pedras de adoração que Ushiwaka fez...?|Não, isto... é um ovo! O ovo de um deus do mal?!|Deve ser a origem do grande mal que senti!
+504 Será uma das pedras de adoração que Ushiwaka fez...?|Não... é a verdadeira! Está viva!|Deve ser uma espécie de ovo! O ovo de um deus do mal?!|Será que um novo mal vai nascer aqui...?
+505 O que é isto...?!|Só mais uma pedra de adoração dos fanáticos de Ambra?|Ushiwaka deve ter feito... Não, esta está viva! É um ovo?
+506 A energia das trevas que sai daqui alimenta o castelo!
+507 O poder das trevas... vem daqui!|E este ovo entrega tudo ao castelo!
+508 Hmpf... vejamos se aqueles adivinhos serviram para algo.
+509 Então... acho que Amakusa não está muito longe.
+510 Lançou a Corda Sagrada!
+511 E então?
+512 Será que fez efeito...?
+513 Woooooooohhhhhhhhhhhhhh!
+514 Bah. Malditos adivinhos...
+515 Não adianta! O poder está crescendo demais!
+516 Não adianta! Essa coisa acumulou poder demais!
+517 O poder de Amakusa?
+518 Amakusa! É o poder dele!
+519 O poder de Amakusa!
+520 É preciso contê-lo de algum jeito!
+521 A gente tem que parar isso de algum jeito!
+522 Vá na frente, @! Nós cuidamos daqui!
+523 Vá em frente, Galford! Deixe isto conosco!
+524 Vá!
+525 Vá logo!
+526 Anda logo! E aguente firme!
+527 Você tem que vencer o Amakusa!
+528 Amakusa precisa ser detido!
+530 Hum... aguenta firme, tá?!
+531 Nakoruru... por favor, vá! Nós vamos ficar bem!
+532 A Flor... também não estava aqui...
+533 Mas o quê...? A cruz está brilhando...?
+534 O quê...? O crucifixo está brilhando...?
+535 A cruz está brilhando...?
+536 Quem disse isso?!
+537 Haohmaru! Como ousa vir aqui?
+538 Ah, você é aquele ninja. Como ousa vir aqui?
+539 Ahhh, você é aquela garota... Como ousa vir aqui...?
+540 Aahhh, você é aquele homem... Como ousa vir aqui...?
+541 Ahhh, então é você...
+542 Acorde, Amakusa! Você está sendo manipulado!
+543 Abra os olhos, Amakusa! Estão só controlando você!
+544 Devolve a Pedra Palenque!
+545 Abra os olhos, Amakusa! As trevas controlam você!
+546 Para matar você, é claro.
+547 Nada disso!|Estou apenas realizando o sonho da minha vida!|Destruir os Tokugawa!
+548 Você se engana...!|Estou apenas realizando o sonho da minha vida!|Destruir os Tokugawa!
+549 Ha! Tolo iludido...!|O meu poder acabará com a praga dos Tokugawa!
+550 Sou uma guardiã da Natureza...|E você quer profanar a beleza dela!
+551 Busco a Flor para dá-la à minha amada...|E você... quer me negar os meus sonhos!
+552 Se não vai se juntar a mim... então morrerá!
+553 Agora não há mais volta... Amakusa tem que ser detido!
+554 Precisamos correr... não há tempo!
+555 Não, temos que ir! Vamos, Poppy!
+556 Está com medo?
+557 Não, não estou com medo nenhum!
+558 Meu Senhor das Trevas, Ambrosia!|Lance o seu julgamento sobre os indignos!
+559 Cale a boca! Vou acabar com você!
+560 O tolo aqui é você! A justiça sempre vencerá!
+561 A Pedra Palenque! Devolve ela agora mesmo!!
+562 Os seus atos são uma afronta à Mãe Natureza...|E você vai pagar pelo que fez!
+563 Tenho pena de você, Amakusa...|Nem sequer conhece a Flor Suprema...|(cof)
+564 Bah.
+565 Maldição... Maldição!!
+566 Até nunca mais, Amakusa!
+567 Adeus, Amakusa...!
+568 Fiz um bom trabalho, Senhor Quetzalcoatl?
+569 Este é o castigo da Natureza!
+570 Tudo o que floresce neste mundo um dia há de murchar...|A vida é só um lampejo...
+571 He... mal vale a pena mencionar.
+572 Você não vai escapar!
+573 Mas o quê...? É um crânio de verdade?
+574 O que é isto? Um crânio...?
+575 Que coisa é esta? Parece o osso da cabeça de alguém!
+576 Hum...? O que é isto? Um crânio...?
+577 O crânio de alguém...? Bah, tanto faz!
+578 Não! Afaste-se disso!
+579 Silêncio!!!
+581 Por favor, pare... meu senhor Shiro.
+582 @Por favor, pare... meu senhor Shiro...
+583 O quê?! Quem está aí?!
+584 Sou eu, Ten... Por favor, lembre-se de quem eu sou...
+585 Eu não me lembro! O passado acabou!!
+586 Mas então por que... guarda aqui o meu crânio...?
+587 Não há motivo! Não importa!|Eu só... achei que precisava dele!
+588 Porque, no coração, você sabe o valor do seu passado!
+589 Quieta! Basta!
+590 Por favor, Lorde Shiro! Lembre-se da nossa fé!|Abandone esse poder das trevas...
+591 Cale-se!!!
+592 Aaaaahhhh!
+593 Não posso escapar tão fácil das amarras das trevas!
+594 Bem, então... é hora de acabar com você!
+595 Talvez isso liberte você de algum jeito...|Vamos!
+596 Desculpa, mas tenho que vencer você!|Preciso da Pedra Palenque para ajudar o meu irmão!
+597 Se é disso que precisa para se libertar...|então vou derrotar você aqui!
+598 Pois bem... lutemos!
+599 Então... morra!
+600 Venha!
+601 Ah, aaaahhhhhh... Eu... eu...|A minha... a minha alma... oh... Dama Ten...
+602 Amakusa...
+603 Oh! A Pedra Palenque!
+606 Amakusa Shiro Tokisada... que alma digna de pena...
+607 Bem, Amakusa... acho que estamos quites.
+608 O castelo está caindo?!
+609 O qu... este lugar está caindo?!
+637 O qu... o que é isso?!
+638 O castelo está desmoronando?!
+639 @... você derrotou Amakusa...?
+640 Nakoruru...? Você conseguiu?
+641 Galford! O Amakusa...?
+642 Hein...? O que está acontecendo?!
+643 Nakoruru? O que está acontecendo?!
+644 Este lugar está desmoronando?!
+645 O Castelo Celeste está desmoronando!
+646 Amakusa está lá em cima! Quando for a hora, eu também vou!
+647 Amakusa está lá em cima... Poppy e eu vamos logo atrás! Au!
+648 Pak Pak, a gente tem que ir buscar a Pedra Palenque! Uuh uuh!!
+649 Eu irei em breve...
+650 Rimururu! Deixe isto comigo!|Não! Já falei que também sei lutar! (suspiro)... Está bem...
+651 Preciso procurar a Flor Suprema... (cof, cof!)
+653 Bem, tanto faz... ele só precisa ser detido!
+654 Fiz tudo o que podia...|O Lorde Amakusa precisa ver... a minha irmã o espera...
+655 Se ele puder se lembrar dela...|Tenho certeza... de que ele vai...
+656 Eu... eu fui derrotado?!
+657 É verdade... Dama Ten...
+658 Lorde Shiro...
+659 Você... você finalmente...|chamou por mim...
+660 Dama Ten... perdoe-me... Fui um grande tolo!|Perdi o meu caminho...
+661 Claro, Lorde Shiro... não há nada a perdoar...
+662 Venha... vamos seguir o nosso caminho!|Toki logo estará conosco...
+663 Toki... Causei tanta dor a ela também...|Podemos voltar a um tempo mais feliz?
+664 Hein...! Será o poder das trevas?!
+678 A Cruz de Amakusa começou a emitir uma luz intensa!
+679 Mestre Hanzo!
+680 Ahh... Ga... Galford... você tem que derrotar Amakusa...|Fiquei paralisado... e ele me capturou...
+681 Mestre Hanzo...
+682 Galford... por favor... eu imploro...|Salve o meu filho... salve... Shinzo...
+683 Quem me dera...
+689 Vou perguntar só uma vez.|Vai me ajudar a refazer o mundo?
+690 Por que veio aqui?
+691 Que assim seja... você escolheu a morte!
+692 Então, garota... não gostaria de ver isso acontecer?
+693 Eu lhe darei aquilo que tanto deseja...|Que as flores do Inferno desabrochem pelo mundo!
+694 Tente me deter... e morrerá aqui!
+695 Está me levando a algum lugar...? Para o leste...!
+696 Está me levando a algum lugar...? Tá, vou logo atrás!
+697 Está me levando a algum lugar...? Para o leste?
+698 Foi para o leste... vejamos onde vai dar...
+699 Estávamos juntos em Shimabara...
+700 Eu... eu não preciso do passado...
+701 A menos que essa pessoa consiga me derrotar...
+702 O que está havendo? O que é isso?!|Estamos no céu? U-um castelo?|E o Amakusa? Estamos voando?|Eu sou Toyama! Sou só um boticário! O que eu faço?!
+703 O-obrigado! Tenho um armazém...|Que lugar é este? Aaaagh!|Está flutuando? Ah, entendi!|Bem, então posso vender as minhas coisas no céu!|Se eu puder ajudar, me avisem.
+704 O-obrigado... Sou um médico de Shimabara.|Acordei e estava neste lugar estranho...|O quê?! Então o castelo inteiro está voando?!|Bem, não tem jeito. Vou ter que trabalhar.|Se precisarem de ajuda, é só me avisar.
+705 Certo... posso curar os ferimentos que tiverem.|Precisam de cura?>Sim>Não
+706 O quê, não confiam em mim? Bem, tanto faz...|Podem dar um jeito de nos tirar daqui? Rápido, por favor!
+707 HP recuperado!|O que acham? Impressionante, não?
+708 Hein...?
+709 Por favor, depressa!
+710 Agora... eu entendo de verdade...|No desespero e no remorso... eu só buscava... poder!|Mas... o desejo me fez um joguete do Senhor das Trevas!
+711 Ten! Onde você está?!|As trevas turvaram os meus olhos... Não consigo vê-la!
+712 Estou aqui...
+713 Ohhh...! Voltei a enxergar!
+714 As suas lágrimas limparam as trevas dos seus olhos...|Nunca saí do seu lado, Lorde Shiro... nunca...
+715 É claro...!|Você é, e sempre foi, o meu querido Lorde Shiro...
+716 Mas eu concordei em aceitar o seu poder...
+717 Isto é tudo o que me concede?
+718 Deus! Meu Senhor das Trevas! Agora vai me dar as costas?!
+719 Bem-vindos!
+720 Vão querer o quê?
+721 Mexer na arma de quem?
+722 Mudar o elemento de quem?
+723 Qual elemento?
+724 Têm certeza?
+725 Isso não pode ser usado.
+726 O dinheiro não dá.
+727 Não fez efeito!
+728 Voltem quando quiserem!
+729 Certo, está pronto!
+730 O que vai ser?
+731 O dinheiro não dá.
+732 Não dá para levar mais.
+733 Quantos vão querer?
+734 Muito obrigado.
+735 O que vão vender?
+736 Não cabem mais GP.
+737 Quantos vão vender?
+738 Voltem sempre!
+739 Eeeeei!|Senhor Quetzalcoatl! Eeeeeei!
+740 Quem chama o meu nome?
+741 Eu sou a Cham Cham! E este aqui é o Pak Pak!|Preciso saber onde está o meu irmão, Tam Tam! Por favor!
+742 Donzela pura... Tam Tam está sendo punido por ter falhado...|Assim, cabe a você encontrar a Pedra Palenque!|Quando ela for trazida de volta, verá o seu irmão.
+743 Mas... onde ela está? Onde posso achar?
+744 A Pedra Palenque foi levada para muito longe...|para a distante terra de Jipang.
+745 Muito longe? Como eu chego lá?
+746 Basta desejar, ó pura... e posso levá-la até lá,|ao seio do deus do sol...
+747 Uuh! Uuh uuh uuh!!!|(Não! Não dê ouvidos a ele!)
+748 Quieto, Pak Pak!|Eu aceito, Senhor Quetzalcoatl!|Vou trazer o Tam Tam de volta para casa!
+749 Então está disposta a lutar contra os poderes das trevas?
+750 Vá, então...! E que o mundo veja a pureza do seu espírito!
+751 Nossa, quanta força vocês parecem ter...|Esta torre virou um criadouro de demônios.|Acabem com eles, e todo tesouro que acharem será seu!
+752 Muita gente já veio aqui antes...|Vejo que os monstros não conseguiram vencer vocês...
+753 Gostam tanto assim de matar monstros?|Ou será que só gostam de tesouros? Não sei bem.
+754 Ahahahaha!|Não veem quanto tempo desperdiçaram?|Tempo que o Lorde Amakusa aproveitou muito bem!|Ahahahaha!
+755 Vocês... são tão... tolos! Agora... vão morrer!
+756 Todo... todo o tempo que desperdiçaram...|agora pertence... ao Lorde Amakusa...
+757 O tempo acabou...! O castelo do Lorde Amakusa está pronto!
+758 Ahahahaha!
+759 Uma cortesã? Acho que vi alguém antes...|Indo na direção da escada...|Se monstros ameaçam a segurança de Kyo,|eu me erguerei para acabar com eles! Com licença!
+760 Há baús estranhos por todo este andar...|Ou foi o que me disse aquela moça bonita.|Mas, para ser sincero, tive medo de sair do lugar...
+761 Hahahaha! A sua habilidade me agrada, samurai!|Mas isto está longe de acabar...! Ainda preparei|muitos tesouros para vocês! Não deixem de voltar!
+762 Vocês não são nada maus! Mas a diversão só começou...
+763 Descobriram o segredo daquele baú?|Bem, ainda não acabou...!|Estou esperando vocês...
+764 Os demônios sumiram todos! O qu... o que houve aqui?
+765 O qu... o que houve?? Acharam o tesouro?
+766 O que disseram?|Aquela moça bonita era mesmo um demônio?!
+767 Acho que me precipitei ao vir aqui...|Eu devia saber que o norte de Kyo dá azar!
+768 Quando morri, minha alma foi condenada a vagar sem fim...|Vendida pelos pais, traída pelo homem que amava...|Morri num poço de desespero.|Amakusa achou o meu espírito e viu nele alguma utilidade...
+769 Desculpem... ele me obrigou... eu não tinha escolha...
+770 Mas obrigada... por... me... libertarem...
+771 Obteve um Kit Bruxo...
+772 Obteve uma Pastilha de Força...
+773 Obteve um Brasão...
+774 Obteve um Grampo...
+775 Os monstros deste lugar vivem ressuscitando...|E, quando isso acontece, os tesouros também voltam.

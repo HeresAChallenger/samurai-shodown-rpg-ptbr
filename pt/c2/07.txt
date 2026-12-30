@@ -1,0 +1,432 @@
+2639 Talvez sejam eles que vão frustrar os planos de Mizuki.|Teriam que acabar com o ninho ao norte da cidade...|Já vivi muito tempo...|mas ainda vale a pena acreditar nas pessoas.
+2640 Obras da Golden Gate à frente. Entrada proibida!
+2641 As obras da Golden Gate estão suspensas!|O papel cobre o cardápio...
+2642 As obras da Golden Gate recomeçam em alguns dias!|O papel cobre o cardápio...
+2643 Canteiro de obras acima do penhasco.
+2644 Tudo, até este encontro e a chegada dos demônios...|é a vontade de Deus.
+2647 Posso ajudar?
+2648 Aqui é Osorezan... também chamada de Montanha do Medo...|É um lugar sagrado, de história rica e célebre...
+2649 Você... você é... não! Não pode! Não sabe o poder que o|Rashoujin tem? Não faça isso! Não chegue perto do|topo da montanha!
+2650 Dedicação! É ela que guia ao outro mundo...
+2651 Oh, espíritos misericordiosos... por favor, meu filho...
+2652 Nossa... é raro ver visitas aqui em Osorezan...|Você deve ser... a senhora Bizuki! Achei mesmo que viria...
+2653 Está chegando a hora de enfrentar Mizuki...|Eu imploro, tome cuidado!
+2654 Durma bem, então...|Com os espíritos velando, tenho certeza de que vai...
+2655 O que me dizem... querem comprar Gemas da Visão?|Coisa boa, garanto... só 200 GP cada! Que tal?>Sim>Não
+2656 Foi um prazer fazer negócio!
+2657 Que pena...
+2658 Quis comprar sem dinheiro? Ora, faça-me o favor...!
+2659 Oh, céus... receio que não caibam mais Gemas da Visão...
+2660 Oh, céus... quase nunca temos hóspedes aqui...
+2661 Ah... bem, tudo certo, então...
+2662 Boa sorte!
+2663 Ei!|Visitantes do templo não podem passar daqui!|Temos uma visita muito importante, sabem...|Ah, estamos tão ocupados...
+2664 Não podem entrar aqui como se fossem donos do lugar!|Vou me meter em encrenca!
+2665 O que estão fazendo?!
+2666 Algum problema?
+2667 O que está havendo?
+2668 Esqueceu alguma coisa?
+2669 O que está fazendo?
+2670 Estava retocando a maquiagem, é?
+2671 Desculpe a demora...|Eu estava juntando a força da terra...
+2672 ...Sim, senhora!
+2673 Gggrrrgg!
+2674 Está bem, então!
+2675 ...Heh.
+2676 Precisa ser feito. Para Osorezan, então...|Lá, encontraremos Mizuki em pessoa!
+2677 Recebeu o Cabelo do Tempo do sacerdote...
+2678 Quê... estamos no Grande Templo de Ise!
+2679 É, parece que sim... Acho que foi Bizuki que fez isto...
+2680 Assim parece... Suponho que a senhora Bizuki fez isto...
+2681 É, este lugar é inconfundível!|Então... acho que Bizuki nos mandou para cá...
+2682 De fato... Deve ser obra da senhora Bizuki...
+2683 É! Bizuki deve ter mandado a gente para cá!
+2684 Droga, ela não tinha o direito de nos mandar embora!
+2685 ...Senhora Bizuki...!|E Haon também... droga!!
+2686 Mas... do jeito que estamos, não somos páreo para Mizuki...
+2687 Não teríamos a menor chance contra Mizuki...|Não do jeito que estamos.
+2688 Mas... com todo o poder de Mizuki...|a gente ia acabar massacrado...
+2689 Mesmo assim... diante do poder de Mizuki...|não sobreviveríamos a um confronto agora.
+2690 Por que ela tinha que nos mandar embora assim?!
+2691 Por mais que me doa admitir...|sem a ajuda dela, nem podemos voltar a Osorezan...
+2692 ...! Agora posso voltar para casa...
+2693 E essa criança um dia também vai ter filhos...
+2694 ...É. A gente faz o que for preciso para sobreviver...|É por isso que não se pode temer o caminho escolhido.|E não é motivo de vergonha... eu acho.
+2695 ...? O que foi?
+2696 Não é nada! Quieto!
+2697 Adeus, Hion...!
+2698 Cuide-se, Haohmaru!
+2699 ...Eu entendo.
+2700 Eu... eu vou enfrentar Mizuki na minha própria época...!
+2701 Vamos, Mamahaha!
+2702 Hion!
+2703 Certo... eu vou voltar... e continuar a luta!
+2704 Está me paquerando?
+2705 Quê?! Não!
+2706 Ah, é...? Acha que não valho uma paquera?
+2707 . . . Ah, Jesus!
+2708 ...? Jisatsu? Quer dizer, suicídio?!
+2709 Não! Ahh, você não entende mesmo!
+2710 É muito fácil implicar com você, sabia?
+2711 Cuide-se bem... e, Poppy, cuide dele, está bem?
+2712 Vem, garota... vamos!
+2713 Prometa que será você a ficar de pé no final!
+2714 For justice! Pela justiça!
+2715 Foru... jasutisu?! Isso é... algum tipo de chá?
+2716 ...Sim. Fazemos o que for preciso para sobreviver.|E escolher esse caminho não é motivo de vergonha.
+2717 Preciso voltar... para a minha própria época...
+2718 A corrente nos separa... mesmo em seu vaivém...|Como as cigarras que dormem, só o tempo há de saber...
+2719 Corrente? Do que você está falando?|Vai ter que me explicar essa sua poesia ruim!
+2720 Entendi... Bem, foi tudo super interessante, Hion!|Não vou esquecer vocês... e vou vencer Mizuki!
+2721 Eu não posso mesmo...
+2722 É... acho que seria meio estranho.
+2723 ...Pode apostar.
+2724 Não sou boa com palavras... mas acredito em você.|Sei que você vai derrotar Mizuki! Eu sinto isso!
+2725 Quê...? Hein?! Tchau, tchau, Hion...!
+2726 Pode contar comigo...
+2727 Heh... que bobagem é essa agora?|Mulheres...
+2728 Acho que terminei por aqui...|Hora de voltar e acertar as contas com Mizuki!
+2729 ...Ah, já entendi.|Não consegue deixar contas por acertar... não é...?
+2730 Você precisa mesmo ir...?
+2731 Heh... sinto muito.|Ainda tenho muita coisa para resolver...|Não só com Mizuki... com Haohmaru também...
+2732 Achei que ia ficar feliz de se livrar de mim...
+2733 ...Seu idiota!
+2734 Hein?
+2735 Quê?
+2736 Hein? Quê? Quê?!
+2737 Que diabos?!
+2738 Parado aí, intruso! Você é um dos lacaios do Inferno?!
+2739 Quê... espera aí! Do que você está falando, Reon?!
+2740 Hein...? O que disse? Reon...?|...!!
+2741 Ei, espera! Reon, do que está falando?!
+2742 Você não é Reon...? Do que está falando?
+2743 ?? Reon? O que foi? Do que está falando?!
+2744 Reon... é você, não é? Chega de besteira.
+2745 Reon...? O meu nome é Hion!
+2746 Reon!|Que piada sem graça é essa? Você estava agora mesmo...
+2747 Bem, você é praticamente igual a...|Que inquietante... quem é você, afinal...?
+2748 Tá, Reon, chega de piada! Você estava agora mesmo...
+2749 Reon, o que está havendo? Você estava agora mesmo...
+2750 Reon? O que está havendo?
+2751 Reon... você mudou de lado...?
+2752 Cale-se! Quem diabos é você?|Sou Hion do Vendaval Cortante! Serva leal da senhora Bizuki!
+2753 Mizuki?! Como assim?!
+2754 Mizuki! O que significa isto?!
+2755 Mizuki?!|Por que alguém serviria aquele monstro...?!
+2756 Mizuki?! Então você virou uma pessoa má?!
+2757 Mizuki...?! Bem, tanto faz... Quer briga?
+2758 Se só o nome de Bizuki já assusta você...|você só pode ser uma ameaça!
+2759 Por favor... espere!
+2760 Suponho que seja inútil explicar, então...
+2761 Bem, isso vai ser divertido... Pode vir!
+2762 O que está havendo aqui? É proibido lutar neste lugar!
+2763 Mi... Mizuki!!!
+2764 Mi... Mizuki?!
+2765 Mizuki!!!
+2766 Espere um momento!|Creio que houve algum mal-entendido...
+2767 Este não é um lacaio do Inferno...|Na verdade... sinto um espírito que nos conhece bem...
+2768 ...! Você deve ser o guerreiro que invoquei!
+2769 ...A senhora o invocou?
+2770 Bizuki... não pode ser aquela de quem o ancião falou...|A Bizuki da lenda? Que diabos está acontecendo aqui?!
+2771 Não pode ser! Então o ancião estava certo...?|Você é a Bizuki da lenda?! Como?!
+2772 Bizuki... a de quem o ancião falou?|Quer dizer... que você é a mulher da lenda?!
+2773 Bizuki... como disse o ancião...|É você?
+2774 Então... você é a Bizuki de quem o velhinho falou??|Que confusão...
+2775 Ridículo... então é você que o velho mencionou?|Aquela Bizuki? Heh...
+2776 Não tenha medo... Tenho certeza de que foi a você que chamei.
+2777 Como é?!
+2778 O que foi agora?
+2779 Eu pareço estar com medo?! Vá se danar!
+2780 Sei que parece difícil de acreditar...
+2781 Precisamos muito da sua força... é urgente!|Por favor, pense mais um pouco...
+2782 Vamos deixar esse idiota aqui!
+2783 Não... precisamos de ajuda para derrotar Mizuki!
+2784 Que... que diabos está acontecendo aqui...?
+2785 O que está acontecendo aqui...?
+2786 O que é que está acontecendo...?
+2787 Ei, Pak Pak... você acredita neles?
+2788 Uuk uuk?
+2789 Já vou avisando que não gosto de multidão...|Mas, se querem me seguir, a escolha é de vocês.
+2790 Hum... você é... da senhora Bizuki...|Ainda bem!
+2791 A senhora Bizuki disse que, se eu visse os companheiros dela...|devia entregar isto a eles.
+2792 O que é isto...?
+2793 Bizuki...!
+2794 Senhora Bizuki...
+2795 Tenho deveres maiores do que o teatro Noh...|Foi o que me disseram...
+2796 Hum... e onde ela está, afinal?
+2797 Bem... ela saiu por aí...|Mas logo nos alcança!
+2798 Por favor, não se preocupe... ela só saiu um pouco.|Logo nos alcança...!
+2799 Sem problema! Não há com que se preocupar.|Ela só saiu por aí... Volta num instante!
+2800 Não se aflija... ela apenas saiu por aí...|Logo nos alcançará...
+2801 Não é nada! Ela só saiu para passear um pouco!|Com certeza volta logo!
+2802 ...Eu... não sei...
+2803 Obrigada... honrado sacerdote...
+2804 Opa, vovó...!
+2805 Oh... senhora...
+2806 Com licença...
+2807 Com licença, senhora...?
+2808 Ah! Ei, moça!
+2809 Ei, você! Velha!
+2810 Aqui é Ise... algum problema?
+2811 Isto vai soar muito estranho...|Mas a senhora não vive há mil anos?|Posso fazer umas perguntas?
+2812 Sei que algo grande está acontecendo...|Mas quem viveu mil anos sabe mais do que eu.|Teria algum conselho para mim...?
+2813 Eu não entendo nada disto! Se a senhora viveu mil anos...|então me ensine, por favor... já estou desesperado...
+2814 Creio que sabe muito mais que um humano comum...|(cof cof)... Dizem que a senhora viveu mil anos...|Então talvez possa me ajudar com este mistério...|(cof cof)...
+2815 Que esquisito! Mas a senhora vive há mil anos, né?!|Me diz, por favor...! Está tudo muito ruim...|Eu acordei, e o mundo ficou maluco!
+2816 É verdade que você viveu mil anos?|Entende o que está acontecendo?
+2817 Ei, eu ainda nem fiz cem!
+2818 Mas antes a senhora disse que tinha mil anos!
+2819 Hein? Mas antes a senhora disse...
+2820 Eu podia jurar que a senhora disse outra coisa...
+2821 Mas antes a senhora disse mil anos...
+2822 Antes a senhora disse que tinha mil anos!
+2823 Está querendo morrer?!|Foi você mesma que disse que tinha mil anos...
+2824 E quando foi que eu disse isso? Não conheço você.|E mesmo que eu fosse tão velha assim...|não sairia por aí contando isso aos jovens.
+2825 Espera aí um segundo... então isso quer dizer...|Esta é a Ise de duzentos anos atrás?!
+2826 Então... voltei lá para o passado?!
+2827 O quê...? Então isto...|deve ser a Ise de duzentos anos atrás...
+2828 ...Então, pensou melhor?
+2829 Perdoe-me por tê-lo usado, mas precisamos da sua ajuda!|Por favor, tente entender...!
+2830 Vamos, senhora Bizuki... vamos largar esse idiota aí!
+2831 Não... não nesta jornada...
+2832 Mas... estou mesmo duzentos anos no passado...?
+2833 Não sinto maldade nestas pessoas...|O que a Mãe Natureza deseja que eu faça...?
+2834 Não entendi direito... mas tá bom!
+2835 Hunf... façam o que quiserem!|Mas, se me atrapalharem... não vão durar muito.|Mas isto é mesmo duzentos anos no passado?
+2836 Criança é sempre uma graça, esteja o mundo como estiver...
+2837 O navio está em conserto, então não sai daqui...
+2838 Espíritos malignos querem atacar a nossa casa!|Os sacerdotes precisam fazer algo!
+2839 Alguém tem que revidar contra os espíritos malignos!|Mas é estranho... não conseguimos passar por este portão...
+2840 Força
+2841 Ouviram os gritos que vêm da Caverna Myoutoiwa?|Dizem que são demônios...
+2842 Graças à senhora Bizuki, Ise está em paz de novo!
+2843 Ise está em paz, graças à senhora Bizuki e aos seguidores!
+2844 Senhora Bizuki!|A senhora destruiu mesmo os demônios?!
+2845 Nunca vi vocês por aqui! De onde são?
+2846 Me dá alguma coisa!
+2847 Ebaaaaaaa!
+2848 Ei, aonde foi a senhora Bizuki?
+2849 A senhora Bizuki é muito forte, né?
+2850 Será que um dia vou ser forte como a senhora Bizuki...?
+2851 Eu sou Bizuki! Então aí está você, monstro imundo!
+2852 Nã-não! Bizuki é mulher, então eu é que sou ela!
+2853 De jeito nenhum! Sou o mais forte, então eu faço ela!|Falei primeiro!
+2854 Não quero ser monstro. Vou ser um dos três seguidores!
+2855 Então eu sou a seguidora! Isso!
+2856 Eu não quero ser o monstro!
+2857 Se Bizuki diz que você é o monstro, então é!|Agora, prepare-se para o fim, fera!
+2858 Você...|Você disse que veio de um futuro distante...|Lá, essa Mizuki... se parece com a Bizuki que conheço?
+2859 ...Sim...
+2860 Então... você sabia o que ia acontecer com ela...
+2861 Não, eu achei que podíamos vencer...
+2862 Mas... esqueci a lenda de Bizuki e os seus seguidores...|Então entrei na luta... mesmo sabendo, no fundo...|Não importa o que eu fizesse... Mizuki ia vencer...|Droga!
+2863 Não... Eu acreditava mesmo que tínhamos chance...|...
+2864 Não... não acredito que esqueci a lenda!|Então entrei na luta... e devia ter percebido...|Mesmo comigo lá...|Mizuki nos venceria...|...
+2865 Não... eu achava mesmo que dava para vencer...|...
+2866 Mas... esqueci a lenda de Bizuki e os três seguidores.|E entrei na luta assim mesmo... embora...|soubesse que, mesmo comigo, Mizuki nos venceria...|Maldição!
+2867 Não... senti que tínhamos chance de vencer...|...
+2868 Mas... esqueci a lenda de Bizuki e os seus seguidores...|Então decidi ir junto... embora...|fosse o destino... que Mizuki nos derrotasse...|(cof, cof)...
+2869 Não... Achei que a gente ia ganhar.
+2870 É que... esqueci a história de Bizuki e os seguidores...|Então os seguidores éramos eu, você e Haon...|Mas eu sabia... que a gente ia perder...
+2871 Para ser franco, achei que comigo a vitória era certa...|Foi por isso que lutei...
+2872 Mas o que o velho contou da lenda de Bizuki...|Os três seguidores... heh.|Não acredito que me deixei levar por essa idiotice...
+2873 Entendo... mas... acho que ela pode ter aceitado isto...|...
+2874 Se aceitou... então acho que está tudo bem...
+2875 Gostou? Venha quando quiser. Recuperou um pouco de|HP!
+2876 Os espíritos malignos foram exorcizados!
+2877 Senhora Bizuki, a senhora foi incrível!
+2878 Agora Ise pode começar a se recuperar!|Seremos gratos para sempre...
+2879 Vir em peregrinação aqui era o meu maior desejo...
+2880 Ainda tenho muito espaço para comida e bebida!
+2881 Hah, ninguém jamais vai comer mais do que Haon!
+2882 Falou tudo! Hahahaha!
+2883 Pelo jeito, você não é muito de festa, né?
+2884 Você não gosta de festas?
+2885 Ei... pelo jeito, você não gosta de festa, né?
+2886 Imagino que tanta folia não seja do seu gosto...?
+2887 Bizuki? O que foi? Está entediada?
+2888 Bando de tolos, fazendo papel de mais tolos ainda...
+2889 Não... Estou me divertindo.|Mas acho que você está se divertindo menos que eu...|Algo o preocupa, ou não estaria aqui fora...
+2890 Genjuro... você quer me dizer alguma coisa, não quer?|Está escrito no seu rosto...
+2891 Puxa... não dá para esconder nada de você, né?|Bem, então vou falar de uma vez!|Você não pode vencer, sabia...? Mizuki vai derrotar você!
+2892 Às vezes a senhora é perceptiva até demais...|Mas vou falar de uma vez...|Por mais forte que seja... Mizuki vai derrotar a senhora!
+2893 Heh! Eu devia imaginar que você perceberia...|Então vou falar. Bizuki... Mizuki vai derrotar você!
+2894 Não esperava menos... então não medirei palavras.|A senhora não vencerá Mizuki. A senhora vai cair.
+2895 Como você sabia? Ah, bem... então vou falar!|Você é forte... mas Mizuki vai ganhar de você!
+2896 ...Hunf. Você sabe que vai perder para Mizuki...|Então, por que lutar uma batalha perdida?
+2897 ...|Na sua época, Mizuki ataca o mundo inteiro...|...com a minha aparência... certo?
+2898 ...É. Só posso achar que ela toma o seu corpo.
+2899 ...Isso mesmo.|Só posso supor que ela domina você, de algum modo.
+2900 ...É. Acho que, de algum jeito, ela toma o seu corpo.
+2901 ...De fato. Se eu fosse arriscar um palpite...|diria que ela assume o controle do seu corpo.
+2902 É... acho que ela toma conta de você...
+2903 Para mim, é óbvio que você vai ser possuída.
+2904 Por que acha que o invoquei até aqui, então...?|Foi para que pudéssemos vencer!
+2905 Talvez meu corpo seja usado para arruinar o seu mundo...
+2906 Chega...
+2907 Esta luta pode nos dar a chance de mudar a história!|Por isso preciso da sua força! Não quer se juntar a nós...?|Ajude-me a mudar as coisas...
+2908 Saber que a história me dá como derrotada só aumenta|a minha vontade de lutar! Com você seria diferente?
+2909 Acho que entendi... que papo pesado, moça!|Tenho que admitir... gosto do seu estilo!|Haha! Muito bem! Você é das minhas!
+2910 ...Será que isso é possível?!|Talvez... dê para fazer!|Sim... tem que ser feito! Vamos derrotar Mizuki...|Pelo bem de todos!
+2911 Meu Deus! Certo, então! Estou com você!
+2912 Céus...! Senhora Bizuki...|As suas palavras são inspiradoras...
+2913 Uau... é muita coisa para pensar!|Tá, eu topo! Você me deixou animada!
+2914 Heh...|Bem, tanto faz onde vou enfrentar aquela desgraçada...
+2915 Talvez haja mesmo um acerto de contas no meu futuro...|Então, conto com a sua ajuda, Haohmaru!
+2916 Então conto com você, @!
+2917 Conto com você, Galford!
+2918 Conto com você, Ukyo!
+2919 Pode ser verdade...
+2920 Certo, estou dentro!
+2921 ...Está bem!
+2922 Então, em nome da justiça... pode contar comigo!
+2923 Entendo...|Talvez seja o destino que enfrentemos o próprio destino.
+2924 Tá!!
+2925 ...Hunf. Que seja... não custa nada lhe fazer a vontade.|A vida é curta... então, divirta-se o quanto puder!
+2926 Estou... muito feliz que tenha voltado.
+2927 A senhora nasceu aqui em Ise?
+2928 Sim... morei aqui até os cinco anos... depois, em Kyo...|Aos onze, virei aprendiz de dançarina...
+2929 Aos dezesseis, soube que a vida comum não era para mim.|Percebi que nasci para algo maior...
+2930 Oh! Desculpe, Nakoruru. Devo estar aborrecendo você...
+2931 Não, tudo bem! De verdade, gosto de ouvir!|É só que nunca...|conheci alguém com um caminho tão parecido com o meu.
+2932 Se não se importa... adoraria ouvir mais!
+2933 Bem, havia quem quisesse usar o meu poder...|E havia quem apenas tivesse medo dele...
+2934 Pararam de ver a mim... só viam o que eu podia fazer.|Com o tempo... a não ser para exorcizar demônios...|nem sequer olhavam para mim.
+2935 Mas, Nakoruru... eu superei tudo isso...|Todo aquele isolamento e desespero...!
+2936 Hum... imagino que você entenda melhor do que a maioria...
+2937 Tenho Hion... e Haon comigo.|E agora... você também está conosco!
+2938 Então voltei para a minha terra natal...|Haha... e estou surpresa de tão feliz...
+2939 Por mais forte que Mizuki seja, creio que venceremos.|É arrogância minha?
+2940 Acho que não... Acho que é isso que a senhora deve fazer!
+2941 Faz muito tempo que não sinto vontade de dançar...
+2942 Por favor, me mostre!
+2943 Eu senti mesmo falta disto...
+2944 Hum...? Onde está a senhora Bizuki?
+2945 Bem-vindos! Isto será a especialidade de Ise!|A melhor Pomada medicinal já feita! Ideal para viagens!|O que me dizem, por 500 GP...?>Sim>Não
+2946 É só passar, e vai se sentir com um milhão de GP!|Até logo e cuidem-se!
+2947 Entendo... caro demais para vocês, é?
+2948 Sinto muito mesmo... mas o dinheiro não é suficiente.
+2949 Sinto muito mesmo... mas não cabe mais nada.
+2950 Bem-vindos! Querem um dos nossos Bentôs Bizuki?|Têm o nome da nossa celebridade, a senhora Bizuki!|O que me dizem? Só 20 GP a porção!>Sim>Não
+2951 Bem-vindos! Que tal arroz com mariscos?|Só 10 GP a porção... faz bem à saúde!>Sim>Não
+2952 E aí? Gostoso, não?|Oh! Oh, céus... Se... senhora Bizuki?!|Que surpresa agradável!|A própria senhora Bizuki comendo um Bentô Bizuki!|Está... está gostando...? Bizuki sorriu...
+2953 Quê?! O dinheiro não é suficiente...
+2954 Ah... bem, que pena. Voltem outra hora...
+2955 Está atrasado... dormiu demais, foi?
+2956 Cadê a Bizuki?
+2957 Onde está Bizuki...?
+2958 E a senhora Bizuki?
+2959 O que houve com Bizuki?
+2960 Está terminando a purificação xintoísta...|Acho que está falando com o sacerdote.
+2961 O Cabelo do Tempo está ressoando!
+2962 O que vai fazer, Hion?
+2963 Hion... e você?
+2964 Não quer vir comigo, Hion?
+2965 E você, Hion...?
+2966 Vamos, Hion!
+2967 Você...
+2968 Haon!
+2969 Venha conosco!>Sim>Não
+2970 Aqui é... Ise?
+2971 Aqui... é Ise, não é?
+2972 Que diabos está acontecendo aqui...?
+2973 Hum... o que significa tudo isto?
+2974 O que é isto...?
+2975 Ei... o que está havendo?
+2976 Aqui é Ise... certo?
+2977 Aqui é... Ise, não é?
+2978 Aqui... é Ise, não é verdade?
+2979 Aqui é Ise, né?
+2980 Não sei o que houve, mas não venha pedir ajuda aos velhos.
+2981 Este deve nos acompanhar!
+2982 Os aldeões vão adorar! Podemos oferecer pouco, mas vamos|dar uma festa em sua honra! Queremos que se divirtam!
+2983 Está rindo?!
+2984 Qual é a graça?!
+2985 Por que está rindo?!
+2986 Por que está rindo? Isto é sério!
+2987 Que diabos tem tanta graça?
+2988 Desta vez é diferente...! Agora você está comigo!
+2989 Eu me diverti muito naquela vez...
+2990 Meu poder... poder... poder... poder...!
+2993 Nakoruru... que bom que pude conhecer você...
+2994 Preparem-se!
+2995 Pois bem... pense no amanhã!|Sei que é difícil não se culpar...
+2996 Por favor, aceite isto...
+2997 Esta é a minha época... e vou viver aqui, como mulher...|E, um dia, ter um filho...
+2998 Vou ensinar ao meu menino o caminho da espada...
+2999 E faria o mesmo por uma menina!
+3000 Um dia, Mizuki vai despertar de novo...
+3002 Que eles consigam fazer o que eu não pude...
+3003 Então, vou voltar a viver como mulher!
+3004 Cuide-se, Hion...! Eu já vou!
+3005 Certo! Adeus!
+3006 ...Sim... Sinto que o seu desejo vai se realizar...|Bizuki confiou a esperança dela a nós, e devemos cuidar...|para que não tenha sido em vão...
+3007 A minha luta não acabou... então preciso voltar!
+3008 Vou lutar ao seu lado... mesmo no futuro!
+3009 Acabei de perceber, Hion...|por que os seus olhos me são tão familiares.
+3010 Acho que eu amei você...
+3011 Tem certeza de que não quer vir?
+3012 Vamos, Shikuruu!
+3013 Mas eu sei que você sempre vai estar comigo!
+3014 Bom dia... ontem à noite foi divertido, não foi?
+3015 Nem me fale! Queria mais noites assim!
+3016 Sim... quem dera todos os dias fossem tão alegres.
+3017 Ah, sim!
+3018 Banquetes assim são bem agradáveis, de vez em quando...
+3019 Aham! O Pak Pak também se divertiu muito!
+3020 Heh...|Vejo que ainda estou nesta época...
+3021 Sem os demônios, nossa aldeia está em paz de novo.|Mas onde será que foi a senhora Bizuki...?
+3022 Oh, céus... demônios na Caverna Myoutoiwa...?|O que será de Ise? Oh, com licença...
+3023 Graças à senhora Bizuki, a aldeia toda pode relaxar.
+3024 Hum? Aonde foi a senhora Bizuki?|Será que tinha algo para fazer...?
+3025 Entendo... bem, volte outra hora, por favor.
+3026 Minha mãe louca... foi morta. Eu matei... minha mãe louca.
+3027 Agora revivo essas memórias nos meus sonhos...
+3028 Não devia depender dos velhos para tudo!|Vocês é que deviam cuidar de nós!
+3029 Ora, ora... vocês são bem fortes...
+3030 Hummm... o que houve com a senhora Bizuki?
+3031 Então limparam a Caverna Myoutoiwa...?|Hum? O que tem a senhora Bizuki?
+3032 Hummm... os seguidores da senhora Bizuki foram dormir?
+3033 Senhora Bizuki! Bem-vinda à humilde aldeia de Ise!|Nós imploramos, exorcize as feras imundas!
+3034 Enquanto a senhora Bizuki viver, estamos a salvo...|Louvada seja...
+3035 ...Onde está a senhora Bizuki?
+3036 Ebaaa! Eu amo a senhora Bizuki!!
+3037 Temos que cortar esta influência demoníaca pela raiz...|A aura imunda vem da montanha ao norte!|Hion... Haon! E @! Estão prontos?
+3038 Partir para Osorezan?>Vamos>Ainda não
+3039 Então vamos nos preparar bem antes de partir...
+3040 Todos os barcos que navegam estão fora, pescando.
+3041 O Grande Templo de Ise fechará em breve para reformas.
+3042 Caverna Myoutoiwa à frente. Não entre!
+3043 Heheheh... hah hah hah hah hah! O demônio...|Onde... onde está o demônio?!
+3044 Você... você não é... o demônio!|Onde está... o demônio...|que roubou o meu amor de mim?!
+3045 Hehehahahahahaha!! Que... esplêndido... pesadelo...!!
+3046 Tanta tristeza... uma ferida tão profunda na alma...|E... eu não pude fazer nada...
+3047 Era um fantasma ou algo assim?
+3048 Uma lâmina movida por pura dor... Quem era aquele...?
+3049 É loucura... uma loucura total, estou dizendo...|Um demônio... hã, acho que disse se chamar Haon...|Ele destruiu Osaka toda! E o povo daqui, então...|Acho que ele comeu todo mundo!|Depois foi para o sul, na direção de Ise!
+3050 Haon... fez tudo isto...? Que horrível...
+3051 Isto é obra de Haon? Que atrocidade...
+3052 Meu Deus! Haon fez isto...?!
+3053 Que atrocidade... Foi... foi Haon que fez isto?
+3054 Que horrível...! Ah, estou brava demais!
+3055 Foi Haon, é? Heh... isso vai ser divertido!
+3056 Ainda não fomos vencidos... por tudo que é sagrado...|Vamos nos reerguer, de algum jeito...
+3057 Eu estava esperando por vocês...
+3058 Ungou? Já não vi você em algum lugar?|Você é o demônio que destruiu Edo, não é?!
+3059 Ungou? Já não vi você em algum lugar?|Ei...! Foi você que fez aquele estrago em Edo!
+3060 Ungou...? Hunf!|Não é você o demônio que arrasou Edo?
+3061 Edo, você diz? Não me recordo do nome de tal lugar...|Só do sofrimento... do medo e desespero colhidos lá!
+3062 O quê?! Todas aquelas pessoas morreram... pela sua laia?!
+3063 O quê?! Todas aquelas pessoas morreram... pela sua laia...?!
+3064 O quê?! Não se importa com quantos morreram por você...?
+3065 O quê?! Foi por isso que você matou tanta gente...?
+3066 Ah, já entendi... Heh, até que parece meio divertido...
+3067 Isso não me perturba. E por que deveria?|Com o tempo, o mundo inteiro será parte do Inferno...
+3068 O que um humano poderia compreender?!
+3069 Não brinque comigo!
+3070 Como você pôde...?
+3071 Só pode estar brincando!
+3072 Chega de brincadeira!
+3073 Não faça pouco disto!
+3074 Não conseguem sentir?|A aura maligna do Templo Negro cresce a cada minuto!
+3075 Viemos eliminar o seu mestre, fera!

@@ -1,0 +1,246 @@
+1014 Desse jeito, minha família... a aldeia inteira... vai morrer.|O xogunato nos abandonou, então temos um novo deus...|Depositamos a nossa fé no Lorde Ambra!
+1015 O santuário do Lorde Ambra fica na metade do Monte Fuji.|Eu mesmo ainda não fui até lá...|mas dizem que há uma pedra como a que está lá fora.
+1016 A nossa doutrina nos foi passada pelo grande Sankai Doushi.
+1017 Ó grande Lorde Ambra! Por favor, leve-nos ao paraíso!|Reduza este mundo de samurais a sombras e pó!
+1018 O Lorde Ambra ainda é só um ovo, mas rezamos todo dia...|Em breve, ele surgirá no nosso mundo na forma verdadeira.|Acreditamos que ele nascerá de uma pedra igual a esta!
+1019 Esta é a aldeia de Oshino... Todos aqui são felizes|graças às bênçãos do Lorde Ambra! Não o conhece?|O grande Sankai Doushi está agora mesmo no Monte Fuji,|rezando para que ele venha e refaça o mundo!
+1020 Um samurai chamado Jubei foi escalar o Monte Fuji.|Ele parecia gente boa, mas...|Todos os samurais não vão morrer no mundo do Lorde Ambra?
+1021 Ebaaaaa! Vivaaaa!|Logo, todos aqueles samurais metidos vão morrer!|O próprio Sankai Doushi me disse!|Aí a gente vai comer tudo o que quiser!
+1022 Logo vamos ter todo o arroz branco que quisermos!
+1023 Será verdade o que o mestre Sankai Doushi disse...?|Veremos mesmo um mundo novo só por adorar|esta pedra sagrada?|A vida está dura... Teremos mesmo um mundo sem impostos?
+1024 $0 GP por noite. Querem ficar?>Sim>Não
+1025 O dinheiro não é suficiente...
+1026 Lorde Ambra!|O Lorde Ambra finalmente caminhará entre nós em Edo!!
+1027 Olá... Precisam de alguma coisa?
+1028 O mundo vai mudar... Tudo vai renascer!|Gahahahaha! E Edo será a primeira!!
+1029 O que querem...? A minha cabeça está estourando...|Parece que tive um pesadelo daqueles...
+1030 O Castelo de Edo logo não passará de uma lembrança...
+1031 Tenho andado com preguiça...|Não estou com vontade... mas preciso arar a terra...
+1032 Oh... Lorde Ambra...|Lorde Ambra... Lorde Ambra...
+1033 Não... não me lembro de nada. Que diabo de pedra é esta?!
+1034 Edo... será... será... A... nossa... revelação...|A revelação... do Lorde Ambra...
+1035 Ouvi dizer que Edo foi abalada por terremotos...|O povo da cidade está bem?
+1036 O mestre Sankai Doushi disse que Edo será a primeira!|Finalmente, o Lorde Ambra vai refazer este mundo!
+1037 Há... algo assustador nesta pedra...|Só não sei dizer bem o quê...
+1038 O grande Sankai Doushi me contou a novidade!|O próprio chão sob o Castelo de Edo vai se erguer!
+1039 Esta pedra me dá calafrios...|Por que está no meio da nossa aldeia?!
+1040 Em breve, o Lorde Ambra nascerá da própria terra...
+1041 Ei... vocês sabem algo desta pedra que flutua...?|Ela me dá medo...
+1042 Estou com tanta fome...
+1043 Ah, o Lorde Ambra nos agraciou com ilustres visitantes...
+1044 ... Oh...|Desculpem... eu estava distraído...
+1045 Entendo. Bem, voltem outra hora...
+1046 Muito obrigado!
+1047 Como ferreiro, sei umas coisas úteis.|Querem ouvir?>Sim>Não
+1048 Precisam temperar a arma? Só que não é de graça.>Sim>Não
+1049 Entendo... Bem, se mudarem de ideia, me avisem.
+1050 Para escalar o Monte Fuji, siga pelo lado sul.
+1051 Certo, pode demorar um pouco, mas escutem bem.|Além de temperar a espada para que fique mais forte,|quero falar dos elementos.|Já devem ter visto como funcionam em combate.
+1052 Há sete tipos diferentes de elemento.|<3>, <4>, <5>, <6>, <7>, <8> e a falta de um deles: <2>.
+1053 <3> é forte contra <4>. <4> é forte contra <6>.|<6> é forte contra <5>, e <5> é forte contra <3>.|Deu para entender?
+1054 Os elementos <7> e <8> são fortes um contra o outro, é claro.|E o último, <2>, é um pouco fraco contra todos os demais.|Em outras palavras, sempre é bom usar algum.|Se o inimigo for do mesmo tipo da sua espada,|um anula o outro. Então, cuidado...
+1055 E nem todo ferreiro sabe aplicar todos os elementos.|Mesmo assim, não se preocupem...|Se isso acontecer, há uma solução.|As lojas vendem um pó especial que aplica um elemento.|Mas ele só dura uma luta, então, cuidado.
+1056 Dito isso, escolham com sabedoria e cautela!|É melhor não se arrepender no meio de uma luta...
+1061 Os elementos <7> e <8> são fortes um contra o outro, é claro.|E o último, <2>, é meio que um faz-tudo.|Não é muito forte nem muito fraco contra nada.|Fora <2>, se o inimigo for do mesmo tipo da sua espada,|um anula o outro.|Então, cuidado...
+1062 Você não é @?|Eu sou Mitsurugi Doukou! Ganhei meus poderes de Amakusa!
+1063 De Amakusa?!
+1064 Isso mesmo! Quer ver? Quer, não é?|Eu vou mostrar!
+1065 Guargghh...?!|Não pense... que já viu tudo...|do que sou capaz!
+1066 Quem era aquele cara?
+1067 O quê? Não posso trabalhar em espadas agora.|Um tal de Mitsurugi Doukou veio e... Hein? Vocês o conhecem?|Ah, entendi. Ele roubou o coríndon de que preciso!|Não ousei tentar impedi-lo... Ele me mataria na certa!|E aquela conversa de Lorde Amakusa... Que maluco...!
+1068 Enfrentando os lacaios do Inferno? Hã... Nem sei o que dizer...|Preciso daquele material para fazer lâminas antidemônio...|Sinto muito... Sem ele, o meu negócio também acaba.|Sabem, vocês parecem bem fortes.|Podem recuperá-lo? Por favor, eu imploro!|Só posso oferecer os meus serviços de ferreiro, mas ajudo|vocês se vocês me ajudarem.
+1069 Roubaram todo o meu coríndon, e não consigo trabalhar...|Vocês parecem bem fortes. Será que podem recuperá-lo?
+1070 Ei! É isso mesmo!|Eu sabia que conseguiriam, só de olhar para vocês!|Muito obrigado!
+1071 Oba! Agora posso reabrir o meu negócio!|Mas... o que está acontecendo com o mundo?|Canalhas matando viajantes na estrada...|Bandidos roubando gente a torto e a direito...|Será que isso também tem a ver com os demônios?|De qualquer forma, tomem cuidado.
+1072 Ah, vou contar mais uma coisa útil...|O templo principal dos adivinhos fica em Kyo...|Lá, vocês devem saber muito mais sobre o Inferno.|Fica depois do posto de Iga. Que tal dar uma olhada?
+1073 Não sei como agradecer, mas também não trabalho de graça!
+1074 Vieram de Edo? Andam tendo problemas por lá, não é?|Tenho ouvido umas histórias estranhas do oeste.|E vem bem menos gente ao santuário, também...
+1075 Eu não me canso do Shamisen Tarou!|Já ouviu falar dele, né? Ele é superfamoso!|A voz dele é de morrer! E escuta só essa!|Ele resolveu fazer um show aberto ao público! Não é demais?
+1076 Um culto a um tal de Lorde Ambra, ou coisa assim,|anda se espalhando por toda parte...
+1077 Antigamente, havia uma aldeia depois do posto de Iga.|Será que ela ainda existe...?
+1078 Um adivinho importante está no Grande Santuário agora.|Veio com um amigo sacerdote que sabe muita coisa.
+1079 Ise tem mil anos de história. Os lugares mais famosos são|o Grande Santuário e a Caverna Myoutoiwa.|O Grande Santuário fica no lado oeste da cidade...|e Myoutoiwa, a sudeste, depois da ponte sul.
+1080 Ah, bons viajantes, que tal comprar um pouco de Pomada?|Custa apenas 500 GP cada.>Sim>Não
+1081 Cura tudo o que incomoda!
+1082 Ah... Têm certeza de que não precisam?
+1083 Ah... o dinheiro não é suficiente.
+1084 Ai, ai... não dá para carregar mais.
+1085 Bem-vindos! O prato do dia é marisco assado!|30 GP a porção. Faz bem à saúde! Querem provar?>Sim>Não
+1086 Bem-vindos! O nosso forte é arroz com marisco no vapor!|São 50 GP a porção. Vão querer?>Sim>Não
+1087 Gostoso, hein? Voltem sempre!|Recuperou um pouco de HP.
+1088 O quê, estão sem dinheiro? Que pena.
+1089 Tudo bem. Voltem outra hora.
+1090 Conhece aquele tal de Mitsurugi? Eu o vi correndo há pouco...|Tenho quase certeza de que entrou na Caverna Myoutoiwa.
+1091 Os adultos dizem que saem demônios da Caverna Myoutoiwa,|então a gente não pode entrar...|A gente sempre brincava de esconde-esconde lá.|Mitsurugi bobo, cara de cocô!
+1092 Dizem que a caverna é perigosa e que não podemos entrar.|Não é justo...
+1093 O ferreiro daqui parece chateado com alguma coisa...|Será que está de castigo por fugir da faxina?
+1094 Ah, viajantes. Vieram em peregrinação ao Grande Santuário?>Sim>Não
+1095 Vir até aqui, apesar dos demônios... Estou impressionado.|Amaterasu com certeza olha por vocês...
+1096 É mesmo? Quase todo mundo só vem a Ise para isso.
+1097 Se estão cansados, precisam descansar.|Uma viagem longa acaba com qualquer um...
+1098 Aquele Mitsurugi saiu de Ise e foi à Caverna Myoutoiwa...|Não fica muito longe daqui.
+1099 Com os demônios por aí, viajar está mais difícil que nunca.|E o xogunato não faz nada! Mas que droga...
+1100 Este é o navio para Edo. São 50 GP por pessoa. Vão embarcar?>Sim>Não
+1101 Certo, o passe está em ordem... Podem subir a bordo.
+1102 Tudo bem... até mais, então.
+1103 Sem o dinheiro da passagem, não posso deixar embarcar.
+1104 Hãããããã? Isto aqui é o tal do Jipang?|Mas... para onde eu vou agora?|Preciso achar a Pedra Palenque...|Que saco...
+1105 De... de onde você veio? Nunca vi você por aqui...|Este é o santuário xintoísta sagrado de Amaterasu...|Bem, como explicar Amaterasu para você entender...|Hum... ela é a deusa do sol.
+1106 A deusa do sol?|Então é igual ao Senhor Quetzalcoatl!
+1107 Hoje é dia de faxina geral no Grande Santuário de Ise.|Quase toda a cidade se reuniu para isso.|Vamos nos livrar da sujeira do ano inteiro.|Afinal, é a época da peregrinação a Ise...|...Pedra Palanque? O que é isso? Ah, o nome de uma pedra?
+1108 Se o que procura é uma pedra...|logo depois daquela ponte, há um ferreiro.|Ele anda fugindo da faxina. Talvez possa ajudar.|Por causa da limpeza, o santuário está fechado... Desculpe.
+1109 Vai entrar com esse macaco? Nem pensar!|Tive um sonho hoje de manhã!|A deusa Amaterasu disse que viria uma garota|com um macaco e que eu não os deixasse passar...|Desculpe, mas foi uma ordem divina, dada direto a mim...|Dê meia-volta! Macacos não entram!
+1110 Todos foram limpar o Grande Santuário de Ise...|Menos o dono do bar, é claro.|Ei, de onde você veio? Que orelhas e que rabo mais fofos!
+1111 O ferreiro daqui é mesmo um chato.|Pediram ajuda na faxina do santuário, e ele nem apareceu.|E você, está vestida de quê? Hein? Pedra Pelanca?|Não faço ideia do que você está falando...
+1112 Não tenho tempo para faxina! Estou ocupado... volte depois!|Hein? Ah, desculpe, mocinha... O que posso fazer por você?
+1113 Pedra Panqueca? Que tipo de pedra é essa?|Não faço ideia do que seja. Inferno? Também não sei.|Hum... Yagyu Jubei, em Edo, talvez saiba de algo.|Ele me ajudou faz um tempo.
+1114 Por que não vai falar com Yagyu Jubei, lá em Edo?|Ele pode achar meio estranho, mas vai escutar você.|É só ir ao porto e pegar um navio até lá.
+1115 Estamos carregando o navio agora. Ainda não vamos zarpar.
+1116 Sim, este é o navio para Edo... mas duvido que tenha passe.|Se pagar o triplo da passagem, posso pensar no caso...
+1117 Hein? O triplo da passagem?? Não entendi...
+1118 Não... não entendeu? Hum... está bem, e que tal isto?|Faça o seu macaco dar um espetáculo para mim.|Você é adestradora de macacos, não é?
+1119 Macaco? Macaco? Ah, o Pak Pak? Um espetáculo, é?
+1120 Isso, vamos ver o que ele sabe fazer!
+1121 Dar um espetáculo para ele?>Sim>Não
+1122 Vamos ver do que ele é capaz!>Sim>Não
+1123 Vamos lá, Pak Pak!
+1124 Para trás!
+1125 Para a frente!
+1126 Tá, agora gira!
+1127 Muito bem, Pak Pak! Agora, para o outro lado!
+1128 Vai, Pak Pak!
+1129 Uma noite custa $0 GP. Querem ficar?>Sim>Não
+1130 Durmam bem.
+1131 O dinheiro não é suficiente...|Sinto muito. Voltem quando tiverem mais...
+1132 Ukyo...? Ukyo, é você?
+1133 Kei?! Odagiri Kei!|Eu imaginei que estaria aqui...
+1134 Vim em peregrinação... E você?
+1135 Não... na verdade, eu...
+1136 Você partiu tão de repente... Fiquei muito preocupada.|Que bom ver que você está bem.
+1137 Agradeço a sua preocupação, minha cara...
+1138 Ora, ora! Muito bem, hein, Ukyo!
+1139 Ora, vejam só isto!|Que inveja! E eu achando que você não ligava para essas coisas...
+1140 Ei, quem é a moça bonita?
+1141 São seus amigos?|Imagino que ainda vá viajar por algum tempo...
+1142 Sim... Ainda não poderei voltar.
+1143 Entendo... Então vou esperar por você na casa dos meus pais...
+1144 Kei...! Por favor, tome isto...
+1145 Oh...! Achei que tinha perdido esse grampo...|Mas por que ele está com você?
+1146 Você o esqueceu na loja de bonecas, em Kyo...|Você se lembra?
+1147 Ah, é verdade! O... obrigada...!
+1148 Nunca precisa me agradecer, minha querida...|Preciso ir...
+1149 Espere, por favor...! Tem que ir tão cedo?|Já sei! Por favor, Ukyo...|Fique com este grampo, por enquanto...
+1150 Mas, Kei... por quê...?
+1151 Porque acredito... que, enquanto ele estiver com você...|você achará um jeito de voltar a salvo para devolvê-lo.
+1152 Por apenas 20 GP, eu leio a sua sorte...>Sim>Não
+1153 Entendo... Volte se mudar de ideia.|Há muito neste mundo que não podemos ver.
+1154 O dinheiro não dá... Negócios são negócios, sabe.
+1155 Quem era aquele...?
+1156 Mas o que é isso?
+1157 Quem era aquele?
+1158 O que deu nele?
+1159 O que foi aquilo...?
+1160 O que foi? Você me assustou.
+1161 Infelizmente, não posso levar vocês dois.|Preciso que um de vocês cuide de Kamuy Kotan.>Levar Mamahaha>Levar Shikuruu
+1162 Desculpe, Shikuruu... Preciso que cuide da aldeia, está bem?
+1163 Certo, vamos, Shikuruu! Desculpe, Mamahaha...|Cuide da aldeia por mim!
+1164 Mamahaha?
+1165 Ficou preocupado comigo? Obrigada...
+1166 Desculpe, Mamahaha... Preciso que cuide da aldeia, está bem?
+1167 Certo, vamos, Mamahaha! Desculpe, Shikuruu...|Cuide da aldeia por mim!
+1168 Quiii!
+1169 Grrr...
+1170 Kei...
+1171 Por favor, Ukyo... tome cuidado... por mim.
+1172 Que moça bonita, Ukyo!
+1173 Que nobreza... Confesso que fiquei emocionado.
+1174 Hein? Por que ela não vai com a gente?|Ela não gosta de você, senhor Ukyo?
+1175 Espere! Cuidado! Este aqui recebeu poder de Amakusa...|Não baixe a guarda!
+1176 Suspeito que esse homem esconde algo...|Fique de olho nele!
+1177 É o destino...|Quase dá pena de quem as trevas desencaminham.
+1178 Este ainda tem alguma força escondida...|Fique alerta!
+1179 Calma! A força dele ainda está crescendo!|Cuidado...
+1180 O líder está no oeste! Talvez nos vejamos de novo!
+1181 Com licença! Posso entrar na briga?|Tem monstro esquisito demais aparecendo por aí!
+1182 Cara, o que há com o mundo hoje em dia?|Até mais!
+1183 Hah hah hah hah hah!!! O fedor! O fedor!!|Sinto o fedor de Amakusa!
+1184 Amakusa... onde ele está?! Hah hah hah hah hah!!
+1185 E assim me encontro em Ise... Por algum motivo, sem dúvida.|Vou ajudar vocês!
+1186 Tenho tarefas a cumprir. Com licença!
+1187 Você é uma boa pessoa, Ukyo...
+1188 Uau! Isso é que é moça bonita!
+1189 Ahh, entendi... Essa mulher é especial para você.
+1190 Espero que encontre a Flor Suprema...
+1191 A dona Kei parece ser bem legal.|Você tem sorte, Ukyo!
+1192 Cuide-se bem, Ukyo...
+1193 Vamos.
+1194 Ah, eu me lembro daquele macaco... Queria ter um!
+1195 Acho que você girou um pouco mais do que devia!
+1196 Uuh, uuh, uuh!
+1197 Fantástico! Adorei! Muito bem, então...|Isso valeu uma passagem no meu navio!
+1198 Puxa... Deve ser bom ter um macaco de estimação...
+1199 Chegamos ao porto de Ise!
+1200 Que mocinha encantadora... E este macaco é seu amigo?|Oh, ho... Pedra Palhaça? Acho que nunca ouvi falar.
+1201 Vieram em busca de poder...?
+1202 Hum... com a força que têm, não posso fazer nada por vocês...
+1203 Estão preparados para treinar?>Sim>Não
+1204 Muito bem... vejamos como se saem contra isto...
+1205 Entendo... Cuidado na viagem, então...
+1206 Muito bem... Pelo que fizeram, mereceram isto...
+1207 Vou rezar pela sua segurança na viagem.
+1208 Voltem quando estiverem mais fortes.
+1209 Ora... parece que já sabem tudo o que posso ensinar.
+1210 Qual é a daquele cara?
+1211 O que há com ele?
+1212 O que foi aquilo?
+1213 Passando o posto de Iga, ao norte, chega-se a Kansai.|Com tantos demônios, quase não temos mais visitas.
+1214 Passando o posto de Iga, ao norte, chega-se a Kansai.|Kyo tem o famoso teatro Gojou. Vocês deviam conhecer!
+1215 O sacerdote previu boa sorte para vocês?
+1216 Ise voltou a ser como antes, pelo menos um pouco...|Pena que os demônios ainda andem por aí...
+1217 Quero brincar na Caverna Myoutoiwa...
+1218 A oficina do ferreiro fica logo depois da ponte.
+1219 Não podemos mais sair por causa dos demônios...|O que será que está acontecendo...?|E acho que eles também estão na Caverna Myoutoiwa...
+1220 Vocês entraram mesmo na caverna? Uau, devem ser fortes!|Que legal...
+1221 Se os demônios não sumirem, nunca vou sair daqui...|Não que Ise não seja um bom lugar...
+1222 Graças a Mitsurugi, Myoutoiwa virou um lugar terrível.|Turista é que não vem mais, com certeza...
+1223 Mataram o Mitsurugi?! Não há mais demônios na caverna!|Myoutoiwa pode voltar a ser a atração que era!|Muito obrigado!
+1224 Falei com o adivinho que acabou de chegar...|Os demônios de Kyushu estão mesmo nos atacando?
+1225 Ohh...! Mal posso esperar para ver o Tarou...!
+1226 Foi tudo só um sonho?
+1227 Ah, olá, mocinha! Conseguiu encontrar o senhor Jubei?|Eu mexeria nas suas armas, mas aquele Mitsurugi Doukou|roubou o coríndon de que preciso para isso.|Não ousei tentar impedi-lo... Ele me mataria na certa!|E aquela conversa de Lorde Amakusa... Que maluco...!
+1228 O templo principal dos adivinhos fica em Kyo...|Falando com eles, talvez descubram muito|sobre o Inferno e os seus lacaios.|Para chegar lá, passem pelo posto de Iga.
+1229 Sou Gatsuzen. Hakudou me contou o que houve em Edo.|Sim, os lacaios do Inferno andam agindo no oeste...|Quanto a mim, tenho ficado aqui, rezando...
+1230 Um homem corrompido pela energia demoníaca veio a Ise...|Ele se chama Mitsurugi Doukou. Será que já o encontraram?|De todo modo... posso pedir um favor?
+1231 O ferreiro do outro lado da ponte está com problemas.|Podem ir ver o que há de errado?|Eu mesmo iria, mas não posso sair daqui. Por favor!
+1232 Já falaram com o ferreiro?|Sem o coríndon roubado, ele está em apuros.|Mas creio que Mitsurugi está à espera de vocês.|Poderiam fazê-lo pagar pelos seus crimes?|É perigoso demais deixá-lo solto em Ise...
+1233 Parece que Mitsurugi se escondeu na Caverna Myoutoiwa.
+1234 Então derrotaram Mitsurugi...? Entendo.|Hakudou não exagerou ao falar da sua força!
+1235 A ação do Inferno parece vir do oeste.|Dizem que algo grande acontece na divisa de Kyushu.|E que uma mulher chamada Dama Ushiwaka se diverte|torturando o povo de lá...|O quê...?! Já sabiam?|Amakusa? Psiu... não digam esse nome em voz alta.
+1236 Visitem o templo principal dos Caffeine, em Kyo...|Lá, devem saber contar muito mais do que eu.
+1237 O espírito de Amakusa Shiro lidera os lacaios do Inferno...|Só espero que ninguém como aquele Mitsurugi|apareça de novo aqui em Ise...|Queria ajudar mais, mas não posso sair daqui.|Por favor, achem um modo de deter Amakusa!
+1238 O movimento caiu muito... quase não há fregueses...
+1239 Já não vemos tantos peregrinos hoje em dia.|Isto aqui fica bem mais solitário, com certeza...
+1240 Entendo... Bem, voltem sempre.
+1241 Muito obrigado...
+1242 Saiam! Abram caminho!
+1243 Correio!|Tenho que chegar ao Grande Santuário de Ise!
+1244 E então, o que acharam? Uma delícia, hein...?|Recuperou um pouco de HP.
+1245 Você é Tachibana Ukyo, não é?|Eu sou Mitsurugi Doukou! Ganhei meus poderes de Amakusa!
+1246 Você é Kibagami Genjuro, não é?|Eu sou Mitsurugi Doukou! Ganhei meus poderes de Amakusa!
+1247 Haaaaah! Está com medo de mim?|Não me diga... que não quer ver o meu verdadeiro poder?
+1248 Se não aguenta... então venha à Caverna Myoutoiwa!|Vou mostrar... e desta vez é para valer!
+1249 Hahaha... talvez seja melhor você fugir...|Mas, se fugir, o povo da cidade é que vai sofrer...!|Um por um... todos os dias... pelas minhas mãos...
+1250 Que diabos! Que desgraçado mais cruel!|Tenho que acabar com ele!
+1251 Não... isto também é obra de Amakusa?!|Não vou deixar que aconteça!
+1252 Desgraçado! Como ousa envolver inocentes nisso?|Não há justiça nenhuma nisso!
+1253 A maldade dos homens é cada vez mais perturbadora...|Usar inocentes para um fim tão vil...|Lugar de demônio é no Inferno!
+1254 Esse cara é do mal! A gente tem que fazer alguma coisa!|Vamos, Pak Pak! Por todo mundo daqui!
+1255 Hmpf... um dos cães de Amakusa resolveu latir...|Se é um banho de sangue o que ele quer, é o que terá!
+1256 Uuh, uuh!!
+1257 Cham Cham... não conseguiu ler!|Mas... 'Não desista! A jornada está só começando!'|...Pelo menos, foi o que ela achou que estava escrito.
+1258 Se tem coragem, venha me enfrentar na Caverna Myoutoiwa!|Parece um desafio de Mitsurugi Doukou.
+1259 As estradas são perigosas. Evite viajar, se possível!
+1260 Cham Cham... não conseguiu ler!|Mas... achou que tinha a ver com a faxina|do Grande Santuário!
+1261 Se precisa treinar, venha ao Grande Santuário de Ise.
+1262 Cham Cham... não conseguiu ler, é claro!|Mas, graças a Amaterasu, a amiga de Quetzalcoatl...|soube que adiante fica a famosa Caverna Myoutoiwa!
+1263 Adiante fica a famosa Caverna Myoutoiwa.

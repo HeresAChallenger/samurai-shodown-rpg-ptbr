@@ -1,0 +1,411 @@
+1 Por que você veio até aqui, tão longe...?|Estava com saudade de mim?
+2 Se eu levar vocês dois, quem vai cuidar da aldeia?>Levar Mamahaha>Levar Shikuruu
+3 Este santuário lembra um tempo distante, quando um demônio|temível e poderoso foi selado aqui em Osorezan.|Foi erguido em memória daquela que fez o exorcismo|e daqueles que a seguiram...
+4 Uma forte presença maligna sobe das profundezas da Terra.|Acho que Osorezan está para explodir...
+5 Que tal comprar uma Gema da Visão? Só 100 GP cada...>Sim>Não
+6 Excelente!
+7 Ah... que pena, então...
+8 Grrrr...
+9 A roda do destino não para de girar...|Para onde ele aponta, quem é capaz deve seguir...
+10 Entendo... bem, volte outra hora...
+11 Aqui é Osorezan. Não se aproximem do topo da montanha!
+14 Agora até o próprio Inferno conhece a fúria da minha dança!
+15 Não foi fácil... mas dei o melhor de mim!
+16 Com o líder dos demônios derrotado... posso voltar para casa.
+17 O líder dos demônios foi morto...|Mas a minha jornada ainda não acabou...
+18 A justiça vence de novo! Missão cumprida!
+19 Nossa... a Mãe Natureza está tão feliz!|Não consegue sentir...?
+20 Legal! Conseguimos! Agora vou para casa brincar por semanas!
+21 Foi um belo treino, sem dúvida...|Mas mentiria se dissesse que não cansei...
+23 Isso aí! Mandaram bem, pessoal!
+24 Acabou mesmo...
+25 Parece que sim...|Mas que diabos era aquela coisa?
+26 O medo... o desespero... a morte da humanidade...|O rancor e o ódio dos demônios... tudo feito carne.
+27 O lendário Senhor das Trevas... Ambrosia.|Pode ter sido ele que vocês enfrentaram...
+28 Mestre?! Onde o senhor estava escondido?
+29 Faz tão mau juízo de mim que acha que não me preocupo?|Não foi um excelente treinamento...?
+30 É, bem... talvez.
+31 Não sei...
+32 Nada disso! Agora é hora de se divertir!|Quem sabe... pensar em achar alguém para amar!
+33 Não caia na conversa dele, Reon. Senão você já perdeu.
+34 Hohohoho! Você aprendeu muito, Haohmaru!
+35 Pode apostar!
+36 Obrigado, pessoal! Devo essa a todos vocês!
+38 Mestre Nicotine! O senhor está bem?
+39 Ora, não é tão fácil assim me matar... hohohoho!|A Mãe Natureza me protegeu, sabia?
+40 Ainda bem...! Que alegria!
+41 A vida toda, só vivi para derrotar Mizuki...|Sem isso... sinto um vazio.
+42 Mestre Nicotine! Por favor, cuidado com o que diz!|Está deixando a Reon triste!
+43 Oh, céus! Mil perdões, minha querida!
+44 Reon...
+45 É...
+46 Hohohoho!
+47 Certo!
+48 Bom trabalho, vocês dois! Obrigado pelo apoio!
+50 Mestre Nicotine? O senhor está bem?!
+51 Ora, não é tão fácil assim acabar comigo... hohohoho!
+52 Ah, ainda bem!
+53 Não, não, não! Reon é uma samurai que luta pela justiça!|Nenhum homem estaria à altura dela, mestre Nicotine!|O senhor não devia fazer piadas ruins!
+54 Hohohoho! Desculpe, desculpe...
+55 Foi demais, pessoal! Muito legal!|Agora posso voltar para Greenhell!
+56 Então você devia estar bem mais feliz, Reon!|Está ouvindo? E o que era aquela coisa, afinal?
+57 Onde o senhor estava escondido, seu Nicotine?
+58 Ora, eu não estava escondido.|Fiquei fora do caminho, só para observar...
+59 É mesmo??
+60 Nada disso! Agora é hora de aproveitar!|Ainda mais você...|Toda mulher merece um bom romance, cheio de paixão!
+61 Paixão? Fruta da paixão?? É gostoso?
+62 Hohohoho! Bem, sim, de certa forma, acho que é!
+63 Onde tem? Quero provar!
+64 É um segredo...!
+65 ...|Então tá, eu vou para Éumsegredo!
+66 Bem, antes disso... quero dar os parabéns!|Você salvou o mundo, Cham Cham!|Agora, que tal irmos para casa...?
+67 Agradeço muito a ajuda de vocês até aqui...
+68 Assim parece...
+69 Mestre Nicotine! O senhor está bem!
+70 É um alívio ouvir isso...
+71 Mestre Nicotine!
+72 No fim da jornada, noite escura e sem fim,|mas brilha o arco-íris. Tachibana Ukyo
+73 Genjuro... quero agradecer a você.
+74 Heh... imagino...
+75 Um arco-íris...
+76 Isso importa mesmo...?
+77 Hunf... então você saiu vivo...
+78 Hohohoho! Ora, não é tão fácil assim acabar comigo.
+79 Então, Reon... o que pretende fazer agora?
+80 Ah, por favor...
+81 Hunf... tanto faz.
+82 Quanto a mim...
+83 Vou caçar e matar Haohmaru!
+84 Quiiii!
+86 Não foi fácil... mas conseguimos!
+87 Com o líder dos demônios derrotado, posso voltar para casa...
+89 É, até que foi bem!|Ah! Ei, olhem só o arco-íris.
+90 É... acabou...|Hein? Reon? O que foi?
+91 Ei! Você está chorando...?
+92 Minha vida inteira girou em torno de matar Mizuki...|Por que eu choraria numa hora destas?!
+93 ...Bem, não importa! Fizemos a coisa certa...|Mizuki está morta e enterrada!
+94 Obrigado a todos...!
+95 Oh! Um arco-íris!
+96 Sim... e a Mãe Natureza está tão feliz!|Reon...? Se você quiser...|Por que não volta comigo para Kamuy Kotan?
+97 Me dê um tempinho para pensar...
+98 Claro! Afinal, não há pressa...|Mizuki está morta e enterrada.
+99 Obrigado pelo apoio, pessoal!
+100 Ei, um arco-íris! Que bela visão...!
+101 É... a justiça vence de novo! E ainda ganhamos essa beleza.|Certo! Então, Reon... o que pretende fazer agora?
+102 ...Não sei bem.
+103 Você pode continuar lutando o bom combate pela justiça!
+104 Acho que pode ser...
+105 Foi demais, pessoal!
+106 Oh! Ei, olhem o arco-íris!
+107 Isso! Então por que você não parece mais feliz...?
+108 ...Acho que você tem razão.
+109 É! Olha só o Pak Pak! Ele está bem feliz!
+110 Agradeço muito por terem me acompanhado até aqui...|Hum? Um arco-íris...
+111 De fato, é o que parece...|O que vai fazer agora, Reon?
+112 Por enquanto... só vou pensar um pouco...
+113 No fim da jornada, noite escura e infinda,|mas brilha o arco-íris. Tachibana Ukyo
+114 É... no fim, fomos mais do que páreo para aquela coisa...
+115 ...Genjuro...? Obrigada...
+116 Heh... certo, aonde quer chegar...?
+117 Um arco-íris...?|Meus honrados ancestrais... eu consegui...|Acho que agora... posso voltar a viver como mulher...|Com a consciência limpa!
+118 Hum? Por que tenho a sensação de já ter ouvido isso...
+119 ...! Já sei... acho que estou começando a gostar dela...|...
+120 Hunf... nada...
+121 Pois bem...
+122 Talvez eu vá caçar e matar Haohmaru! Hahaha!
+123 Hum? O que foi, Reon...?
+124 (bocejo)... Já é de manhã...?|Certo, vamos lá!
+125 A batalha final se aproxima...
+126 Acho que a luta pela justiça está quase no fim...
+127 Onde estará a Flor Suprema...?
+128 Ela está aqui! Mizuki está aqui!|Certo, vamos acabar com ela de vez!
+129 Hunf... difícil acreditar que cheguei tão longe...
+130 Certo, pessoal! Vamos atrás de umas bananas!|Não sei vocês, mas estou morrendo de fome!
+138 Ei, olhem só o arco-íris!
+139 Então, Reon... o que você vai fazer agora?
+140 Ainda assim... meus sinceros parabéns!|Vocês salvaram o mundo, literalmente...|Agora... vamos para casa...?
+141 Oh...! Vejam, um arco-íris!
+142 Mesmo assim... o que era aquela coisa...?
+143 O que vai fazer agora, Reon?
+144 Somos samurais, mas também somos mulheres...|Temos que achar um equilíbrio entre os dois lados...|Ambos fazem parte da nossa natureza... não é?
+145 Mesmo assim... que diabos era aquela coisa?
+146 E aí, o que vai fazer agora, Reon?
+147 Parabéns, Galford!|Todos fizeram um belo trabalho! Aliás, salvaram o mundo.|Agora... vamos indo...?
+148 Oh... vejam, um arco-íris!
+149 O que você vai fazer agora, Reon?|Hummmmmmmm... quer voltar para Greenhell comigo?
+150 Hum? Um arco-íris...
+151 Mas o que era aquela coisa, afinal...?
+152 E o que vai fazer agora, Reon?
+153 Parabéns, Ukyo!|Todos fizeram um belo trabalho! Aliás, salvaram o mundo.|Agora... vamos indo...?
+154 Ainda assim, parabéns, Genjuro!|Vocês dois fizeram um belo trabalho! Aliás, salvaram o mundo.
+155 Parabéns, Nakoruru! Todos fizeram um belo trabalho!|Aliás, salvaram o mundo. Agora... vamos indo...?
+157 A aura desta aldeia... é incrível!
+158 Aqui é Ise... é, aquela da peregrinação de Ise!|Antes era tranquilo por aqui...|Mas lá fora tem muito demônio, então não dá para sair...|Foi meu pai que disse!
+159 O que achou? Incrível, não? Recuperou SP!
+160 De onde vocês vieram? Eu sou de Anjou...|Tive que fugir quando os demônios apareceram...|O que será que foi feito da minha antiga casa?
+161 Queria voltar para Anjou um dia...
+162 Cara, Ise é o máximo!|Até com os demônios! Eu queria tanto ver um... Hã, não...|É brincadeira!
+163 Ahh, Ise é ótima nesta época do ano...|Hein? Os demônios sumiram?
+164 Havia demônios naquela caverna, há muito tempo...
+165 Nenhum navio atraca mais neste porto...
+166 O mar anda bem agitado.|E, com essa história de demônios, ninguém quer zarpar...
+167 Que loucura! A peregrinação a Ise nunca foi tão difícil...
+168 Ai, ai, ai...
+169 Ah, não!|Um demônio enorme apareceu com o sacerdote de Ise!|O que está havendo? O que vamos fazer?!
+170 Eu... eu... eu só trabalho meio período aqui!|Não sei de nada!
+171 Quê? Ouviram esse barulhão?|O demônio fugiu?!
+172 ...?? (cof cof cof)...
+173 Vi uma coisa brilhante sair voando do Templo de Ise...|Era um demônio? Bem, seja o que for, já foi embora.|Ainda bem...
+174 Mas... mas eu já disse! Só trabalho meio período!
+175 Porto fechado. Reabre em breve.
+176 Área de treinamento no Grande Templo de Ise...
+177 Caminho para a Caverna Myoutoiwa.|Levava ao fundo do mar, mas hoje está inacessível.
+192 Caçar demônios?|Quer dizer que vocês querem mesmo lutar contra eles?
+193 Falando em caçar demônios...|Há uns duzentos anos, uma sacerdotisa chamada Bizuki veio|a Ise e exorcizou um demônio poderoso... é o que contam.
+194 Sim, de fato...|Diz a lenda que ela e três seguidores viajaram por todo|o Japão, livrando a terra do mal, até que uma maldição a|atingiu ao tentar expulsar de Ise um demônio fortíssimo.
+195 Espere aí!|Isso parece a grande líder dos demônios que estamos|combatendo... Mizuki!
+196 Um momento, por favor...|Parece a líder dos demônios que estamos|combatendo... Mizuki! Estou errado?
+197 Ah, não! Mizuki é esse demônio tão poderoso?|Estamos lutando sem parar para acabar com ela!
+198 Mizuki!|Creio que é a líder demoníaca que buscamos derrotar...|...Ancião.
+199 O quê, Mizuki?!|Ela é má até não poder mais!|Vamos acabar com ela!
+200 O quê...? Mizuki...?!
+201 Talvez haja um engano...|Essa Mizuki não é a mesma pessoa que a Bizuki da lenda.|Além disso, Bizuki tinha três companheiros quando deixou|Ise para enfrentar um demônio poderoso!
+202 Bizuki e outros três...
+203 Bizuki e outros três... (cof)
+204 Bizuki não é má? E o que é um outrostrês??
+205 Três guerreiros também a acompanhavam, Cham Cham.
+206 Bizuki e outros três... heh.
+207 Dizem que esses três também eram muito fortes...|Eles ajudavam a senhora Bizuki nas batalhas.
+208 A senhora Bizuki é uma mulher muito venerada...|Pelo menos aqui em Ise...
+209 É uma história muito antiga... mas, mesmo assim...
+210 Minha nossa... que experiência estranha vocês tiveram...|Então chegaram a conhecer a senhora Bizuki...?
+211 Ora, ora... seu papel é maior do que pensávamos...|Se não me engano, você foi um dos três seguidores|da senhora Bizuki.
+212 Oh, ho, ho... parece que minha mulher acertou em cheio...
+213 Haha... é mesmo? Faz anos que você não me elogia.
+214 Cuidem-se bem...
+215 Hahahaha...
+216 Oh, céus... Buda misericordioso... Que horror... eu...|Um demônio apareceu dentro do templo...
+217 O que fazer com o demônio...?|O quê... ele sumiu?!|Que ótimo! Que maravilha!
+218 Anda muito barulho lá fora ultimamente...|Posso contar uma coisa a vocês?>Sim>Não
+219 Eu diria para voltarem, mas temo que, na próxima vez...|eu os receba do meu leito de doente...
+220 O Templo de Izumo e o de Ise têm muito em comum...|Sabiam?
+221 Se não sabiam, escutem, por favor...|Sabem como surgiu o Grande Templo?|Todo ano o povo vem agradecer as bênçãos da natureza.|Fazemos festivais para celebrar.|Veneramos o que mora no coração dos fiéis.|Isso é o espírito...
+222 Mas há muitos espíritos nesta terra...|Os das montanhas, florestas, mares, pedras, rios...|O templo nasceu naturalmente, para que os venerassem.|É o que diz a história, contada por uma figura mítica...
+223 E os detalhes...? Para ser franco, ninguém sabe.|Os fatos se perderam, pois ninguém fez registros.
+224 Quer dizer que alguém construiu os dois|templos com um propósito específico?
+225 Então a construção deles foi vontade de alguém?
+226 Ou seja, alguém pode ter mandado erguer os templos com|o mesmo propósito...?
+227 Então alguém tinha intenções especiais para os templos...|...É isso que quer dizer?
+228 Não entendi direito...|Quer dizer que existem vários Lordes Quetzalcoatl?|E que os templos de Izumo e Ise são especiais!
+229 Aonde quer chegar? Nada disso me interessa.
+230 Então está dizendo que os dois templos foram criados por|uma só vontade... certo?
+231 De fato...|Há muitos espíritos nesta terra...|O governador da época escolheu um espírito para Ise.|Entre todos, decidiu que só um merecia ser venerado...|E é só esse que podemos venerar aqui...
+232 Quanto aos outros espíritos...|Foram tidos como um estorvo e mandados para Izumo...|O Grande Templo de lá foi erguido para escondê-los.
+233 E lá esses espíritos vivem em paz...|Compreendem?
+234 O governo?
+235 O governo, é isso...?
+236 Os deuses do Japão podem ser muito rigorosos...
+237 O governo, suponho...?
+238 Rigorosos? Não entendi!|O que é que tem?
+239 Pare com a enrolação e vá direto ao ponto.|Não sou famoso pela paciência...
+240 Está bem... Ouvi histórias quando era jovem...|Dizem que os deuses às vezes se encontravam por um|caminho que ligava os dois templos...
+241 Que beleza... se isso for verdade...|O poder de Haon pode chegar a Izumo também!
+242 Ou seja... o selo de Agou pode ser destruído?
+243 Isso significa que...|O selo de Agou pode ser quebrado?!
+244 Caramba! Então Agou pode se livrar do selo?!
+245 Então, em resumo...|O selo posto em Agou, em Izumo, pode ser quebrado...?!
+246 Nossa!|Então o selo do seu Nicotine em Izumo pode quebrar!
+247 Grande coisa! Se Agou voltar a fazer estrago em Izumo...|eu mato ele, e pronto.|É, isso é que é usar a cabeça...|O que disse?|Nada...
+248 Exatamente!
+249 Não podemos usar o caminho divino entre Ise e Izumo...
+250 Seria errado perturbar o descanso dos sacerdotes ancestrais.
+251 Todos os sacerdotes... se foram em silêncio, faz tempo...
+252 Espere um pouco... Sinto que já nos vimos antes...
+253 Quem é a senhora?
+254 Não me lembro da senhora... Não será engano...?
+255 Quem, eu? Isto aqui não é lugar seguro para velhinhas!
+256 Receio que não conheço a senhora...
+257 Quem é a senhora...??
+258 Saia da minha frente, velha.|Não precisa ser tão grosso!
+259 Mil desculpas...|Quem vive mil anos acaba ficando meio caduca...
+260 Vão... o demônio está lá dentro...
+261 Hummm... sim, sim... acho que me lembro...|Vocês não podem perder... não desta vez...
+262 Não precisava me dizer isso!
+263 Não vamos perder!
+264 Claro que não!
+265 Pode contar conosco...
+266 Isso!
+267 Vocês não podem perder... não desta vez...
+268 Gggggrrrgggaaarrrhhh! Gggrrrraaaagghh!!
+269 Por tudo que é sagrado! Ele irradia puro poder!
+270 Foi ele que destruiu Osaka...|Então vai ser um adversário à altura!
+271 O poder que arrasou Osaka... Que lástima.
+272 Meu Deus! Foi você que destruiu Osaka!|Você vai pagar por isso!
+273 Então foi só o seu poder que destruiu Osaka...|(cof cof)...!!
+274 Não tenho medo dele!|Vamos acabar com ele!
+275 Então foi você que arrasou Osaka, é?|Muito bem! Vamos dançar!
+276 O Templo de Ise... é um belo lugar para você morrer!|Vou me despedir com uma das minhas danças!
+277 Venha... até... mim!!
+278 Você sumiu por um segundo!!
+279 Voltei!|E como assim, por um segundo?!
+280 ...!|Eu voltei...?!
+281 Onde estou...?|Ah! Voltei!
+282 (cof)...!! Entendo...|Eu... retornei.
+283 Pak Pak!!|A gente voltou bem!
+284 ...!|Bah!
+285 Aaaaarrrrgghhh!
+286 Aaaaaiiiieeeee!!
+287 Ungh...!!
+288 Gah...!!
+289 ...! Espere aí! Eu conheço esse golpe!|Haon! É você mesmo, não é?!
+290 Esse golpe! Haon! É você mesmo!!
+291 ...! Espere! É... é você, Haon!
+292 Esse golpe... será que estou delirando...?!|É o mesmo Haon...!! (cof cof)...!
+293 ...! Conheço esse golpe! Haon! O mesmo Haon?!
+294 Esse golpe...!! Então só pode ser...!
+295 Ggggnnnnnrrraaaaghhhh?! Gggg!
+296 Não pode ser! Sou eu, Haohmaru!|A gente era amigo!|Não se lembra de Hion?! Lutamos lado a lado!
+297 Não pode ser... Como ela pôde fazer isso...!|Sou eu! Nakoruru! Haon, por favor! Tente se lembrar!
+298 Sou eu, Galford! Haon! Não acredito nisso!
+299 Haon...! Sou eu!
+300 Ei! Sou eu! Cham Cham!|Vamos, Haon!!
+301 Haon...! Heh! Então você é só uma fera mesmo!|Acho que vou acabar com o seu sofrimento!
+302 Então você não morreu...!|Mizuki capturou você e deu um jeito de trazê-lo de volta!
+303 É isso...! Mizuki capturou você...|E depois o trouxe de volta!
+304 Ah, meu Deus!!|Mizuki capturou você e o trouxe de volta à vida...?!
+305 Incrível! Achei que você tinha morrido!|Mas Mizuki o prendeu e o trouxe de volta à vida!
+306 Você não morreu mesmo!|Mizuki deixou você todo malvado!
+307 Do que está falando?!
+308 Reon, desculpe...!|É difícil explicar, mas eu o conheço...!
+309 Que coisa terrível...|Ele já foi meu amigo, mas mudou por completo!
+310 Reon, desculpe!|Mas ele é meu amigo!
+311 Reon! Sei que é difícil acreditar...|Mas eu o conheço... ele é meu amigo!
+312 Haon, escuta! Você era meu amigo, lembra?!|Não me diga que me esqueceu!|Isso é maldade!!
+313 É triste, admito, que você tenha perdido a memória...|Mas talvez seja melhor não lembrar quem eu sou.|Assim, não preciso me segurar!
+314 Haon...! Volte para mim! Além dos portões de Kyo!
+315 Gggggrrrrrhhhhhhggg!!|Mizuki... me... chama...! Gggrrrrggghhhh!!
+316 Que diabos foi isso?
+317 Maldita Mizuki...!!!!
+318 Mizuki vai pagar por isso!|Eu juro!!
+319 Aquela desgraçada!!|Mizuki vai pagar caro por isso!!
+320 Esta afronta... não ficará impune, Mizuki!!
+321 Mizuki, agora você está encrencada!|Agora fiquei brava de verdade!
+322 Ora, vejam só!|Mizuki resolveu aumentar a aposta...
+323 Bem-vindos! Quem vem a Ise quer a nossa Pomada!|500 GP a dose! O que me dizem?>Sim>Não
+324 Muito obrigado! Isto cura qualquer mal!
+325 Como, acha que não vai precisar...?
+326 Oh, céus... sem dinheiro, não posso vender...|Sinto muito mesmo!
+327 Oh, céus...|Receio que não caiba mais nada na sua bagagem!
+328 Bem-vindos! Que tal uma sopa? Só 60 GP a porção...|Cura qualquer mal-estar.>Sim>Não
+329 Bem-vindos! Que tal arroz com molusco gigante?|100 GP a porção... devolve o ânimo para lutar!>Sim>Não
+330 E aí? Gostoso, não? Recuperou mais HP que o esperado!
+331 Ah, não... o dinheiro não dá.
+332 Ah... que pena. Apareçam outra hora...
+333 O dinheiro não é suficiente!
+334 Quer que eu leia a sua sorte por apenas 20 GP?>Sim>Não
+335 Ah... que pena. Avise se mudar de ideia...|A adivinhação não julga o bem nem o mal...
+336 Bem, você não tem lá muito dinheiro...|Prevejo apertos financeiros no seu futuro...
+337 Hum... tem um coração forte e não é de mente simples...
+338 Ahh... você age depressa, e isso pode trazer encrenca.|Que tal pensar melhor antes de agir...?
+339 Hummm... é uma pessoa extremamente direta...|Não é ruim, mas considere outros pontos de vista.
+340 Puxa... você é de poucas palavras.|Lembra a mim na juventude.
+341 Hum... você gosta muito de lutar.|Já pensou em tentar evitar o conflito...?|Talvez aprenda a ver o mundo com outros olhos.
+342 Ora, ora... você trilha um caminho muito difícil...|Mas tem em si a força para escolher outro...
+343 Ora, vejam! Que incrível!|Raras vezes vi um espírito tão vigoroso!
+344 Hum... há em você um espírito muito claro e puro.|Se seguir o caminho, muitas portas vão se abrir.
+345 Hum... puxa, que raro!|Entra no meio da luta sem perceber os perigos...|Com esse jeito, sobreviveu muito bem...
+346 Ora, ora... tem um espírito muito bondoso e gentil...|Se continuar lutando, o seu coração pode endurecer...
+347 Hummm... não é bom mentir para si mesmo!|Às vezes, é preciso mostrar o lado gentil.
+348 Ah... o seu espírito é mais gentil do que deixa ver...|Acha melhor esconder, mas isso não lhe faz bem...
+349 Que mãe odiaria o próprio filho tão abertamente?
+350 Outro... sonho...?
+351 Aham... esta é a área de treinamento do Templo de Ise...
+352 Mas... não há mais nada que possam aprender aqui.
+353 Desejam treinar...?>Sim>Não
+354 Então, provem o seu valor contra isto...
+355 Entendo... bem, cuidado na viagem...
+356 Excelente! Uma técnica impressionante...|Vocês ganharam mesmo uma nova força...
+357 Pois bem... vou rezar para que façam boa viagem...
+358 Fiquem mais fortes e voltem aqui...
+359 Ah, desejam algo?|Vieram em busca de treinamento?
+360 Cuidado! Ele está mais forte do que nunca!!
+361 Nossa. Nunca esperei ouvir você sendo gentil... nunca!
+362 Ressonância da Alma Divina!
+364 Alguém...
+365 O que foi... essa voz...?
+366 Bizuki!
+367 Hion... Haon...
+368 U-um demônio... veio voando do oeste!|Será o fim de Ise?!|Ah, vocês devem estar procurando onde ficar...
+369 O demônio sumiu...? Buda seja louvado!
+370 Ah, tudo bem. Voltem outra hora, então...
+371 Mas eu... Tem algo estranho... O que...
+372 Por favor... florestas, terra... mostrem para mim!
+373 Não adianta... a aura de maldade está em toda parte!
+374 É que... há algo muito familiar em você.
+375 Mas vão... o demônio está lá dentro...
+376 Bizuki...
+377 Hum...
+378 Com licença, viajantes...|Podem vir à minha casa para conversarmos um pouco?
+379 Há algo que me pesa muito no coração...
+380 Falar com o ancião de Ise?>Só um pouco...>Não tenho tempo para isso
+381 Ah, excelente!|Mas não é bom falar aqui. Por favor, venham à minha casa.|Não fica longe...
+382 Eu só queria contar uma coisa a vocês...
+383 Agradeço por me dedicarem este tempo...
+384 ...! Ele está bem diferente de quando o vi no Monte Aso!
+385 Que energia toda é essa?!
+386 De onde vem essa energia?!
+387 Como ele conseguiu tanto poder?!
+388 O que é toda essa energia?!
+389 Que energia é essa...?!
+390 Opa, que poder todo é esse?!
+391 Cuidado, @! Sinto um Sino da Alma!
+392 O quê? Impossível!
+393 Você vai ter que confiar em mim desta vez!
+394 Por favor, acredite em mim...
+395 Confie em mim!
+396 É sério!
+397 . . . Então...|Está me dizendo... que um dos três seguidores de Bizuki...|era você?!
+398 Bem, era...
+399 Sim, exatamente...
+400 Precisamente...
+401 Acredite no que quiser...
+402 Isso! É isso aí...
+403 E um dos outros dois era a sua cara...
+404 E um dos outros dois se parecia muito com você...
+405 Aliás, um dos outros se parecia muito com você...
+406 Um dos outros guerreiros era quase idêntico a você...
+407 Na verdade, um deles era igualzinho a você...
+408 Afinal, onde arranjou aquele sino que você levava?
+409 Reon... onde conseguiu aquele sino que tinha antes...?
+410 Reon...|Afinal, de onde veio o seu sino?
+411 Você disse que a sua família deu muito poder a ele para|reagir à opressão de Mizuki por gerações...|É mais ou menos isso?
+412 Você disse que a sua família pôs muitos poderes nele para|reagir à opressão de Mizuki por gerações...|Estou certo...?
+413 Ah, tudo bem... nem é importante!
+414 Você disse que a sua família pôs muito poder nele porque|Mizuki foi má com eles por muito tempo, eu acho...|Não foi...?
+415 O que está tentando dizer?!
+416 Só quero que acredite em mim...|Haon era o mais forte dos três seguidores de Bizuki!
+417 Só quero que acredite em mim...|O mais forte dos três seguidores de Bizuki... era Haon!
+418 Aquele monstro... Haon...|Ele era um dos três seguidores de Bizuki...
+419 Você tem que acreditar!|Haon era o mais forte de todos os seguidores de Bizuki!
+420 O quê?! Um demônio. Diz que um demônio era um dos três?
+421 Ele queria virar humano... Era bonzinho, para um demônio.
+422 Ele se esforçava muito para se tornar humano...
+423 Ele buscava se tornar humano... Tinha um espírito nobre.
+424 Heh...
+425 Ele era amigo do Pak Pak! Era bonzinho!
+426 Chega!!|Não importa... agora ele é só um monstro!|Além disso, senti nele a aura de um Sino da Alma!|Temos que ir atrás dele!
+427 A propósito... já foram à área de treinamento do Templo?|O sacerdote de lá treinaria vocês com prazer.
+428 Sabem o que houve com os demônios perto de Ise?|Não paro de pensar que eles podem voltar...!|Ouvi que uma fera enorme foi até Edo... e agora?!
+429 Deixe ver o passe... certo, está em ordem.|Vai passar?>Sim>Não
+430 Boa sorte lá fora!
+431 Sabem o que houve com os demônios perto de Kyo?|Não paro de pensar que eles podem voltar...!|Ouvi que uma fera enorme foi até Edo... e agora?!|O que está acontecendo com o Japão...?
+432 Escutem só!|Vi um demônio incrível voando por aí!|Dizem que aquela coisa arrasou Osaka por completo!|O que vamos fazer agora?!
+433 Parece que... o passe vale. E então, vai passar?>Sim>Não
+434 Eles estão aqui! Os demônios! Puxa, eu queria ver!|Estão sabendo?|É por isso que fecharam as estradas a leste de Ise...
+435 Foi incrível, estou dizendo!|Um demônio enorme estava indo para Kyo...|Como, já sabiam? . . . . . .
+436 A mesma história de sempre... demônios nas estradas...|A questão é: o que está acontecendo de verdade...?
+437 Cuidado lá fora!
+438 Quer ir para o lado sul da cidade?>Sim>Não
+439 Por ordem do senhor Ayanokouji, ninguém pode sair da cidade!|Sinto muito, mas vocês têm que voltar!
+440 Kyo anda perigosa ultimamente...|Se não fossem os adivinhos daqui...|Provavelmente estaria ainda pior.
+441 Pergunte a quem quiser... mercador ou nobre, tanto faz.|A cidade toda anda meio triste, ultimamente...

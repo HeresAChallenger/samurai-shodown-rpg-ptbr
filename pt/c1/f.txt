@@ -1,0 +1,366 @@
+1622 Malditas leis do xogunato! Destruam todas!
+1623 Vocês...!!
+1624 Vocês... mataram Gokai Doushi! Ah... ah, nãããão!!|Quando a Dama Ushiwaka souber disso...|Ela vai ficar furiosa!
+1625 Aieeee! Ela vai matar todos nós! Poupe-nos, ó Dama!
+1626 Há um santuário no lado oeste da cidade...|Ali a aura do mal foi contida.|Vou voltar para lá e continuar tentando dissipá-la.|Só espero e rezo para que continuem usando|a força de espírito que já me mostraram...|e ajudem a libertar esta cidade!
+1627 A mamãe e o papai finalmente voltaram ao normal!|Muito obrigado!
+1628 A mamãe e o papai andam tão esquisitos...|Todo dia vão àquela tumba velha, todos felizes...|E nem ficam mais comigo... Que chato...
+1629 Com o Lorde Ambra, a nossa vida pode ser feliz e tranquila...|Não consigo deixar de sentir isso...
+1630 Chega de apostar! Acabou, eu juro!|Sei que consigo! Pelo menos... acho que consigo...|Uma hora eu consigo...! É... Amanhã, quem sabe!
+1631 O xogunato é o inimigo... Então vou lutar...|Tudo pelo Lorde Ambra... Eu vou lutar!
+1632 O que... o que eu andei fazendo todo esse tempo?|Está tudo meio nebuloso...
+1633 A Dama Ushiwaka não vai nos esquecer!|Ela vai ficar furiosa! Vai matar todos nós!
+1634 Hum... deixa ver... era... Ah, sim! Era Amakusa!|Dizem que o fantasma de Amakusa está à solta em Kyushu.|É verdade?
+1635 Bendito seja... ah, bendito seja... Fui à tumba do norte|e ouvi ótimos conselhos...
+1636 Olá! Tempo bom, hein? Mas dizem que o mar está bravo.
+1637 A Dama Ushiwaka... a grande dama em pessoa...|vai reconstruir Osaka... e o mundo inteiro!
+1638 Eu, no lugar de vocês, não ficaria por aqui!|Seja qual for o motivo do alvoroço do governo,|estão fechando todas as estradas da região de Sanyo!
+1639 A Dama Ushiwaka prometeu um novo mundo a todos nós!
+1640 Sentiram o perfume de flores que vem daquela tumba?|Para ser sincero, acho que não é deste mundo...|Há boatos sobre isso, mas não é da conta de vocês...
+1641 Que dia glorioso! A nossa cidade foi escolhida!|A grande Dama Ushiwaka escolheu a bela Osaka!
+1642 É como se todos nós estivéssemos sonhando...
+1643 Viram aquela linda moça na tumba? Não parecia da realeza?|É um monstro? Têm certeza?|Ela parecia amar um samurai que adorava flores...|Guarda o túmulo desse homem, que morreu antes dela...|No fim, ela também morreu... esperando pelo amado.|Dizem que reapareceu há pouco, mas mudada...|... Perdão... falei alguma coisa errada?
+1644 Eu sou a Dama Toki.|Por ordem do Lorde Amakusa Shiro Tokisada...|ninguém pode entrar na tumba adiante...
+1645 Osaka agora é a melhor cidade de todo o Japão!|E tudo graças à Dama Ushiwaka!
+1646 Olá, podem entrar!
+1647 Tudo bem, então. Voltem outra hora...
+1648 Dama Ushiwaka!
+1649 O qu...! Vocês...?! São aqueles do Castelo de Edo...|Malditos! Pensei que estivessem mortos!
+1650 Não há nada a fazer...|Vocês não têm como romper a minha barreira.
+1651 Droga, que coisa dura! Por que não luta logo comigo?
+1652 Hah... isto é um problema.
+1653 Hmpf... bem, isto pode dar trabalho...
+1654 O que é isto...? É tão sereno... e, ainda assim, tão poderoso!
+1655 O que é isso? O que está acontecendo?
+1656 Não adianta!
+1657 A minha barreira mística não pode ser rompida...|Por favor, vão embora.
+1658 Vamos ter que voltar!
+1659 Bah... Vou ter que voltar...
+1660 Por mais que me desagrade... por ora, devemos recuar.
+1661 Acho que... não podemos fazer nada, por enquanto.
+1662 Não adianta, pessoal! Temos que voltar!
+1663 Não adianta...!!
+1664 O quê...? A estátua está brilhando!
+1665 Será que aquela mulher está reagindo a ela...?
+1666 A estátua... está brilhando!
+1667 Hein?! A estátua está brilhando?!
+1668 Oh! A Virgem Maria! Ela está brilhando!
+1669 U... u... uau! A estátua ficou toda brilhante!
+1671 O que estão fazendo? Essa luz...!
+1672 Oh... Santa Mãe... sou eu... Toki!
+1673 Oh...!! As asas que o Lorde Amakusa me deu...!!|Não... eu não posso...!
+1674 Eu... eu...
+1675 Ei, espere um pouco!
+1676 Já sabe bastante sobre os demônios que andam à solta, né?
+1677 O que têm eles...?
+1678 Então não lhe interessa?
+1679 Só me interessa matar Amakusa... nada mais, nada menos.|Estou me lixando para o Inferno... e para os demônios.
+1680 Olhe, não devia dizer isso em voz alta...|O Senhor das Trevas pode acabar reparando em você!
+1681 Tome isto. É uma corda sagrada, de santuário...|Tem algum tipo de poder estranho, ou coisa assim.
+1682 Hmpf... está me irritando.
+1683 Pegue logo isso, vai!
+1684 Deve servir para invocar um pouco do poder das trevas.|É só isso que me interessa.
+1685 Recebeu a Corda Sagrada!
+1686 E, assim, agradecemos à fortuna da guerra...|por ter poupado a bela cidade de Osaka...!
+1688 Vamos criar o nosso novo mundo!
+1689 Junto com a Dama Ushiwaka!
+1690 Hum? Quem são vocês?
+1691 Foram vocês... que mataram o meu irmãozinho!
+1692 Sou um dos irmãos Kaizou. O segundo filho, Gokai Doushi!|Sou mais durão do que Sankai! Agora, venham!
+1693 Nãããão! Dama Ushiwaka... perdoe-me...
+1694 Hum? Quem é você?
+1695 Foi você que matou o meu irmãozinho!
+1696 Que amadorismo! Nunca mais chegue perto de mim!
+1697 A passagem para a velha tumba se chama Ponte do Naufrágio.
+1698 Desculpem... mas não tenho nada à venda agora...
+1699 Bem-vindos!|O prato do dia é o nosso próprio macarrão udon!|Só 10 GP o prato! Aceitam?>Sim>Não
+1700 Bem-vindos!|Hoje temos okonomiyaki com o nosso molho especial!|15 GP o prato! O que me dizem?>Sim>Não
+1701 Gostoso, né? Voltem sempre! Recuperou um pouco de HP!
+1702 Não têm dinheiro? Ué, então o que vieram fazer aqui?
+1703 Ah, tudo bem... Bem, voltem se mudarem de ideia!
+1704 Que tal o famoso polvo frito de Osaka?|Só 300 GP a porção!>Sim>Não
+1705 Garanto que vão adorar!
+1706 O quê, não gostam? Devem estar com algum problema...
+1707 Bem, sem dinheiro não tem polvo...
+1708 Não dá para carregar mais do que já têm...
+1709 Ahh... então vieram até aqui...|Lamento dizer que estou sem nenhuma mercadoria...|Sinto muito mesmo pelo transtorno...
+1710 E aí? É forte, claro, mas não é bom? Recuperou SP!
+1711 Ushiwaka!
+1712 Era uma chance tão perfeita... maldição!|O Lorde Amakusa nos mandou incitar uma rebelião!|E, com as forças do xogunato presas... não há tempo!
+1713 Quem são vocês? E o que fazem aqui...?
+1714 Quem é você?
+1715 Moça, este lugar é perigoso. É melhor sair daqui.
+1716 Com licença... é melhor mesmo você sair daqui.
+1717 Ei, quem está aí? Aqui é meio perigoso...
+1718 $0 GP por noite. Querem ficar?>Sim>Não
+1719 O dinheiro não é suficiente.
+1720 Dama Ushiwaka?
+1721 O qu...! São vocês! Aqueles do Castelo de Edo!|Malditos! Pensei que estivessem mortos!
+1722 Persistentes, como sempre... ainda ousam me enfrentar?|E também derrotaram Gokai Doushi? Muito interessante!
+1723 Vocês já arruinaram os meus planos antes...|Bah! Eu adoraria fazer picadinho de vocês!|Se ao menos eu tivesse tempo...! Vai ter que ficar para depois!
+1724 Dama Toki!
+1725 Deixo isto com você!
+1726 A sua barreira deve ser impossível de romper...|Até eu tenho que admitir...
+1727 Como sabe, tenho ordens a cumprir...|Tudo pela glória do Lorde Amakusa!
+1728 Entendido... tudo pela glória do Lorde Amakusa...
+1729 Dama Toki? Hum... já ouvi esse nome antes...
+1730 Dama Toki? Espere... já ouvi esse nome antes...
+1731 Espere... Dama Toki...?|Um belo nome, e tão familiar. Onde foi que o ouvi...?
+1732 Dama Toki... Acho que já ouvi esse nome...|Mas onde?
+1733 Dama Toki... é?|Ei... espera aí... Conheço esse nome de algum lugar!
+1734 Ah, é isso... foi naquela aldeia... Anjou!
+1735 Aquela aldeia... Anjou...?
+1736 Ah, sim... naquela aldeia...|Anjou...
+1737 Ah... foi na aldeia de Anjou! Agora me lembrei...
+1738 Ah, lembrei. Foi em Anjou! Aquela aldeia do poço!
+1739 O poder de derrotar tamanho mal... ou melhor...|O espírito para isso... é magnífico!
+1740 Ah, desculpem... não precisam suspeitar de mim!|Sou Caffeine Rokuren, e estudo modos de banir o mal.|Vim de Kyo em busca da origem dos últimos incidentes.|E, como dizem, Osaka está cheia de energia maligna...|Conseguem sentir? É sufocante!
+1741 Pelo que percebo, este mal vem do norte...|Infelizmente, não tenho poder para enfrentá-lo!
+1742 E então, como estão as coisas pela cidade?
+1743 Eu sabia que a aura do mal nesta cidade não era por acaso...|Quem me dera poder ajudar mais!
+1744 De algum modo... parece vir do norte...|Precisamos fazer todo o possível para detê-la.
+1745 Por favor! A sua força de espírito pode nos livrar|de quem está por trás de tudo isto!
+1746 O quê? Aquela demônia se chamava Dama Ushiwaka?|Hum... não tenho certeza... Hein? Dama Toki, é...?|Ah! Conheço esse nome!|Ela trouxe para cá a religião de uma terra estrangeira,|há uns cem anos, creio eu.|Era mesmo o nome de uma santa mulher... então por que...|uma demônia usaria esse nome...?|As histórias sobre ela falam de uma aldeia, ou algo assim...|Perto de Ise, acho... Anzel? Enzel, talvez?|Ah, já sei! Era Anjou... A aldeia de Anjou...|Agora me lembrei!
+1747 Se aquela demônia dizia ser a Dama Toki...|Então talvez consigam saber mais em Anjou...
+1748 Usaram uma estátua da Virgem Maria para afastar a Dama Toki?|Não entendi direito... mas estou impressionado!
+1749 É como eu previa!|A origem da aura do mal está nas profundezas da tumba!|Por favor, eliminem aquela besta vil chamada Ushiwaka...|e libertem a nossa cidade!
+1750 Ohh... Eu sinto! A aura do mal sumiu da cidade!|A demônia Ushiwaka foi derrotada na tumba, certo...?|Que alívio! Ah, e a propósito...
+1751 Se buscam um poder maior...|devem visitar o templo principal dos adivinhos, em Kyo!|É a sede da ordem dos Caffeine...|Lá se pode treinar, e o que aprenderem vai ajudar muito!
+1752 Todos aqui estão em dívida com vocês...|Muito obrigado por tudo o que fizeram...
+1753 Podem tentar quantas vezes quiserem, nada vai mudar...|O poder das minhas asas não pode ser vencido...
+1754 Eu sou a Dama Toki... e, por ordem do Lorde Amakusa...|vou manter esta barreira de pé!
+1755 Nisto, ao menos, você pode servir bem ao nosso senhor...!
+1756 Por favor... apenas vão embora...
+1757 Eu... eu sinto... a presença da santa Maria!|Mas como... quem... são vocês...?
+1758 O mar aberto está bravo demais para navegar agora...|Sinto muito, mas ainda não vamos partir tão cedo...
+1759 Se querem ir para Kyushu, estão sem sorte por enquanto...|Com essas tempestades, o meu navio não vai a lugar nenhum!
+1760 Mudaram de ideia?|Se precisam ir para Kyushu, este é o navio certo...>Vamos>Outra hora
+1761 Ei, são vocês! Graças a vocês, Osaka voltou ao normal!|Se eu puder fazer alguma coisa, é só falar, viu?|Querem ir para Kyushu? Sem problema! Vamos lá!>Vamos>Agora não
+1762 O mar está bem bravo... Tomem cuidado por lá!
+1763 Vamos ter que encarar águas turbulentas...|Mas, se precisarem zarpar, me avisem e nós vamos.
+1764 Hum? Ah, vocês de novo! Precisam ir para Kyushu?|Mas acabaram de voltar! Ah, bem... como quiserem...|Então, de volta a Kyushu? Desta vez é de graça...
+1765 Posso levar vocês até Beppu. A passagem é 40 GP.|Querem ir?>Sim>Não
+1766 Certo... bem, quando quiserem, me avisem.
+1767 Ei, o dinheiro não é suficiente!
+1768 Chegando ao porto de Osaka!
+1769 Obteve $8 GP!
+1772 Olá!
+1773 Posso ser muita coisa, mas caloteiro eu não sou!
+1774 Certo, agora estamos quites!|Até mais!
+1775 Espere aí! Esse cara parece durão!|Eu ajudo!
+1776 Onde... está... Amakusa?!!|Aguente firme, filho... Logo estarei aí!
+1777 Espere! Este parece bem forte...!|Eu vou ajudar!
+1778 Há algo estranho no ar desta cidade!|Tenha cuidado!
+1779 Vou dar uma mão aqui!|Não posso ficar parado enquanto este país desmorona!
+1780 O poder do Inferno está crescendo! Tenha cuidado!
+1781 Espera aí! Só olhar não tem graça!|Eu também vou lutar!
+1782 Não sei o que anda acontecendo com o mundo...|Mas tente não morrer por aí!
+1783 Hah hah hah hah hah!|Sinto o fedor de Amakusa! O fedor da morte!
+1784 Não sente o cheiro? Ele ainda está aqui!|Hah hah hah hah hah!
+1785 Eu devia saber que viriam atrás de Osaka!|Pois não enquanto eu estiver aqui! Deixe que eu ajude!
+1786 Ainda há algo estranho no ar. Tenha cuidado!
+1787 Será que vai poder apostar no novo mundo da Dama Ushiwaka...?
+1788 Tentem romper a barreira de Toki e venham a mim...!|Estarei esperando... para devorar a sua alma! Hahahahaha!
+1789 Seja qual for o motivo para perseguirem o fantasma de Amakusa,|vocês devem ir para Kyushu!|O xogunato finalmente reagiu para valer,|e as tropas de vanguarda foram enviadas ao oeste.|A rota por terra até lá já foi bloqueada...|Por que a surpresa? Nós, adivinhos, temos ouvidos afiados!|O mal não pode cruzar o Mar Interior de Seto...|Com esse espírito, com certeza vão achar o líder!|Desejo toda a sorte do mundo...
+1790 A sua força de espírito é um mistério para mim...|Sinto grande perigo adiante, mas também esperança...|Aguentem firme... cabeça erguida!|Se querem ir atrás de Amakusa, precisam ir para Kyushu!|Não deve ter nada a ver com vocês, mas o xogunato|está reunindo um exército e bloqueou a rota por terra.|O único jeito de chegar lá é de navio...|Então...
+1791 ...Eu sou a Dama Toki! Vivo para servir ao Lorde Amakusa!
+1792 Pela grandeza dele, eu renasci...
+1793 Aaaaahhhh... Isso é que é uma boa soneca... hein?|O que estamos fazendo na praia? Acho que naufragamos...
+1794 Onde estou? Ah, droga.|Nunca devia ter subido naquela lata-velha... paciência.
+1795 (cof, cof)... Onde estamos?
+1796 Ungh... Estão todos bem...?|Acho que o mar nos trouxe para algum lugar...
+1797 Ei! Vocês dois estão bem?!
+1798 Eca! Pfff! Ptuu! Engoli água do mar!|Vocês estão bem?
+1799 De onde vocês vieram? São amigos daquele monstro?|Esta é a ilha de Kurusu. Não gostamos de estranhos aqui!
+1800 Vocês precisam salvar a alma do Lorde Amakusa!
+1801 Uau... o navio de vocês afundou numa tempestade, é?|Que falta de sorte...|Hein? Kyushu? Fica bem longe daqui, com certeza.
+1802 Alguém deve estar manipulando o Lorde Amakusa...|Por favor, ajudem-no a recobrar a razão!|Em nome de Deus!
+1803 Aquela criatura bizarra virou um grande problema para nós.|O que o ancião está pensando? Será que Deus nos testa?
+1804 Se procurarem pela ilha, vão ver cinco pares de rochas.|São chamadas de Chifres do Diabo.|Diz a lenda que, se forem tocadas na ordem certa,|mostram o caminho para o próprio Paraíso...|Mas, para saber mais, só perguntando ao ancião.
+1805 Minha nossa! Então ficaram à deriva...?|Que coisa terrível... Se me permitem dizer...|vocês parecem muito hábeis com a lâmina...|Posso pedir um favor?
+1806 Há aqui um sujeito estranho chamado Shiranui Gen'an.|Ele tomou o tesouro da aldeia e causou um grande alvoroço.|É tudo o que nos resta, herdado dos nossos ancestrais.|O maldito o escondeu em algum lugar da ilha...|Infelizmente, não sabemos nada de concreto.
+1807 Por favor... derrotem Gen'an por nós. Ele está na igreja...|quer dizer, naquela casa de estilo ocidental.|Aceitar o pedido?>Sim>Não
+1808 Muito obrigado! O prédio fica no oeste da ilha...
+1809 Por favor, eu imploro...|Aceitar o pedido?>Sim>Não
+1810 Obrigado...|Entendo... E pensar que Gen'an faria essas coisas...|Todos lutamos para preservar os ensinamentos de Amakusa.|Derrotados, nos refugiamos aqui, ao lado dele...|Lá fora, dizem que ele reviveu...|e que espalhou o caos e a destruição... mas...
+1811 Então... é verdade?|Mas o Amakusa que conhecemos nunca faria essas coisas...|Alguém ou algo deve ter corrompido o coração dele...|Talvez o próprio Inferno, que tanto fascinava Gen'an...
+1812 E que história é essa de Chave de Amakusa?
+1813 E o que é a Chave de Amakusa?
+1814 E o que seria a Chave de Amakusa?
+1815 Então, o que é a Chave de Amakusa?
+1816 Tá, e o que é esse negócio de chave? Chave de Amakusa?
+1817 Antes da Rebelião de Shimabara...|o Lorde Amakusa construiu um local secreto de oração...|bem no fundo das chamas do Monte Aso.|Ele confiou a chave mestra aos meus ancestrais.|Nós a mantemos escondida desde então. Talvez seja ela.
+1818 Eu imploro: achem um jeito de salvar a alma do Lorde Amakusa!|Ele se perdeu e precisa ser reencontrado...|Dizem que deixou algo muito importante na igreja secreta.|Não consigo ouvir a voz dos Chifres do Diabo...|Mas talvez vocês consigam...
+1819 Primeiro...|Poderiam examinar os Chifres do Diabo ao lado do píer?
+1820 Ah, é ela! É a chave do templo no Monte Aso!|Sinto muito por ter tomado tanto do seu tempo.|Por que não descansam na hospedaria esta noite?|Enquanto isso, vou falar com o barqueiro.|Por favor... salvem a alma do Lorde Amakusa!
+1821 Por favor... salvem a alma do Lorde Amakusa!
+1822 Hehehehe... Trouxeram a Chave de Amakusa?
+1823 Amakusa?
+1824 Amakusa?!
+1825 @Hein? Quem é você?|Ah, então os ilhéus arranjaram quem os defenda...|Pelo jeito, não vão entregar a Chave de Amakusa!
+1826 O que é a Chave de Amakusa?
+1827 Chave de Amakusa?
+1828 Chave de Amakusa...?
+1829 Chave? De Amakusa?
+1830 Serve para selar Amakusa e os lacaios dele!|Ela será minha! Tem que ser minha!
+1831 Então você luta contra ele...?
+1832 O que acontece se você pegar a chave?
+1833 Você luta contra Amakusa?
+1834 Por que você iria...?
+1835 Você a usaria para o bem?
+1836 Mas... para quê?
+1837 Hehehehehe!|Como se aquele fedelho merecesse governar o Inferno!|Eu, Shiranui Gen'an, governarei este mundo, hehe!
+1838 Você é só mais um lacaio do Inferno!
+1839 Quem vai matá-lo sou eu!
+1840 Desista desse plano...
+1841 Você é mais um demônio...
+1842 Sem chance! A justiça sempre vence!
+1843 Não, não! A gente ainda tem que falar com ele!
+1844 Se tentarem ficar no meu caminho...|eu mato vocês!
+1845 Gah, o quê?! Como é possível...?!|P-por favor...! Não me matem!|Eu saio da ilha!
+1846 Fico devendo uma...
+1847 Ei... será que a gente vai ser devorado?|Se a gente for devorado, aposto que vai para o Céu...
+1848 Sabia que às vezes as rochas dos Chifres do Diabo falam?|É verdade! Às vezes elas falam...
+1849 O Lorde Amakusa é um grande homem! Digam o que disserem!
+1850 Será que é... a Chave de Amakusa?!
+1851 Bem-vindos! O prato do dia é peixe assado!|30 GP a porção! Têm interesse?>Sim>Não
+1852 Bem-vindos! Posso sugerir o sashimi de atum?|50 GP a porção! Aceitam?>Sim>Não
+1853 Bem gostoso, né? E ainda recuperou um pouco de HP!
+1854 O quê, não dá para pagar? Que pena...
+1855 Ah... bem, voltem outra hora.
+1856 Precisam ir para Beppu, é? Já falei com o ancião.|Prontos para embarcar?>Sim>Não
+1857 Certo, então vamos! Desculpem a falta de conforto...
+1858 Ah, tudo bem... Achei que estivessem com pressa.|Bem, quando quiserem sair da ilha, é só me avisar...|Provavelmente não vão conseguir voltar, afinal...|Bem, é que Kurusu é tão isolada e tal...|Navegar até aqui é um sofrimento danado...
+1859 $0 GP por noite. Querem ficar?>Sim>Não
+1860 Durmam bem... Que o Senhor olhe por vocês...
+1861 Ah, que pena... o dinheiro não é suficiente...|Voltem outra hora, por favor.
+1862 Obrigado por devolverem a paz à nossa ilha!|Deus abençoe vocês! Amém...
+1863 Uma chave? Da igreja particular do Lorde Amakusa?|Hum... Acho que me lembro de ter ouvido algo assim...|O meu bisavô dizia que ela está em algum lugar da ilha.|Mas eu sempre achei que era brincadeira dele...
+1864 Carpinteiros ergueram a igreja da ilha por ordem de Amakusa.|Não me espanta que a chave do templo também esteja aqui.|Nunca se sabe...
+1865 >Poupá-lo>Não poupá-lo
+1866 Não posso levar vocês sem a permissão do ancião.|E o mar ainda está agitado, então nem adianta.
+1867 Gostoso, né? Voltem sempre! Recuperou um pouco de HP!
+1868 Ugh... Os barcos deviam deixar a dança comigo...
+1869 Ungh... Ei, o nosso navio está um caco!
+1870 Unnngh... Estão todos bem?
+1871 Não devemos nos ver de novo... Cuidem-se na viagem.
+1872 Ah! Que espírito admirável você tem! Talvez possa|ajudar a alma perdida a reencontrar o seu caminho!|Agora, vá para o oeste e siga o caminho!
+1873 Ah, que espírito sublime você tem! Tempere-o, e poderá|transformar o próprio Inferno em paraíso!|Vá para o norte da ilha e siga o caminho!
+1874 Ah, que espírito gentil você tem! Por favor, conserve|esse sentimento e mostre o caminho ao Lorde Amakusa.|Vá aos chifres que dão para a praia e siga o caminho!
+1875 Ah, que espírito forte você tem! Pelo sangue, o perdão...|Pelas lágrimas, a redenção...|Vá aos chifres voltados para a enseada e siga o caminho!
+1876 O caminho que busca é difícil de trilhar e fácil de perder...|Há muito espero por você... valente alma.|A chave que abre o caminho está sob o pinheiro solitário...
+1877 Vá! Cabe a você salvar a alma perdida!
+1878 Vá! Não ceda à tentação dos demônios! Tempere o espírito!
+1879 Vá! E leve o meu amor a todos!
+1880 Vá! Domine a força para derrotar os demônios!
+1881 Vá! Que o espírito de Amakusa descanse em paz... por favor!
+1882 Procurar o caminho do paraíso não vai adiantar.|É algo que você deve encontrar e entender dentro de si.
+1883 O... o Gen'an... ainda está aqui?
+1884 Não temos muito aqui... mas podem ficar à vontade.
+1885 Todos os ilhéus agradecem por terem derrotado Gen'an...
+1886 Entendo... Bem, voltem outra hora, então.
+1887 Que Deus olhe por vocês...
+1888 Estava pensando na igreja que o Lorde Amakusa ergueu.|Queria tanto poder vê-la...
+1889 Então... era em Aso...
+1890 Então... era no Monte Aso...
+1891 Ei, querido...
+1892 Ei... querido...
+1893 Será... que poderíamos vê-la...?|Acho que o único jeito seria cair no vulcão...
+1894 Hum... já vivemos bastante tempo...|Então... onde era?
+1895 Hum... já vivemos bastante tempo...|Então... aonde teríamos que ir?
+1896 Está trancada por dentro.
+1897 Obteve a Chave do Templo.
+1898 As rochas dos Chifres do Diabo|Em cinco pontos da ilha, há cinco pares de rochas|em forma de chifres, como os de um demônio sob a terra.|Por isso, alguns a chamam de Ilha do Demônio que Chora...
+1900 Louvado seja o Senhor! Amém...
+1901 Deus abençoe vocês...
+1902 Dizem que o fantasma de Amakusa está mudando o mundo...|Muitos guerreiros do xogunato vieram enfrentá-lo...|Mas foram mortos... por Shichikai Doushi!|Os samurais mortos falaram algo sobre o Monte Aso...
+1903 Vão para o Monte Aso?|Dizem que o fantasma de Amakusa está no topo.
+1904 Já foram às fontes termais do Jardim Yuzawa?|A sacerdotisa ao lado vende todo tipo de coisa útil.
+1905 Que medo...|Chamem de caça a monstros ou do que quiserem,|mas o mundo anda completamente louco.|Amakusa Shiro? O que tem ele? Acho que todos já sabem.|Se ele vencer o xogunato, quem sabe o que vai acontecer?
+1906 Esta é Beppu... famosa pelas fontes termais.|Os campos lá fora estão infestados de monstros,|mas o campo de treino de Kyushu fica ao norte daqui...
+1907 Todos os samurais foram ceifados como juncos...
+1908 Sinto muito... mas a vida é assim, né?|Se não dá para pagar... não posso ajudar...
+1909 Dizem que os demônios vêm do alto do Monte Aso...|Hummm...|Talvez tenha mesmo alguma ligação com o Inferno...
+1910 Foram vocês... que mataram os meus irmãos!!|E ainda... ousam ferir a minha querida Dama Ushiwaka...|Gaaaaaah! Vão pagar por isso! Ouça a minha súplica,|amada Dama, e me ajude...! Dê-me poder!!
+1911 Perdoem-me...|Meus irmãos... eu falhei com vocês...
+1912 Muito obrigado.|Agora, quem sabe, volto a ter hóspedes.
+1913 Acho que quem estava escondido voltou para a cidade.|As outras lojas também já devem ter reaberto.
+1914 Querem se banhar nas fontes termais! Claro!|Vocês salvaram a cidade, então faço por só 20 GP!>Sim>Não
+1915 Fiquem à vontade, relaxem e aproveitem...
+1916 Voltem quando quiserem!
+1917 Ahhh, nada como uma fonte termal para curar tudo!
+1918 Hmpf...
+1919 Olho entre os vapores que sobem e só vejo o seu rosto.|Ele leva embora sangue e lágrimas, sem deixar rastro.
+1920 Fazia tempo que eu não ia a uma fonte termal... Que bom...
+1921 Sabe, mana, não há nada como um bom banho quente.
+1922 Ahhh, que delícia. Por que será que o Pak Pak não entrou...?
+1923 Isto é que é relaxar! Eu poderia me acostumar!
+1924 Desculpe a demora... Perdi a noção do tempo.
+1925 Desculpe ter demorado tanto!
+1926 Que rapidez... Esperou muito?
+1927 Desculpe a demora... Acabei perdendo a noção do tempo.
+1928 Uuh! Uuh uuh uuh!
+1929 Uuh uuh?!
+1930 Uup uuh... uuh... uuh uuh uuh!!
+1931 Uup uuh!
+1932 O que foi, Pak Pak?
+1933 Uuh uuh uuh...!!
+1934 O Pak Pak está levando a gente para algum lugar!
+1935 Hummm... O Pak Pak não foi por aqui...!
+1936 Ei! Pak Pak!
+1937 Entendi! Ele está implicando com os macacos!
+1938 Uuh!
+1939 Ei! Deixa eles em paz!
+1940 Esses macacos me dão nos neeeervos, pirralha!|Não param de falar que Shimabara está em perigo!|Não é culpa minha!
+1941 Você precisa se acalmar um pouco!
+1942 O quêêêê?! Quiiiii! Como se atreve?!|Vamos lá!
+1943 Foi você... que matou os meus irmãos!!|E ainda... ousa ferir a minha querida Dama Ushiwaka...|Ouça a minha súplica, amada Dama, e me ajude...!|Dê-me poder!!
+1944 He he... desculpe a espera...
+1945 Ei, que tal os nossos famosos ovos de gema mole?|Só 80 GP!>Claro>Não, obrigado
+1946 Fazem bem para a saúde, podem acreditar!
+1947 O quê, não gostam de ovo?
+1948 Não tentem comprar o que não podem pagar!
+1949 Ah, não... receio que não dê para carregar mais.
+1950 Tempos assustadores pedem um manjuu fresquinho!|Só 50 GP a porção... O que me dizem?>Sim>Não
+1951 Bem-vindos. Agora só temos costela de boi com arroz.|São 80 GP a porção. Aceitam?>Sim>Não
+1952 Não é uma delícia? E, além do sabor,|recuperou um pouco de SP!
+1953 Ah, o dinheiro não dá? Que pena...
+1954 Ah, tudo bem. Voltem outra hora...
+1955 $0 GP por noite. Querem ficar?>Sim>Não
+1956 Receio que o dinheiro não seja suficiente... Voltem sempre.
+1957 Bom demais, né? Recuperou um pouco de HP!
+1958 Uuh uuh! Uup uuh, uup uup!
+1959 Uup uuh uup uup!
+1960 Hum... O cheiro do Pak Pak sobe a montanha!
+1961 O quê?! Tem um demônio provocando os macacos!
+1962 Os samurais mortos lá fora?|É obra do homem enorme em frente ao Jardim Yuzawa!|Pelo que sei, todo o povo da cidade está escondido.|Consegui chegar aqui, mas lá fora é que não vou.|Os meus hóspedes também morreram... que desgraça...
+1963 Então acho que vamos ficar bem... ainda bem.|E dizem que chegou um navio de Osaka ao porto...|Vocês sabem alguma coisa sobre isso?
+1964 Entendo...|Bem, por favor, voltem outra hora.
+1965 Foi assassinado...
+1966 Alguém o assassinou... É tarde demais para salvá-lo.
+1967 Por aqui, as famosas fontes termais do Jardim Yuzawa!
+1968 Foi todo retalhado pela frente...
+1969 Hein? Pak Pak?!
+1970 Ora, ora... pelo jeito da sua arma,|você deve ter conhecido o meu aluno em Ise, não é...?|Como é? Roubaram o coríndon dele?|Bem, ele sempre foi meio lerdo...
+1971 Quase não vejo viajantes. O meu mestre está desaparecido...|Disse que ia a Aso quando partiu... mas, mesmo assim...|Por acaso não o viram? Um ferreiro, em algum canto de Kyushu?
+1972 Chegando ao porto de Beppu!
+1973 Levantar âncora...!!
+1974 Permitem que eu leia a sua sorte? Só 20 GP!>Sim>Não
+1975 Ah, bem... Estou sempre aqui, se mudarem de ideia.|Muitas coisas importantes neste mundo não se veem...
+1976 Você se sente mais vivo no meio da batalha...|Mas, no fundo, imagina se outro caminho lhe serviria.|Se quiser buscar outra coisa, pense bem antes.
+1977 Se só buscar batalhas na vida, só terá batalhas.
+1978 Se querem passagem para Osaka, são 80 GP.|É preciso um passe, que vocês parecem ter. Querem?>Sim>Não
+1979 Certo... outra hora, talvez.
+1980 O dinheiro não dá... Desculpem, não posso levar vocês.
+1982 Receio que eu não possa levar vocês de volta a Kurusu...|Sinceramente, é melhor esquecer que viram aquele lugar.
+1983 Que bom que vieram... Agora, vamos aos negócios?
+1984 Certo, então!
+1985 A entrada do Inferno... está perto...
+1986 Espere por mim, Tam Tam...
+1987 Uma força sombria aqui perturba a Mãe Natureza...
+1988 Avisem se quiserem entrar, por favor!
+1989 Estaremos à espera do seu retorno...
+2002 Espere! Este parece muito poderoso!|Tenha cuidado!
+2003 O verdadeiro inimigo está perto! Boa sorte na batalha!
+2004 Espere...!!|Esta cidade está horrível! Isso me deixa furioso!
+2005 É preciso dar um jeito no líder, e logo!|Não vá morrer por aí!

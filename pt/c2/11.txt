@@ -1,0 +1,351 @@
+4360 Estou a salvo...! Muito obrigada! Eu... eu não entendo como a|dama Youkihi pôde fazer isto! Lorde Wan-Fu disse que também|ia ao palácio... Espero que esteja bem... Vocês o conhecem?
+4361 É, sobre isso...|Parece que ele ajuda Youkihi a escravizar o povo.|É o que parece, pelo menos...
+4362 Odeio ter que dizer isto... mas...|Parece que ele ajuda Youkihi a escravizar o povo.|Ao menos, é o que parece...
+4363 O senhor Wan-Fu... agora parece trabalhar para Youkihi...|Ele é um dos que causam todo esse mal ao povo.
+4364 Parece... que ele se tornou subordinado de Youkihi.|Logo... é parte do problema que aflige Pequim...
+4365 Acho que ele trabalha para essa tal de Youkihi.|E faz um monte de maldade em Pequim! Que coisa!
+4366 Wan-Fu?! Hahaha! Bem, não me espanta que não saiba.|O seu amado lorde é o cachorrinho de Youkihi.|É por causa dele, em parte, que você está aqui.
+4367 O quê?! Não pode ser! Ele ama este país e o seu povo!|Nunca faria mal a eles por vontade própria!!|A dama Youkihi deve ter lançado algum feitiço nele!|Por favor... por favor! Salvem-no!|Eu imploro!
+4368 Quem diabos são vocês?! (snif snif)|Bah! Têm o mesmo cheiro daquele tal de Wan-Fu.|Não ouviram a ordem da dama Youkihi de ficar longe?|Sumam! Grrrrr...
+4369 Pensei que o único humano por aqui seria Wan-Fu!|Odeio essas tarefas idiotas que mandam a gente fazer...|Ah, bem... já deve estar quase na hora de comer...|Grrrrrrrr... hum?
+4370 Grrrrrr... Estou farto de olhar para esses humanos feios...|Só me dão fome, e estou farto de esperar...|Grrrrrr...
+4371 Este homem... é um demônio!
+4372 Heh! Que bom. Já estava cansado de procurar à toa!|Ei, seu verme!|Ninguém mexe com Haohmaru e sai ileso!
+4373 Então os agentes de Mizuki agem até aqui...|Não temos escolha... o demônio deve ser punido!
+4374 Droga! Agora o jeito é lutar.|Vamos, Poppy!
+4375 Entendo...|Então a influência de Mizuki chega a outras nações...|É hora de varrer essa presença imunda desta bela terra!
+4376 Re... Reon... um demônio!|Vamos acabar com ele!
+4377 Vocês, que chegam ao fim do próprio tempo...|Firmem a vontade contra a invasão do Inferno que virá...|Se é poder que buscam... então que a voz há muito em ruínas|seja ouvida mais uma vez!
+4378 Na cidade-mãe, vencemos e adormecemos um grande mal.|Mas nunca esquecemos a nossa esperança no futuro...|Um escudo foi forjado para um bravo guerreiro...|Alguém que viria cumprir a tarefa que não pudemos.|Levem a nossa criação... Usem-na com sabedoria.
+4379 Devem derrotar o guardião deste escudo...|Só então serão dignos de portá-lo!
+4380 Tenho o nome da cidade-mãe onde fui feito...|Sou o Escudo Xianbara... Ouçam-me, dignos portadores!|Quando chegar a hora de encarar a luz maligna...|meu poder se revelará. Até lá, basta que confiem em mim|e esperem!
+4381 Uau!
+4382 Quem está aí? De onde vem essa voz?|Hein? Que luz é essa?
+4383 Quem está aí...? Oh! Que luz é essa?
+4384 Quem está aí? Onde você está? É você quem faz essa luz?
+4385 Que motivo teria para falar comigo?|Hum? Que luz é essa?
+4386 O que você quer? Pare de se esconder e apareça!|Imagino que saiba o que é melhor para você...!
+4387 Você me deu um belo susto agora há pouco.|Não entendi por que estava tão nervoso...|Dizem que estas cavernas vão até o Japão, sabia...?
+4388 Será que elas levam a mais lugares que China e Japão?|Talvez... ah, talvez eu deva só voltar para Pequim.|Trabalha lá um ferreiro muito bom, sabia?|Dizem que é um dos melhores do mundo.|Se quiser temperar a sua arma, é com ele mesmo.
+4389 Bem, se me dão licença...
+4390 Seguir a Estrada dos Demônios até o vulcão?>Sim>Não
+4391 Seguir a Estrada dos Demônios até Pequim?>Sim>Não
+4392 Seguir a Estrada dos Demônios até Paris?>Sim>Não
+4393 Nós, que aqui dormimos, somos o povo de Atlântida...|Com a nossa tecnologia, mantivemos a paz eterna...|até que um ataque de demônios a despedaçou.
+4394 Atravessem o tempo, bravos guerreiros...|Para repelir as trevas, precisam de poder...|Mostrem-me a sua força...|Passem no teste, e lhes confiaremos o nosso desejo...
+4395 Sou Poseidon, defensor do povo adormecido de Atlântida!|Derrotem-me!|Se não puderem, não serão dignos de levar adiante|a vontade do seu povo!
+4396 Esta Estrada dos Demônios leva a Paris. Seguir?>Sim>Não
+4397 Poderosos guerreiros!|Precisarão de mais que força contra a maré do mal...|Levem o espírito do nosso povo... Recebeu Lágrima de Atlas!
+4398 Cala a boca! Eu só me perdi! Cadê o chefe? Vocês viram ele?
+4399 Esta Estrada dos Demônios leva à América do Sul.|Seguir?>Sim>Não
+4400 V-v-v-v-v-vocês querem briga? P-p-p-p-podem vir, então!>Lutar>Deixá-lo ir
+4401 Aieeeee! Cheeeeefe! Socoooorro!
+4402 Somos o povo de Muu... Há muito dormimos aqui.|Tínhamos uma grande civilização, rica em bens e saber,|até que o Inferno atacou e nos levou à ruína.|Afundamos sob as ondas e sumimos da história.
+4403 Vocês, que ouvem a nossa voz... Conhecem a nossa dor?|Se têm coragem para lutar contra as trevas...|nós lhes daremos um grande tesouro...
+4404 Vocês são dignos...
+4405 A ira de Muu... está aqui! Sua paciência... é eterna!|Meu nome é Mo-Ain! Temem o meu poder?
+4406 Muito bem... Sou o Martelo de Muu! Quem tem o coração puro|terá a minha ajuda!|Obteve Martelo de Muu!
+4407 Quando a batalha acabou, os demônios recuaram,|mas alguns ficaram para trás...
+4408 Com o tempo, eles se uniram a humanos para procriar...|e deram origem a clãs grotescos e bizarros...|Neles se passou a lenda de um Rei do Inferno...|que os levaria a uma era de ouro inimaginável.
+4409 Acho que não se trata de Mizuki...
+4410 Deve ter muito monstro querendo o topo, né?|Será que também querem acabar com Mizuki...?|Isso seria bem engraçado.
+4411 Isso não tem nada a ver comigo.
+4412 Faz sentido que haja outros querendo escravizar|a humanidade...|Será que esse Rei do Inferno também quer derrotar Mizuki?
+4413 Em qualquer mundo, sempre haverá quem queira|se opor à ordem natural.
+4414 Pelo jeito, a raiz do mal brota até aqui embaixo!|Não posso deixar isso continuar!
+4415 Tem outro malvadão além de Mizuki?|Isso não é bom... o que a gente faz?
+4416 Hehehehe! Perdidos, é? Saudações... do próprio Inferno!|Este será o seu túmulo! Relaxem e vai ser rápido!
+4417 Gravarei o meu nome... Shiranui Gen'an... nas suas almas!|Que sorte, morrer pelas mãos do futuro Rei do Inferno!
+4418 Sem chance! Hehe!
+4419 Não vou morrer antes de ser o Rei do Inferno!|Só não vai ser hoje... Por ora, volto para casa!
+4420 Parece ter algum tipo de fechadura...
+4421 Uma fechadura? Será...?|Talvez seja a chave da ponte Golden Gate!|Usou Chave de Muu!
+4422 Eu vou ajudar vocês!|Quem reivindica o título de Rei do Inferno terá que me|enfrentar! Sem piedade para quem serve às trevas!
+4423 A aura do Inferno avança! Preparem-se!|Tenho outros assuntos a tratar!
+4424 Acho que aquilo não era Mizuki...
+4425 Heh... então nem todo demônio está com Mizuki, hein?
+4426 Então nem todo demônio está do lado de Mizuki...
+4427 Hein? Tem outros malvados além de Mizuki?
+4428 Sério? Nem todos os demônios são aliados de Mizuki?
+4429 Keeeee...? Não ousem me ignorar!
+4430 Agora me irritaram de verdade! Provem a minha ira!
+4431 Adiante, a Estrada dos Demônios leva à América do Sul.|Seguir?>Sim>Não
+4432 Adiante, a Estrada dos Demônios leva a San Francisco.|Seguir?>Sim>Não
+4433 Muito... bem...|Eu sou Hanzo... Hattori Hanzo!|Já não sou nada além de sombra...
+4434 Quem escolhe a batalha deve endurecer o coração!|Ainda mais quando o inimigo é a temível Mizuki...!|Lutem bem e sobrevivam! Eu devo perecer nas trevas.
+4435 Esta é uma passagem de demônios. Acho que me perdi...
+4436 Sempre ouvi que ela se ligava ao mundo dos humanos...|Mas estou confuso... aonde ela levaria os humanos?|É que... eu vim de Aso para cá...
+4437 Matar o demônio?>Sim>Não
+4438 O quê...?! Ah, não! Alguém me ajude! Aiiiieeee!
+4439 Um humano me poupando...?|Nunca vou me esquecer disto...!
+4440 V-você é o...?! Aaaaiiiieeeee!!
+4441 Eu... hã... não sou muito bom com direções.|Ainda não achei a saída.
+4442 Pelo jeito, viu que não era páreo para mim...
+4443 Ufa... ele se foi.|Seria bom se todos fugissem tão depressa...
+4444 Vitória sem sangue! Esse é o poder da justiça!
+4445 Não serei derrotado antes de achar a Flor Suprema...|Quem estiver no meu caminho... não terá piedade...
+4446 Viram? Eu sou forte! E os malvados também sabem disso!
+4447 Bah, e cadê o desafio...? Patético.
+4448 Bem, só cuidado com quem você resolve enfrentar.|Pode ir, então...
+4449 Obrigada.|Então é melhor voltar logo para casa.
+4450 Ei, relaxa. Afinal, eu sou Galford, o Ninja da Justiça.|O que mais você esperava?
+4451 Não pretendo matar qualquer um que apareça...|Siga o seu caminho...
+4452 É! Eu sou uma boa menina!|Você também seja bonzinho, hein! Vai lá!
+4453 Por favor... por favor... não me matem...|Eu juro, não vi nada! Não fiz nada!|Só fugi daquele templo estranho em Pequim...|E, de algum jeito, vim parar aqui, nestes túneis...|Ó, Buda misericordioso... salve-me, por favor...
+4454 Calma! Não vou machucar você!|Só me conte o que aconteceu!
+4455 Por favor, calma... ninguém vai machucar você...|O que aconteceu?
+4456 Calma aí, amigo... Vai ficar tudo bem.|O que aconteceu?
+4457 Por favor, calma! Não queremos lhe fazer mal...|Só queremos conversar!
+4458 Ei! Para com isso, moço! Ninguém vai matar você!|Está tudo bem! Eu sou a Cham Cham! O que aconteceu?
+4459 Hah... Não estou convencido de que quer mesmo viver...|Genjuro!|Se dá valor à vida, comece a falar coisa com coisa.
+4460 Eu... eu nem sei onde estou...|Sou só um mercador... vendo na Rota da Seda...|Mas Pequim está cheia de demônios! Então... então fugi...|O... onde estou?
+4461 Sul do Japão... ilha de Kyushu. Perto de Aso, para ser exato.
+4462 No Japão... em algum lugar perto de... Aso, acho que chamam assim.
+4463 Ah... en-então...|...
+4464 Haha! Nada mau, cara.
+4465 Isso, é assim que chamam.
+4466 Não estou para brincadeira, homenzinho!
+4467 Aaaaieeee! Desculpe!!
+4468 Parece que os demônios são inimigos de todos nós...
+4469 A Estrada dos Demônios também deve passar por Paris.|Aliás, já estiveram em Pequim?|Soubemos que há lá uma das fontes do mal...|um Sino da Alma!|Mizuki espalha as suas forças pelo mundo, ao que parece.|Boa sorte a vocês...
+4470 Paris fica logo adiante. Devem estar cansados.|Permitam-me fazer o que posso.
+4471 Você está deixando o Grande Continente, diz a placa.|Seguir em frente?>Sim>Não
+4472 Não se assustem...|Viemos lá da Finlândia, atrás de um dos lacaios|de Mizuki... um monstro chamado St. Germain...
+4473 St. Germain?!
+4474 Sim... toda a Europa está prestes a cair nas mãos dele|e das suas legiões de demônios...|Vamos a Paris para encontrá-lo e enfrentá-lo no que|esperamos ser a batalha final!
+4475 Comandante! Temos problemas! É uma armadilha!
+4476 O quê?! E os Cavaleiros de Sir Sieger?
+4477 Estão enfrentando o inimigo dentro da igreja, senhor!
+4478 Adiante há um labirinto antigo, nas profundezas do mar.|Seguir?>Sim>Não
+4479 Vocês conhecem os demônios?>Sim>Não
+4480 Há muitas teorias sobre por que os chamamos de 'demônios'.|Uma diz que vem da habilidade de ocultar a presença.
+4481 Outra diz que é por terem habilidades não humanas.|Outra, ainda, afirma que podem até ser deuses...
+4482 Para mim, só estão além da compreensão humana.
+4483 Eu mesmo já criei demônios... com as minhas próprias mãos.|Por mais que seja difícil de acreditar.
+4484 Kyo é um enorme selo, lançado usando demônios...|para barrar as forças do Inferno com o poder deles.|Mas isso é história antiga. Não tem nada a ver com vocês.
+4485 Ora, ora... então ainda estão vivos?|São vocês que tanto preocupam mestre Haon?|Mas que feliz coincidência!
+4486 Haon?!
+4487 Hahaha... vão enfrentar a mim! Podem derrotar o poderoso|Hisamaro? Muito aprendi com o|poderoso Kyuuin Senkaku!
+4488 Mestre Haon já partiu para dar início ao fim do mundo!|Não resta ninguém que possa detê-lo!
+4489 Não sei que tipo de poder você tem, amigo...|E, para ser sincero, não dou a mínima!
+4490 Então precisamos derrotar você primeiro!
+4491 Saia da frente ou morra, em nome da justiça!
+4492 Você é um homem mau! Odeio gente assim!
+4493 Você caminha com um poder que não é seu...|Vejamos o quanto ele lhe serve...
+4494 Heh... você me dá nojo!
+4495 Isso é ridículo! Vamos!
+4496 A profecia era verdadeira...!|Mas do jeito errado...
+4497 A Corte Imperial de Kyo acreditava mesmo nessa besteira?
+4498 Que pobre coitado...|Confiar o destino às palavras de um estranho...
+4499 Gente que acredita em adivinho...|Isso não faz o menor sentido para mim!
+4500 Que coisa! A gente tem que decidir por conta própria!|Foi o que sempre me ensinaram! Seu bobão!
+4501 Não sabemos que cor as folhas terão amanhã...|Só se pode conhecer de verdade a si mesmo.|Quem sabe o próprio destino... é como se já estivesse morto.
+4502 Esse, sim, era um belo de um idiota.
+4503 A sombra de Mizuki se espalha sobre o mundo...|A loucura já começa a fazer efeito.
+4504 Escutem...|Alguém vem destruindo os Sinos da Alma|que Agou soltou em Izumo.|O fluxo de terror e aflição até Mizuki foi interrompido...
+4505 Seriam os mesmos que o senhor encontrou em Aso...?
+4506 Por favor, mantenha a calma!|Se acha que virão aqui, eu selarei a cidade!
+4507 Grrggg... Use todos os meios necessários...
+4508 Quero a sua promessa de que nós, Kyuuin, teremos proteção!
+4509 Claro, Senkaku... Conto com você. Rrgggh...!
+4510 Grrrrrggghh...!
+4511 Ah... ah, não! Ele vai acordar! Mestre Haon!
+4512 Gggggggg! Gg! Gg! Gg!
+4513 Como desejava...|A magia dos Kyuuin se uniu ao Sino da Alma.|O senhor é quase invencível, mestre Haon!
+4514 Ahhh! Que poder! Grrrrgghh!
+4516 Grrrrgghh... então, comecemos! Gggggg...
+4517 Me... mestre Haon! A cidade de Kyo está em perigo!|Há outro Portão Demoníaco! O s-senhor pode ir a outra cidade!
+4518 Acalme-se, Hisamaro!
+4519 Grrrraaaggghhh! Que os humanos tremam de medo! De desespero!|Que me alimentem!
+4520 Ban... un... tarak... kilik... aku!|Jha gozen zeajha! Jhagunn dhari jhadye itok!|Jha congho iajha! Mitamha... ganze...
+4521 Ora, o que temos aqui...? Os que ousam se opor a Mizuki!|Infelizmente, a sua rebeldia mesquinha acaba aqui!|Darei as suas almas à senhora Mizuki em pessoa!
+4522 O Sino da Alma? Não sei... E, veja bem... eu não|diria nada, mesmo se soubesse. Não é da sua conta!
+4523 Cadê o Sino da Alma?!
+4524 Diga onde está o Sino da Alma!
+4525 Onde está o Sino da Alma?!
+4526 Tolos! Podem continuar procurando... no Inferno!
+4527 Sabia que viria, seu mago inútil!|Hora de um castigo divino!
+4528 Ora, ora... se não é o pirralho do Caffeine...|Patético!
+4529 Nós... geramos os demônios... contemos os demônios...|exorcizamos os demônios... é a tradição dos Kyuuin...
+4530 Não nos arrependemos... do pacto com Mizuki.|Tudo para manter viva a ordem dos Kyuuin...
+4531 Mestre Haon! Tome o meu medo e o meu desespero!|Que eles o tornem ainda mais forte!
+4532 Os Kyuuin tinham o dom de manipular demônios...|Ou assim diziam...
+4533 Um dia, um deles criou um demônio e as fórmulas|para controlá-lo e usá-lo.|Talvez isto seja parecido. Ou algo novo de Mizuki.
+4534 Você é muito irritante, sabia?
+4535 Ah, cale a boca! Aquele tal de Haon fugiu com o sino, né?
+4536 O mundo inteiro? Está mirando alto, hein!|Não que eu vá deixar isso acontecer!
+4537 Destruir o mundo...? Nunca permitirei que isso aconteça!
+4538 Destruir o mundo inteiro? Que loucura!
+4539 O mundo inteiro? De jeito nenhum! Sem chance!
+4540 Ele destruiria o mundo inteiro...?|Eu vou detê-lo...!
+4541 O quê...? Heh... parece uma piada ruim.
+4542 Parado aí!
+4543 Eu sabia! Esse cara está só embriagado de poder demoníaco!
+4544 Um demônio a menos no caminho! Boa sorte!
+4545 Hah hah hah hah hah hah!!
+4546 ...É o demônio! O demônio em pessoa!
+4547 Cadê o demônio?! Vou matá-lo... matá-lo!! Hah hah hah!
+4548 Que barulho foi esse?
+4549 Não adianta! Não conseguimos abrir!
+4550 Malditos Kyuuin... consertaram a barreira?!
+4551 Os Kyuuin consertaram a barreira?!
+4552 Malditos Kyuuin e seus truques...
+4553 Bem, não há o que fazer. Vamos em frente!
+4554 Fico furioso só de pensar nisso! Rrrrrgggghhh!!
+4555 Senkaku! Dê-me poder! Todo o poder que puder!|Perdemos alguns Sinos da Alma, e eu preciso dele!|Grrrraaaggghh...! Sim, use a sua magia dos Kyuuin...|e conceda-a a mim!
+4556 Magnífico...!
+4557 Todos vocês, preparem o selo!
+4558 Concentrem o poder e abram o caminho para mestre Haon!|Guiem-no até Osaka!
+4559 Quem está aí?!
+4572 Hein? É você!|Já faz um tempo que você anda atrás da gente...|Então desembucha... o que está tramando?!
+4573 É você...|O que veio fazer aqui, afinal?!
+4574 Ah! É você...|O que está tramando, afinal? Não entendo nada!
+4575 Heh, que surpresa achar você, e não o seu cadáver.
+4576 Ei, você! Eu estava na sua frente, sabia? Podia ter esperado!
+4577 O túnel abaixo leva direto ao coração do Monte Aso...
+4578 E daí?
+4579 É provável... mas como sabe disso?
+4580 Hein? Ah, tá... valeu!|Eu achava mesmo que o caminho era este!
+4581 E você suspeita que haja lá algo capaz de derrotar Mizuki?
+4582 Hum... entendo.|Só não espere palavras de gratidão.|Não gosto muito de confiar na palavra dos outros.
+4583 Você consegue saber disso? Que máximo!
+4584 Heh, que esquisito...
+4585 Que pessoa estranha...
+4586 Ah, bem... vamos em frente!
+4587 Tem algo de estranho naquele cara...
+4588 Heh, difícil não se incomodar. Mas vamos em frente.
+4589 Por ora, é melhor não nos preocuparmos com isso...
+4590 Dá para acreditar naquele cara...?
+4591 Nada com que devamos nos preocupar... (cof)
+4592 Não entendo mesmo aquele cara...
+4593 Bem, eu não me preocuparia.|Seja o que for, pensamos melhor nisso depois.
+4594 O que será que ele pensa...?|Eu mal arriscaria um palpite.
+4595 Não gosto disso, mas é melhor seguir em frente!|Além do mais, aqui é muito quente... e fede.
+4596 Você de novo...
+4597 Você de novo!
+4598 Uma criatura espreita no fundo deste lugar...|bem mais mortal que aquela do Jardim Yuzawa.|Estarei esperando...
+4599 Heh heh... por mim, ótimo. Uma boa luta cairia bem.|Ainda mais contra algo tão forte.|É a chance de mostrar a minha espada, sabe?|Quanto mais forte você diz que é, mais quero brigar!|Heh... mas valeu pelo aviso.
+4600 Você deve ter razão.|Mas não podemos voltar... Mizuki tem que ser detida.|É a vontade da própria Mãe Terra.|E, por isso, é o meu dever como guerreira de Kamuy.
+4601 Ei, eu nem sei o quanto você é forte...!|Até onde sei, pode estar mentindo para mim!|Mas, enquanto eu lutar com a lâmina da justiça...|vou vencer... porque preciso!|Como meu pai ensinou, terei os amigos por perto...|E, com eles e a Poppy ao meu lado, vou vencer!
+4602 Tenho os meus motivos...|O maior deles floresce na entrada do Inferno.|Resta-me pouco tempo nesta vida...|Viajo para aproveitar ao máximo o que me sobra...|Mas confesso que, ultimamente, há mais que me move.|Mestre Jubei... e mestre Nicotine...|Os dois caíram em batalha...|Não posso deixar a derrota deles sem vingança...|Simplesmente não é da minha natureza.
+4603 E daí...?|Eu só mato quem entra no meu caminho!|Heh heh... e qualquer um de quem eu não goste...|E não gosto nada de imbecis arrogantes.|Isso vale para esse seu monstro também!|Entendeu?!|Gente como você está melhor morta...
+4604 Ah, tá. Você só está preocupado comigo, né?|Acho que é mais legal do que parece!|Mas eu tenho que continuar!|Odeio malvado que não quer ser amigo das pessoas!|Ainda mais depois do que houve com o seu Jubei...|e o seu Nicotine... alguém tem que pagar!
+4605 Que esquisito...
+4606 Ele não quer mesmo saber de nós...
+4607 Não me parece do mal... O que acha, Poppy?|(ganido)
+4608 Será que eu devia ter agradecido...?
+4609 Hunf... nanico sorrateiro.
+4610 Lá vai ele... acho que não quer ser amigo da gente.
+4611 O seu altruísmo guiou vocês por muitas batalhas...|Mas, para encarar o mal supremo, a força será testada!
+4612 O quê...? Bizuki...? É você?
+4613 O quê...? Bizuki...?
+4614 A sua provação será enfrentar... a si mesmo.|É este o caminho que você trilha.
+4615 Fizeram bem... a sua força... o seu espírito...|Esperei dois longos séculos por isto! Devem me matar...|Devem...!
+4616 O que aconteceu...?
+4617 Mizuki... ela está muito perto!
+4618 Mãe Natureza... por favor, dê-me coragem!
+4619 Keeheeheeheehee!|Digam olá ao Rei do Inferno! Heeheeheeheeheehee!
+4620 Ousam me ignorar?! Vão pagar por isso!
+4621 Heehee... hee? Esperem... já não os vi em algum lugar?
+4622 Te peguei...!!
+4623 Não vou morrer tão cedo! Não antes de ser o Rei do Inferno!|Hehehe! Mas, por ora, acho que vou para casa...|Afinal, o Rei do Inferno precisa estar bem descansado!|Hehehe! Sim, isso serve!
+4624 E o que eu faço aqui, então...?
+4625 Que diabos...?
+4626 O que aconteceu...?
+4627 O quê? Cadê a Bizuki?
+4628 Meu Deus! O que aconteceu?!
+4629 O quê...? Onde estou?
+4630 Ke! Eu me lembro! Vi vocês no Labirinto de Muu!
+4631 E eram bem fortes, pensando bem...
+4632 Hurrrk!
+4633 Opa... quê? Sou eu!
+4634 Hum... uma ilusão. Muito bem, então...
+4635 Você... você sou eu?
+4636 Quem diabos é você?! E por que se parece comigo?
+4637 Esta é só uma das muitas entradas do nosso mundo...
+4638 Adiante há um caminho chamado Estrada dos Demônios...|Siga-o e talvez ache uma pista dos Sinos da Alma.
+4639 Que a sorte da guerra lhe sorria...
+4640 Esta poça de luz se liga aos Portões Demoníacos.|Ela leva você a Izumo sem perigo.
+4641 Por aqui, você volta à Estrada dos Demônios.
+4642 E, se romper este selo, um novo caminho se abrirá.
+4643 Este caminho leva para fora deste Portão Demoníaco.|Que a sorte da guerra lhe sorria!
+4644 Vê este santuário? Sinto que ressoa com a minha espada.|Talvez Rashoujin Mizuki esteja me chamando...
+4645 Por toda a vida, treinei para lutar contra ela...|Por isso... eu simplesmente sei.
+4646 Vou destruir os Sinos da Alma...|Mizuki só pode estar aqui...!
+4647 Mas aceitar este convite... Isso significaria...|Deixa para lá. A decisão é sua...!|Aconteça o que acontecer... eu matarei Mizuki!
+4653 Hion... o que está fazendo?
+4654 Heh heh... só um amuleto para a vitória...
+4655 Espera, o que é isso?!
+4656 Um Sino Sagrado de prata... par do meu, que é de ouro.
+4657 Um Sino Sagrado! Hã, ei!
+4658 Está tudo bem.
+4659 Nós... devolvemos... na volta...
+4660 Haon... você entende.
+4661 Gggg! Entendo o que pensa...
+4662 Então tá, tudo bem. Hahaha, por mim, beleza!
+4663 Vamos partir!
+4664 O que é isso?
+4665 Heh heh... só um amuleto para a vitória...|É um Sino Sagrado de prata... par do meu, que é de ouro.
+4666 Um Sino Sagrado! Eu sabia...|Esse sino é muito importante para você, não é...?
+4667 Nossa! Isso é incrível, Haon!|Você entende os pensamentos de Hion!
+4668 Gggg! Entendo o que Hion pensa...
+4669 Ei... Haon? Também entende o que eu estou pensando?
+4670 Você... cheiro... da senhora... Bizuki...
+4671 Sério? E que cheiro ela tem?
+4672 Ggg...?|. . .
+4673 Ah, Haon...! Não precisa ficar tão aflito!
+4674 Hahaha! Você devia ver a sua cara!
+4675 Ele ainda tem dificuldade, às vezes...
+4676 ...! Um Sino Sagrado? Deve ser importante para você, né?
+4677 Ha... Haon, que incrível!|Você entendeu o que Hion pensava...
+4678 Gggg! Entendo o que Hion pensa...|Não... entendo... seu jeito de falar...
+4679 O que... quis dizer...?
+4680 Só que vocês dois devem ser amigões!
+4681 A... melões...?
+4682 Hã, isso!
+4683 Ainda... confuso...
+4684 O que é isso, Hion...?
+4685 Isso é...?!
+4686 É um Sino Sagrado de prata... par do meu, que é de ouro.
+4687 Foi o que pensei... Deve ser muito importante para você.|Mas não tem problema?
+4688 Está tudo bem...
+4689 Haon... você leu a minha mente?
+4690 Hion...? O que está fazendo?
+4691 Já vi isso antes! Pode pegar?
+4692 Haon... você leu a minha mente!
+4693 Que máximo, Haon!
+4694 Hion? O que está fazendo?
+4695 Heh... e o que é?
+4696 Um Sino Sagrado... Pode pegar?
+4697 Ah, puxa... não deu certo... Mas não perca a esperança.|Sempre dá para tentar de novo...
+4698 Vai levar a oferenda?
+4699 Muito bem... vamos!
+4700 Lendária senhora dos demônios, renascida em Osorezan...|Rashoujin Mizuki! Vou expulsá-la do mundo, com a minha vida!|As próprias estrelas me guiaram até aqui! Apareça!
+4701 Gggrrrrrggggkkk...|Haggghhkk... aauuugghh...
+4702 Mostre a sua forma miserável!
+4703 Ggggrraaaaauuuuuggghh! Hahaha! Rakkkkggg!!|Quem...! Quem tem a ousadia de me invocar?!
+4704 Meu nome é Bizuki!|Meu espírito arde com a vontade de destruí-la!|Responda agora!
+4705 Hakkggaaa! Hahahahaha!!
+4706 Chegou!
+4707 Se... ajudar a matar... monstro... eu... gggg!!|Ganho... alma... humana...
+4708 Rraakkgg! Séculos ou milênios, e vejo sempre os mesmos tolos!
+4709 Certo, vamos ao que interessa!
+4710 Vamos, Mamahaha!!
+4711 Vamos, Poppy!
+4712 Minha lâmina lhe dará a recompensa final...|. . . Enfrente-nos!!
+4713 Vamos nessa, Mizuki!
+4714 Minha técnica mais forte... e não fez nada!
+4715 Minhas habilidades não têm efeito...? Não...!
+4716 Kahahaaakkkggg!! Tarde demais para vocês!!
+4717 Mas gostei de vocês! Suas almas matarão a minha fome!
+4718 @! Então é isso...|Vou salvar os outros, antes que o meu poder se esgote!
+4719 Ei, espere, Bizuki!
+4720 Bizuki!!
+4721 Ei...! Bizuki!
+4722 Pela minha maior força... pela minha alma... obedeça!
+4723 Hahahahahaha... que inútil!|Rancor!
+4724 Voltem para Ise!!
+4725 Senhora Bizukiiii!!
+4726 Haon, não!!
+4727 Hion. . . @. . .|Ggrrgg. . . meus. . . amigos... Senhora. . . Bizuki. . .|Não pude... virar... humano...
+4728 Haon... perdão... Hion...|@. . . a você. . . deixo a minha esperança no futuro...

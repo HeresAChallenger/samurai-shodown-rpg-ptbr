@@ -1,0 +1,351 @@
+1165 Gheheheheheh...|E pensar que humanos ousariam entrar aqui...|A volta de Mizuki deve ter deixado todos em pânico!|Só podem estar loucos... para correr assim para a morte!|Hahahaha!
+1166 Hunf! Ria enquanto pode... mas veremos quem vai rir|quando provar o meu estilo Shinkage Modificado!|De volta para o Inferno, fera!
+1167 Ei, precisa de uma mão?
+1168 Eu até aceitaria, mas este é um lacaio do Inferno...|Você ainda tem muitos anos pela frente. Seria um desperdício.|Peço que se afaste...
+1169 Deixa de frescura! Sou eu! Haohmaru!
+1170 ...Heh... Vejo que ainda não aprendeu bons modos.
+1171 O que foi que disse?!
+1172 Imagino que tenha treinado bem desde o último encontro!
+1173 É, pode-se dizer que sim!
+1174 Ghahaha... se este templo for destruído, Izumo ficará|sem nenhuma defesa contra ataques espirituais...|Sinto o cheiro das almas, prontas para a colheita...|Hahahaha...!
+1175 Não parece que o Grande Templo de Izumo seja o verdadeiro|alvo dos demônios...|@! Vamos nos separar!
+1176 Nem precisa dizer duas vezes!
+1177 Conto com você!
+1178 Mestre Jubei! Vim ajudar!
+1179 Ah, Nakoruru! Que alegria ver você!
+1180 Conte comigo para tudo!
+1181 Agradeço a ajuda!
+1182 Ei, Jubei! Deixa esse aí comigo!
+1183 Galford? Falastrão como sempre, pelo que vejo...
+1184 Certo! Vamos nessa!
+1185 Lá vamos nós!
+1186 Jubei... a minha honra exige que eu o ajude...
+1187 Eu agradeço, Ukyo!
+1188 Muito be-- (cof)...
+1189 Você está bem...?
+1190 Seu Juuuubeeeeii! Eu vim ajudar!
+1191 Quê?! Cham Cham? O que está fazendo aqui?
+1192 O vovô Nicotine me chamou!
+1193 Não acredito que ele meteu uma criança como você nisto...|Não quero que se machuque, então fique para trás, certo?
+1194 Nã-não!|Eu vim ajudar! A gente vai lutar junto!
+1195 ...Está bem.|Mas trate de seguir os meus passos!
+1196 Certo! Vamos, Pak Pak!
+1197 E essa coisa, o que está fazendo?
+1198 Genjuro?! O que faz aqui...?
+1199 Nicotine me chamou para matar uns demônios, pelo visto.
+1200 O quê?! Por que chamaria você em vez de Haohmaru...?
+1201 Não vá pensando que pode mandar em mim, velhote!
+1202 Está bem. Vamos lá!
+1203 Bahahahaha!|Nunca pensei que meros humanos pudessem me derrotar...|Mas entrego a minha vida a Mizuki com prazer!|A fortaleza demoníaca do mestre Agou já se move!|Temam...!|Desesperem-se...!|Gritem de pavor!|Aaaarrrrggh! Tudo pela grande Mizuki!!!
+1204 Mizuki?
+1205 Sim, quem lidera tudo isto que está acontecendo...|Mizuki... demônio poderoso com o título de Rashoujin.
+1206 Quer espalhar medo e desespero por toda a terra,|e nós temos que impedir isso!
+1207 Com certeza!
+1208 Claro!
+1209 Muito bem.
+1210 Deixa comigo!
+1211 O povo já está ficando muito inquieto.|Nossa missão é desfazer a magia que os domina.|Há muitos demônios a matar... mas você consegue...
+1212 O quê?! O que está acontecendo?!
+1213 O Inferno chegou a Izumo! Estamos perdidos!
+1214 Aquele castelo de demônios saiu da água, e quem estava perto|da praia foi arrastado para o mar com o impacto!
+1215 Que diabos está acontecendo?!|O mongezinho fez cara de bravo e saiu correndo para|a praia, não sei por quê!
+1216 O que aconteceu? O que foi isso?|Vem vindo alguma coisa? Estou com medo!
+1217 O Inferno surgiu do mar!
+1218 Por que isto está acontecendo? O que fizemos?!|Esta devia ser a terra dos deuses!|Por que eles não nos protegem?|Os demônios! Um castelo de demônios! Olhem o mar!|Isto é terrível!
+1219 Então esta é a fortaleza demoníaca de Mizuki?
+1220 Então aqui é a casa da Mizuki?
+1221 Não, acho que não... ela deve renascer em Osorezan.|Mas, com esta aura maligna tão forte...|só espero que Nicotine esteja bem lá dentro.
+1222 O mestre?!
+1223 Mestre Nicotine?!
+1224 Ele está lá dentro?!
+1225 Quê? O velho está lá dentro?
+1226 Esta fortaleza deve ter deixado Nicotine muito abalado.|Pelo visto, ele já entrou. Veja este talismã.|Só pode ser dele...|Se entrarmos também, não haverá mais volta.
+1227 Depressa!|O ninho dos demônios fica em algum lugar aí dentro!|Vamos nos separar para achar Nicotine!
+1228 A barreira não deixa passar.
+1229 A barreira foi quebrada!
+1230 O dinheiro não dá... Só aceito pagamento adiantado.
+1231 Quer provar a especialidade daqui? Temos Soba de Izumo!|Só 180 GP!>Sim>Não
+1232 Quando comer isso, vai se sentir muito melhor!
+1233 Ué, não gosta de soba? E o seu amigo aí...?
+1234 Que cara de pau, querer comprar sem ter dinheiro!
+1235 Ah, que pena... não cabe mais Soba de Izumo.
+1236 Opa! Como vai?|Parece que você teve trabalho por minha causa...|Bem, não vou ser mal-educado!
+1237 Obrigada pelo conselho.|Juro que protegerei a Mãe Natureza com a minha vida.
+1238 Obrigado!|Senhor... hã... Monumento Japonês!
+1239 Não sou digno do seu bondoso conselho, sábio.|Só posso oferecer a minha humilde gratidão.
+1240 Puxa, que pena que você virou estátua, moço...|Mas tudo bem! Eu não vou perder!|Continue torcendo por mim! ...Ei! Está dormindo?
+1241 Até parece que preciso de conselho de pedra...|Guarde isso para quem se importa.
+1242 Para trás, moço!
+1243 Isto pode ser perigoso. Por favor, afaste-se.
+1244 É melhor se afastar, meu amigo!
+1245 Não sei o que está havendo; por favor, afaste-se.
+1246 Ei, moço! Vai ficar perigoso por aqui!|É melhor ficar longe!
+1247 Para trás, a não ser que queira fritar, sacerdote!
+1248 Aquele mongezinho está hospedado aqui há um tempo...|mas ainda não pagou a conta! E os votos sagrados,|hein? Acho que ele está fazendo a cidade|inteira de boba...
+1249 É melhor ficar longe do Grande Templo de Izumo...|Ouvi que estão saindo demônios de lá.|E pensar que eles estariam bem aqui, no nosso meio!
+1250 Que confusão foi aquela, hein?!|Mas não posso simplesmente fechar a pousada...|Negócios são negócios, afinal!
+1251 As coisas se acalmaram, mas ainda estou com os nervos à flor.|O mundo é um lugar assustador...|Surgiu um castelo de demônios bem do lado de Izumo...
+1252 É mesmo? Bem, volte quando quiser.
+1253 Mas nem todo ferreiro sabe pôr todos os elementos na espada.|Então...|Talvez ache em lojas de itens um pó para usar nela.|O efeito do pó só dura uma luta, então tome cuidado.
+1254 Os elementos são essenciais na luta! Escolha com sabedoria.
+1255 Este é um bar onde muitos samurais se reúnem e conversam.|De todo modo, as coisas andam perigosas.|Procura um companheiro de viagem?
+1256 Este é um bar onde samurais se reúnem e conversam.|Anda tudo tão perigoso que o movimento morreu de vez.
+1257 O que houve? Todo mundo foi embora de repente.|Estou com um mau pressentimento...
+1258 Que diabos está havendo? É o fim de Izumo?
+1259 Aqui é Izumo...|É um lugar antigo, e os demônios estão acabando com ele!
+1260 Afastar?|Se entrar aí, não dá para saber o que vai lhe acontecer.
+1261 O que será que houve com o monge que nos protegia?|Será que os demônios o comeram?|Ele era tão bonzinho.
+1262 Onde será que foi parar o monge que o governo mandou...?|Você sabe?
+1263 Não consigo pregar o olho|desde que aquela ilha dos demônios apareceu...
+1264 Não suporto esses demônios!|(suspiro)... Se eu tivesse força para lutar com eles!|Por favor, mate-os no meu lugar!
+1265 O Grande Templo de Izumo perdeu todo o poder espiritual.|Será que Ise está bem...? Se acontecer o mesmo lá,|esta terra corre um perigo terrível.
+1266 Não há ninguém no bar...|Dizem que está assim em todo o Japão...|Quase ninguém está viajando.
+1267 Este é um bar onde muitos samurais se reúnem e conversam.|Muitos vêm em busca de companheiros de viagem.|Com os boatos de demônios, é uma boa hora.|Abriremos em breve, então volte mais tarde.
+1268 Haohmaru, é hora de testar o resultado do seu treinamento.|Venha já para Izumo. Caffeine Nicotine
+1269 Nakoruru, descobri em Izumo uma trama contra a natureza.|Venha o quanto antes. Caffeine Nicotine
+1270 Kibagami Genjuro, venha já para Izumo.|Será bom revê-lo. Caffeine Nicotine
+1271 Tachibana Ukyo, o Inferno está agindo em Izumo.|Venha o quanto antes. Caffeine Nicotine
+1272 Galford, o mal está agindo em Izumo.|Venha depressa para ajudar. Caffeine Nicotine.
+1273 Quanto tempo, mestre Nicotine!|O que está havendo? Izumo está metida em algum plano?
+1274 Conhece Yagyu Jubei? Ele veio aqui a Izumo...|Não consegui detê-lo... foi sozinho ao ninho dos demônios...|Se não corrermos...|Que tal dar uma olhada pela cidade?
+1275 Silêncio! Está me distraindo!|Estou usando o talismã para romper a barreira mágica!
+1276 Tenho deveres a cumprir no momento.|Vá ver como estão as coisas lá fora!
+1277 Enfim começa o capítulo do Lamento das Flores.|Você deve escolher um único companheiro.|Como só pode levar um, escolha bem...
+1278 Oh, @! Eu estava esperando você!|Mas, para ir além daqui, vai ter que comprar o CD!|Esta é só a demonstração fechada da Tokyo Game Show.|Sinto muito mesmo... mas aguarde com carinho!
+1279 <3> é bom contra <4>. <4> é bom contra <6>.|<6> funciona contra <5>, e <5> é bom contra <3>.
+1280 Eu já desconfiava...|Senti algo maligno em Izumo enquanto me aproximava.
+1281 ...Não pretendo perder uma segunda vez!|Mas, para isso... preciso da sua ajuda.|Por favor... abra o coração e lute ao meu lado!
+1282 Deve ser perigoso lá dentro!
+1283 Para trás, a não ser que queira fritar, sacerdote burro!
+1284 Bons viajantes... esta é a cidade de Beppu.|Dizem que há demônios por aqui, então vou embora.|Por acaso conhecem outra cidade com águas termais?
+1285 Bons viajantes... esta é a cidade de Beppu.|Dizem que há demônios por aqui...|Hein? Vocês mataram todos?
+1286 Bem-vindos a Beppu, a aldeia das águas termais!|Um mergulho aqui derrete todas as suas preocupações!|Pelo menos, é o que costumamos dizer.|Uma bola de fogo caiu em Aso? É mesmo?|Acham que estamos seguros aqui?
+1287 Bem-vindos a Beppu, a aldeia das águas termais...|Um mergulho aqui derrete todas as suas preocupações...
+1288 Vieram conhecer o Jardim Yuzawa, não é?|Mas está fechado agora. Para mim, a culpa é dos demônios!|Minha família trabalhava aqui, abrindo desmoronamentos...|E o sabão que deixei para dar sorte sumiu!|Aposto que um demônio pegou!
+1289 Foram vocês que mataram os demônios?|Muito obrigado! Mas não se esqueçam...|O Sabão da Rocha também alivia as suas preocupações!
+1290 Meu amigo foi para Aso, mas ainda não voltou...|Está mesmo cheio de demônios lá fora?
+1291 Ah, não! Ah, não! Que horror! Há demônios no Jardim|Yuzawa!
+1292 Demônios nas termas... Isso vai acabar com o turismo...|E também não ajuda nada a minha pousada...|As termas são o que mais traz freguês.
+1293 Ai, céus... problema com demônios... O que fazer...?
+1294 Minha pele está tão macia!|E tudo graças às águas do Jardim Yuzawa!
+1295 Bolinho de feijão das termas... Bolinho de arroz das termas...|Ovo das termas... pepino das termas?
+1296 Desculpem... mil desculpas...|Com toda essa confusão... não podemos receber hóspedes.|Quem sabe outra hora?
+1297 Está tudo acabado!|Minha família cuida destas termas há três gerações!|E agora é o fim!
+1298 Bah...|Vim até aqui só para visitar o Jardim Yuzawa...|Por que tinha que estar fechado...?
+1299 Há um homem que mora aqui, no lado norte da cidade...|E ele sabe algo sobre o Sabão da Rocha.
+1300 Ei... aquele cara... está voando?!
+1301 Viram o redemoinho que passou agora há pouco?|Juro que ouvi o som de um sino em algum lugar...
+1302 Aquele cara... estava voando! Vi com os meus olhos!
+1303 Conhecem aquela montanha a oeste?|O povo a chama de Montanha dos Macacos!
+1304 O que nós fizemos? Por que os demônios vieram para cá?!
+1305 Entendo... bem, apareçam outra hora, então.
+1306 Ah, um hóspede... dizem que há demônios em Beppu...|Ah, vocês mataram todos?
+1307 Foram vocês que mataram os demônios?|Muito obrigado!|Mas não se esqueçam do Sabão da Rocha...!|Que ele lhes traga muita sorte!
+1308 E-e-e-este lugar já está cheio de d-d-d-d-demônios!!
+1309 Há demônios nas termas?
+1310 Ainda tem um garotinho lá dentro!|Alguém, por favor, o ajude!
+1311 Já entraram nas termas? Aquece até os ossos!
+1312 Meu... meu irmãozinho ainda está lá dentro!|Perdemos nossos pais faz tempo... ele é tudo o que tenho!|Por favor... por favor, ajudem!
+1313 Hein? Aquele não era...|Eu não o vi no Monte Aso?
+1314 Ah... é o homem que vi no Monte Aso...
+1315 É o cara que eu vi no Monte Aso...
+1316 Hum... não vi esse sujeito no Monte Aso...?
+1317 Hum... eu vi esse sujeito no Monte Aso...
+1318 Ei, assim não vale! Me espera!
+1319 Depois de um descanso nas termas, de volta ao trabalho!
+1320 É... o Jardim Yuzawa é o melhor motivo para vir a Beppu!
+1321 Ei! Ei! Já souberam?|Acabaram com os demônios do Jardim Yuzawa!
+1322 Ebaaa! Não tem mais demônio!
+1323 Quê?! Sério? Que ótimo, agora posso voltar lá!
+1324 Por favor, entrem! A água está bem quentinha!
+1325 Desculpem o transtorno, mas agora está tudo bem!|Se quiserem tomar banho, falem com o dono.
+1326 Certo, que tal abrir o bico?|Quem é você, afinal?
+1327 Com licença... mas... quem é você?
+1328 Ei! Que tal me contar um pouco sobre você?
+1329 Que tal me contar algo sobre você?
+1330 Quem diabos é você, afinal?
+1331 Ei, quem é você, afinal?
+1332 Só me dê o Sabão da Rocha...
+1333 Primeiro, as respostas.|Você também está atrás de Mizuki, não está?
+1334 Para que quer isso? Está atrás de Mizuki também?
+1335 Entendo... você também deve estar atrás de Mizuki...
+1336 Quê...?! Ahh, já entendi.|Você também quer matar Mizuki.
+1337 O que quer com isso?
+1338 Eu cuido disso por conta própria!
+1339 Parece que nós dois queremos a mesma coisa...|Por que não unimos forças e facilitamos a nossa vida?
+1340 Não seria mais fácil lutar ao nosso lado?
+1341 Bem, já que queremos a mesma coisa, vamos unir forças!
+1342 Também tenho contas a acertar com essa fera...|Que tal unir forças contra o nosso inimigo comum?
+1343 Espere aí... está dizendo que sabe onde encontrar?
+1344 Mizuki é muito má! Eu também vou!
+1345 Ah, tanto faz. Façam o que quiserem, esquisitos!
+1346 Não sinto maldade nele...|Apenas uma tristeza enorme e antiga...
+1347 Hein?! Estes japoneses às vezes me entendem?!
+1348 Este sabão deve ter a chave de algum segredo...!
+1349 Bah... que idiota... será que eu devia matá-lo...?
+1350 Será que eu falei algo errado, Pak Pak?
+1351 Havia alguém cavando um túnel até o centro da Montanha dos|Macacos... O que será que aconteceu com ele...?
+1352 Como é?! Os macacos sumiram da Montanha dos Macacos?!
+1353 Bem-vindos! Ah, muito obrigado!
+1354 Heh heh... abre-te, eu ordeno!
+1355 Bem como pensei... vamos lá, e fique alerta.
+1356 Na mosca! Meus olhos continuam bons como sempre!
+1357 Bem, quem não arrisca não petisca... então, vamos!
+1358 Hummm... talvez seja mesmo como pensei.
+1359 Uaaaau!!|Aposto que tem um monte de malvados aqui!
+1361 Opa, opa, opa, opa!!|Hein? Ei, é ele de novo!
+1362 Ahhhh...! O que foi isso?!|É aquele mesmo homem de antes!
+1363 Ah, meu Deus!|Hum... é aquele cara de antes!
+1364 Opa! O que foi isso?|Hein? Era o mesmo sujeito de antes...
+1365 Quê...?! Quem é?!|Huh! Então é ele de novo...?!
+1366 Uou... ei, calma...! Fiquei meio tonto...!|Ei... espere aí...|Era aquele cara de antes!
+1368 E aí? Gostoso, não é? Recuperou um pouco de HP!
+1369 Já foram ao Jardim Yuzawa?|Aquelas termas são incríveis!
+1370 O Jardim Yuzawa é o que há de melhor, estou dizendo!|Sei que os tempos são difíceis, mas vale a visita...
+1371 Adoro, adoro, adoro! O Jardim Yuzawa é demais!
+1372 Aproveitem a estadia, então...
+1373 Por favor, voltem sempre.
+1374 Aaaaahhh... isto é que é vida!
+1375 Hum... este lugar faz mesmo jus à fama.
+1376 Ahh, que água gostosa...
+1377 Nossa, que delícia!
+1378 Ahhh, que bom...!
+1379 Ah, nada como um banho quente para curar tudo!
+1380 Desculpe... não queria fazer você esperar.|Acho que perdi a noção do tempo.
+1381 Desculpe a demora!
+1382 Desculpe... esperou muito tempo?
+1383 Devo ter perdido a noção do tempo lá dentro...|Desculpe a demora.
+1384 Usou o Sabão da Rocha!
+1385 A propósito, são $0 GP para passar a noite.|Querem ficar?>Sim>Não
+1386 Aproveitem a estadia...
+1387 Receio que o dinheiro não seja suficiente... Sinto muito.
+1388 Querem provar os nossos famosos ovos cozidos?|São só 80 GP...>Sim>Não
+1389 Um ovo destes vai deixar vocês novinhos em folha!
+1390 Ué, não gostam de ovo?
+1391 Oh, céus... parece que não cabe mais nada...
+1392 O prato do dia é ovo cozido sobre arroz!|50 GP a porção... faz bem à saúde, que tal?>Sim>Não
+1393 O prato do dia é pão no vapor. 20 GP a porção!|Provem! Cura qualquer mal-estar!>Sim>Não
+1394 Não estava ótimo? Voltem sempre! Recuperou um pouco de HP!
+1395 Ah, o dinheiro não dá? Bem, voltem outra hora...
+1396 Entendo... bem, voltem outra hora...
+1397 Ah... o que eu faço...?
+1398 Sumiu...
+1399 Não está em lugar nenhum... onde pode estar?!
+1400 Grrrr... assim não dá.|O grande Haon precisa disso para o plano funcionar!|Se eu não entrar nesta caverna, não consigo juntar a|energia do calor do Monte Aso, que cresce no subsolo...
+1401 Droga! Se eu pudesse mover esta maldita rocha!!
+1402 Bah... será que caiu nas termas, em algum lugar?|O jeito é procurar... hunf.
+1404 À frente ficam as famosas termas do Jardim Yuzawa!
+1405 Já tentei usar o elemento <8> nas minhas armas...|Descobri que não funciona bem com a maioria dos demônios.
+1406 Espero que o Jardim Yuzawa esteja bem... Vieram em má hora.
+1456 O que foi? Que surpresa ver você aqui...
+1458 Aiiiiiiiiiiiii!!
+1459 Ei, ei, você está bem?!
+1460 Você... você está bem?
+1461 Ah, não! A senhora está bem?|O que aconteceu?
+1462 (cof)... A senhora está bem?
+1463 Sua tola! O que pensa que está fazendo?!
+1464 Ai! Por que fez isso?!
+1465 Tá, já entendi. Só pare de chorar!|Haohmaru chegou para resolver tudo!
+1466 Vou ver o que há lá dentro... só não chore, por favor...
+1467 Certo! Pode deixar que eu cuido do garoto!
+1468 As lágrimas não lhe caem bem. Cuidarei do seu irmão.
+1469 Não quero saber dos seus problemas. Saia para eu entrar.
+1470 Tá, não se preocupe! Vou ajudar o seu irmão! Deixa comigo!
+1471 Ahahahahaha!
+1472 Ei, que cara séria é essa?|Ali é o banho das mulheres, sabia?!
+1473 Tá, tá, não precisa ficar bravo! Já entendi.
+1474 Heh... que esquisito.|O que deu nele, afinal?
+1475 Ei, Reon! É para o outro lado!
+1476 Sei como se sente...|Mas a justiça manda que eu impeça você.|Ali é só para mulheres!
+1477 Aonde vai?
+1478 Ei! As mulheres não gostam de homem desleixado!|Reon! Volte aqui!
+1479 Aonde vai, Reon...?|O garoto está para cá.
+1480 Reon, o que está fazendo?! A saída é para lá!
+1481 Que esquisito... será que ele não gosta de termas?
+1482 Não que me importe... mas ele não é tão ousado quanto diz.
+1483 O que foi? Não vai entrar?
+1484 Aquele idiota acha mesmo que pode derrotar Mizuki...|Hahaha... que piada...
+1485 Huh!
+1486 Ah... com licença...
+1487 Ei, espere!
+1488 Hum...
+1489 Por favor... perdoe a minha grosseria...
+1490 Aconteceu alguma coisa?
+1491 Ah...
+1492 Hum...
+1493 O banho está muito bom...
+1494 Ah... Reon...
+1495 Nada como um banho quente para aliviar uma longa viagem.
+1496 Eu... eu vou ficar bem!
+1497 De algum modo, a culpa é minha... é toda minha mesmo...
+1498 Já foram a Kyushu?|Se tiverem tempo, é um bom lugar para treinar.|Fica um pouco ao norte de Beppu...
+1499 Já ouviram do Sabão da Rocha? É a especialidade da aldeia!|Mas será que faz bem para a pele...?
+1500 Dizem que um agente imperial foi morto por um demônio...|Também ouvi que o governo prepara um grande plano...|Só espero que não seja tarde para deter os demônios...
+1501 Aquele monstro está no banho!|Aposto que é um tremendo tarado!
+1502 Parece que há uma estrada que cruza a fronteira entre o|nosso mundo e o próprio Inferno...|Chamem de caminho do Inferno ou caminho do destino...|Imagino que alguém já deva ter passado por ele...
+1503 Ei, já souberam?|Uma rocha estranha tapou a caverna da Montanha dos Macacos.
+1504 Quando escavaram as termas, tivemos dificuldades.|Às vezes a rocha não quer sair do lugar...|É aí que o Sabão da Rocha é uma mão na roda.|É só ensaboar, e ela desliza para fora do caminho.|É... Beppu não seria o que é sem ele...
+1505 Então... o que o Jardim Yuzawa tem a ver com o monstro...?|O pulso da terra está ligado a Aso ou algo assim...?|Hum... tá... faz sentido para mim... eu acho.
+1506 Querem fazer o Monte Aso cobrir Kyushu de lava?!|O que... que diabos essas feras estão planejando...?
+1507 Vim até aqui só por causa das termas...!|E agora tenho que esperar?! Isto é inaceitável!
+1508 Os demônios chegaram? Ah, que coisa terrível!!
+1509 O que... o que foi isso?! Veio do Jardim Yuzawa!|Deve haver demônios dentro das termas!|Aposto que procuram o Sabão da Rocha...
+1510 Há muitos boatos perigosos correndo por aí...|Eu queria relaxar nas termas, mas...
+1511 O Jardim Yuzawa está aberto, mas não deixa ninguém entrar...|Ah, entendi... demônios à solta, é...?
+1512 Receio que o dono esteja bem abatido...|É por causa dessa história de demônios.
+1513 Se... senhor...? Senhor!
+1514 O que foi...? Fale mais baixo...
+1516 Hum? Ah, aí está você. Vem, vamos indo!
+1517 Desculpe a demora. Vamos!
+1518 Vamos indo, Reon!
+1519 Vamos indo, então...?
+1520 Esperou muito, Reon? Venha, vamos indo.
+1521 Não posso deixar isso passar...|Tenho que contar para todo mundo!|Isso é grande! Tipo, enorme!
+1522 Ah, o garoto está bem... Que alívio...
+1523 Ei! Espere um segundo!
+1524 Isto não está ficando mais engraçado, sabia?
+1525 Mas... não quer sair!|Então por que não aproveitar o banho de vez em quando?
+1526 Ah, só pode estar brincando...
+1527 Parado aí, Reon!
+1528 Se você insiste em entrar ali...|Então devo impedi-lo, nem que me custe a vida!
+1529 Espere!|Vamos reafirmar a nossa amizade de homem para homem!
+1530 Como você é malvado, senhor Reon...
+1531 Reon estava me seguindo de novo... Ele quer entrar comigo?
+1532 Espera, Reon! Você vai tomar banho comigo?
+1533 Será que ele só não gosta de banho?
+1534 Não é nada... não se preocupe.
+1535 Será que ele não gosta de banho?
+1536 Sujeito estranho...
+1545 Sabe, o atendente me contou...
+1546 As termas daqui são muito bonitas.
+1547 Hum... fico meio sem jeito com você me seguindo...
+1548 Hum... Reon...?
+1549 No banho de pedra, a água acalma o corpo,|mas é o som que cura...
+1550 Me... me deixe em paz!
+1551 Aaaahhhh!|É disso que se trata a vida, bem aqui!|Ei, patrão! Mais saquê, por favor! E pode ir trazendo!
+1552 Ah, é... Um banho faria bem à Poppy também!|Vem, garota! Hum? O que foi? Ah! Que bobo eu sou.|Você é uma dama, não é? Grrrr...
+1553 Ahhhh...|Até que não nado mal!
+1554 Está meio morna...
+1555 Ahhh... que relaxante...
+1556 Isto deve aliviar o cansaço da viagem...
+1557 Hahaha! Isto é ótimo!
+1558 Então esta é uma das termas de Jipang...|Nada mal...
+1559 Isto é um pedacinho do céu, bem aqui...
+1560 Lá, lá, lá, lá, láááá...
+1561 Esta é a área de treinamento de Kyushu.|Vieram em busca de poder?
+1562 Ah, receio que não haja mais nada a aprender aqui.
+1563 Querem treinar?>Sim>Não
+1564 Muito bem... meçam a sua força contra isto.
+1565 Entendo... bem, boa viagem, então.
+1566 Vocês estão mesmo entre os poderosos!
+1567 Muito bem. Rezarei para que sigam em segurança...
+1568 Precisam ficar mais fortes antes de treinar aqui.
+1569 Esta entrada está fechada! Ninguém entra no palácio!|A dama Youkihi mandou não deixar ninguém passar.|Mas os portões laterais de Tiananmen estão abertos...|Muita gente entrou, mas ninguém voltou!
+1570 Vocês não podem entrar! Ninguém pode entrar aqui!|Se eu deixar alguém passar, me matam!!|(resmungo) Ugh... que fome...|O que eu não daria por um bom pão de carne no vapor...
+1571 Aqui é Pequim...|Mas hoje em dia não há muito para ver...|Todos estão tristes e com medo dos demônios...|E ainda por cima as caravanas de mercadores que|passavam por aqui estão presas atrás deste portão!|As lojas seguem abertas, se é que adianta...|Vocês não podem fazer algo para ajudar?
+1572 Todo o povo foi levado para o palácio...|Vão virar comida de demônio... até a dama Youkihi!|Não sei o que mais pode ter acontecido com ela!
+1573 Os mantimentos da cidade estão quase no fim...|E o povo está começando a passar fome...
+1574 Nem uma alma sequer saiu do castelo...|Tomara que os demônios não tenham comido todos...
+1575 Ela conheceu muitas nações e aprendeu muito na vida...|Tanta gente a admira e respeita...|Por que aceitaria de repente o domínio dos demônios...?
+1576 Que fome... preciso comer alguma coisa!
+1577 Nosso cozinheiro-chefe também sumiu!|Nem temos mais pão de carne no vapor aqui...|E é tão gostoso! Droga, que fome...

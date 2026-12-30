@@ -1,0 +1,279 @@
+113 Bem-vindo!
+114 O que vai ser?
+115 O dinheiro não é suficiente.
+116 Não dá para carregar mais.
+117 Quantos vai querer?
+118 Muito obrigado.
+119 O que quer vender?
+120 Não dá para carregar mais GP.
+121 Quantos vai vender?
+122 Vieram em busca de poder?
+123 Hum, parece que ainda falta força para treinar aqui.|Sinto muito...
+124 Querem mesmo treinar aqui?>Sim>Não
+125 Muito bem. Então, enfrentem estes aqui...
+126 Entendo... Então, boa viagem e tomem cuidado.
+127 Que técnica magnífica com a espada!|Vocês fizeram por merecer essas novas habilidades!
+128 Muito bem! Agora, boa viagem.
+129 Voltem quando estiverem mais fortes.
+130 Com este tempo, o caminho para o alto-mar congelou.|Assim, não dá para zarpar... que pena.
+131 Agora que o tempo esquentou, já podemos zarpar...
+132 Este é o navio para Edo... Mas, ei! Você não tem passe!|Que pena... Sem o passe, não posso deixar você embarcar.|Hum? Ei, espere... Você não é a Nakoruru?|Sim, sou eu...|O ancião me falou de você! Não se preocupe com nada.|Levamos você até Edo, sem problema! Quer ir agora?>Sim>Não
+133 Levantar âncora!
+134 Entendi... Se mudar de ideia, volte quando quiser!|E isso vale para seus companheiros também, é claro.
+135 Vai para Edo?|A passagem custa 50 GP por pessoa. Quer embarcar?>Sim>Não
+136 Bem-vindos! O prato do dia é arroz com ouriço-do-mar.|São 20 GP a porção. É ótimo para dar energia!|Querem provar?>Sim>Não
+137 Bem-vindos! Hoje vocês têm que provar o salmão.|A porção custa só 12 GP... e faz muito bem à saúde!|Querem provar?>Sim>Não
+138 Estava gostoso, não estava? Voltem sempre!|Recuperou um pouco de HP.
+139 Ah, está sem dinheiro? Que pena.
+140 Entendi. Bem, volte outra hora.
+141 Sem o dinheiro da passagem, não posso levar você.
+142 Entendi. Bem, fica para a próxima, então...
+143 Chegamos ao porto de Kamuy...!
+144 Ah, aí está você. Vai para Edo, então?>Sim>Não
+145 E então? Não se sente melhor?|Recuperou um pouco de HP.
+146 Porto de Kamuy/Nenhum navio de partida.
+147 Porto de Kamuy/Navios somente para Edo.
+148 Comecem!
+149 Já chega!
+150 Vocês dois mostraram muito bem o que sabem fazer...|principalmente sendo estrangeiros.|Mas eu não esperaria menos dos discípulos de Ayame.|Muito bem. Permito que treinem aqui em Tsukiyama.
+151 (Como se eu ligasse para o que você permite, velhote.)
+152 Disse alguma coisa, Earthquake?
+153 Não, não. Só pensei na honra que é poder treinar|justo com o grande Hattori Hanzo.|Que privilégio, he he he.
+154 Meu filho, Shinzo, também treina nesta montanha.|Venham, vou apresentá-los...
+155 O que é isso...? ...Quem é você?!
+156 Hum?! Shinzo? O que houve?!
+157 Hein? Mas que diabos?
+158 Vamos ver o que foi!
+159 Aaaaaargh...! Pa... pai...
+160 Shinzo?!
+161 He he he he... Hahahahahahahaha!!
+162 O que está acontecendo?! Esse... esse não é o Shinzo!
+163 Esta casca... agora é o meu corpo vivo!|O espírito do seu filho já vaga, livre da prisão mortal.
+164 Desgraçado! Quem é você?!
+165 Só uma alma errante... a serviço do Senhor das Trevas!|Pela vontade dele, renasci... e o meu nome...|é Amakusa Shiro Tokisada.
+166 ...Amakusa?! O garoto da revolta de Shimabara?!
+167 Este corpo é bem treinado. Vou fazer bom uso dele...|...para levar o mundo à ruína!
+168 Você capturou a alma do meu filho porque ele é inexperiente...|...Agora, liberte o corpo dele!
+169 Hahahahahahaha...
+170 ...Filho, eu vou achar um jeito de libertar você.|Eu juro: esse não será o seu destino!
+171 Mestre Hanzo?!
+172 Ah, sumiu... Mas, afinal, o que foi que aconteceu?
+173 Um vento maligno me chama. ...Vou atrás de Amakusa!
+174 Hein? Mas por quê? Não é por causa da Ayame, eu sei...?!|Não... cê vai procurar aquele tal de Yagyu!
+175 Sim. Se eu falar com Yagyu Jubei, em Edo...|talvez descubra algo útil...
+176 He... divirta-se, então.|Eu tô fora. Até mais!
+177 Amakusa Shiro... E quem é esse Senhor das Trevas?|Meu sangue ferve por justiça... Vamos, Poppy!
+178 Os estrangeiros vieram ver o meu pai...|Tem sido divertido treinar em Tsukiyama... Mas e se eu nunca|estiver à altura do exemplo do meu pai...|o grande Hattori Hanzo...?|Hein?
+179 Hahaha... É poder o que você deseja?
+180 O... o quê? Quem está aí?!
+181 Posso lhe dar a capacidade de superar o seu pai!|O seu corpo é treinado... Você pode usar o meu poder!|Mas... quem diabos é você...?|Não deseja ser forte?
+182 ...Sim...|Forte o bastante para ser reconhecido como filho do meu pai.|É isso o que eu quero!
+183 Creio que você é sincero... Hahaha... sim, de fato!
+184 Quem... quem é você, afinal?! ...Responda!|He he he... hahahahahaha!!
+185 Gaaaaaaahhhhhh!!
+187 Earthquake!|Você entende o que significa ter o espírito de um ninja?
+188 Samurai, ninja, que diferença faz?!
+189 Vai arrastar o nome da mestra Ayame na lama?!
+190 O quê? Quer voltar para Tsukiyama?|Confesso que isso me parece bem suspeito!|O posto de controle de Nikkou está fechado há anos!|Ninguém entra nem sai! Agora, fora daqui!
+191 O quê? Quer ir para Tsukiyama?|Nada feito! O posto de controle de Nikkou está fechado!
+192 O posto de controle de Nikkou está fechado!|Não dá para seguir mais ao norte!
+193 Então você quer lutar comigo de qualquer jeito?
+194 Sim. Quero um duelo com o maior espadachim do Japão!
+195 Você não é ruim, mas devia falar menos e treinar mais.
+196 Ca... cale a boca!
+197 Hahaha! Ânimo! Com treino, você tem futuro!|Tenho certeza de que nos veremos de novo!|E aí eu lhe darei uma revanche de verdade!
+198 Espere! Espeeeeere!!
+199 Já cheeeega!
+200 Não se distraia com pensamentos à toa enquanto medita!
+201 Me... mestre?
+202 Estava sonhando?|Sabe, Haohmaru, você já está no Kokain há um bom tempo.|Acho que faz dois anos, na verdade...
+203 E fiquei mais hábil com a espada, não fiquei?
+204 Ficou mesmo...?|Em alguns pontos, você ainda me parece bem ingênuo...|Mas acho que tudo bem. Ho ho ho...
+205 Genjuro anda bem estranho ultimamente...|Por acaso ele comentou algo com você?
+206 Nem parece que alguém tão velho é tão bom com a espada!|Mas sabe que hoje ele passou a mão em mim de novo?!
+207 Que tipo de treino é esse?|O único jeito de ficar mais forte é lutar de verdade!
+208 Muito bem... hora de praticar os meus golpes de cima!
+209 Quem é você?!
+210 O meu nome é Amakusa Shiro Tokisada!|Renasci pela vontade das próprias trevas!|Você está entre os mais fortes do mundo, e é chegada a hora|de fazer bom uso dessa força!|O que me diz?|Não quer me ajudar a refazer este mundo?
+211 Hein?
+212 Procuro guerreiros fortes que me ajudem.|Quem aceitar receberá um poder ainda maior.
+213 Hah! Você adora ouvir a própria voz, hein?|Não vou na conversa de qualquer estranho!|Prefiro ficar mais forte sozinho, obrigado!
+214 Muito bem, então...|Mas verá que os nossos caminhos não são tão diferentes...|...e, quando chegar a hora, o seu poder será meu!
+215 Hahaha... que ridículo!|Por trás dessa pose toda, você deve ser bem burro!
+216 E você é...?
+217 Alguém bem mais forte que o Haohmaru, com certeza!|Se procura guerreiros fortes, por que me ignorar|e escolher justo ele?
+218 Não preciso do seu poder...
+219 Claro que não! Porque eu já sou mais forte que você!
+220 Parece que fomos interrompidos.|Nós nos veremos de novo, Haohmaru!
+221 Espere!
+222 Haohmaru... eu quero o seu poder!
+223 Então... o Haohmaru é mais forte do que eu?|Ridículo!
+224 Genjuro?
+225 Eu não aceito isso!|Venha, Haohmaru!|Vamos ver... quem é o mais forte de verdade!
+226 Genjuro, acalme-se!
+227 Vamos lá!
+228 Patético. E eu pensando que você fosse forte!|Acho melhor mandar você para o Inferno agora mesmo!
+229 Pare, Genjuro!
+230 Você pretende matá-lo?!
+231 Foi uma luta com lâminas de verdade! Só pode acabar em morte!
+232 Pare de dizer bobagens!|Não sei onde aprendeu essas ideias sobre a espada,|mas comigo é que não foi!
+233 A minha força é minha! Não veio de mais ninguém!
+234 Você viu com os próprios olhos como o Haohmaru acabou!|Eu sou mais forte do que ele!|Não há mais nada que você possa me ensinar.
+235 Ainda lhe falta aprender o caminho do espírito!|Você precisa alcançar o espírito de um samurai!
+236 Poupe o seu fôlego...|Dê as suas lições para esse idiota!
+237 Genjuro...
+238 Unnngh...
+239 Não exatamente...
+240 Mestre... aquele homem disse se chamar Amakusa Shiro.|Ele me ofereceu o poder das trevas se eu o ajudasse...
+241 O quê? ...Amakusa?! Poder das trevas?!
+242 Quem diabos é ele?|E que história é essa de poder das trevas, afinal?
+243 Edo?!
+244 Não podemos fugir do poder das trevas...|Em você existe o potencial para derrotar o Senhor das Trevas.|Vá para Edo e fale com Yagyu Jubei!|Tenho certeza de que ele vai nos ajudar.
+245 Jubei... ah, só pode ser brincadeira!
+246 A mansão Yagyu fica em Edo. Agora, vá.
+247 Aqui é tão parado...
+248 Pensando bem...|desde que os demônios apareceram, ninguém mais nos visita.
+249 Escute bem, Haohmaru...|A força vem do empenho e da purificação do espírito.|Fortaleça o corpo, aprimore a técnica|e você alcançará também a força do espírito.
+250 Não sei se entendi direito, mestre,|mas, resumindo, é para eu ir treinar, né?
+251 Bem, sim... mas...
+252 Então vou começar logo aqueles golpes de cima!
+253 E... ei! Eu ainda não acabei...
+254 Genjuro... o que é que você anda tramando?|O treino... e, acima de tudo, o caminho da espada...|não são coisas para se levar na brincadeira!
+255 Ei, Genjuro.|Você quase nunca aparece aqui no salão de treino, né?
+256 O que foi que disse?!
+257 O que foi? Me mostre um dos seus golpes!
+258 ...Tome esta!
+259 É só isso que você sabe fazer?
+260 Isto é perda de tempo...
+261 Gaaaaaaahh!!
+262 Hahahahahaha!
+263 Ge... Genjuro!
+264 Droga! Para onde ele foi?!|Mestre! Mestre!
+265 Hmpf!
+266 Interessante...|Então, deixe-me testar a sua força!
+267 E agora, tolo... Percebeu como você é fraco?
+268 Dro... droga...
+269 Que aborrecimento.|Nós nos veremos de novo, Haohmaru!
+270 Es... espere...!
+271 Isto é o... Droga!
+272 Haohmaru me contou o que houve...
+273 Cale a boca!
+274 Para onde foi aquele desgraçado?
+275 Você não pode vencê-lo, Genjuro!|Alguém como você não tem chance contra tal poder das trevas!
+276 O que foi que disse?
+277 Não tente enfrentar as forças das trevas...|Com a sua inexperiência, o poder demoníaco o consumiria.|Esqueça esse homem que se diz Amakusa!|É melhor deixar isso com Yagyu Jubei, em Edo...|Você devia ficar aqui e cultivar o seu espírito...
+278 Yagyu Jubei, em Edo...|Se eu for até lá, talvez descubra onde está Amakusa!
+279 Genjuro, espere!
+280 Quanto tempo! Que bom ver você com saúde.
+281 Minha nossa! Subiram até aqui, no meio das montanhas?|Se querem ver o sacerdote, ele está no salão de treino.
+282 É raro termos visitas. Ora, se não é @!|Hum... Por acaso veio treinar aqui?
+283 Que pena... mas tudo bem.|Se precisar de alguma coisa, é só dizer.
+284 Bem, se tiver interesse, pode treinar o quanto quiser.>Sim>Não
+285 Então, tente enfrentar estes aqui...
+286 Entendo. Bem, então, boa viagem e cuide-se.
+287 Esplêndido, @! Muito bem mesmo!|Ainda assim, creio que há mais a aprender aqui, não?
+288 Boa viagem...
+289 Hum... foi um pouco demais para você, imagino.|Concentre-se mais e poderá tentar de novo.
+290 Creio que o seu treino aqui está completo, não acha?
+291 ...O velho Yagyu Jubei, é...?|Bem, não adianta ficar pensando nisso!|Melhor fazer o que o mestre disse e ir para Edo...
+292 Amakusa Shiro... Eu juro: você vai morrer pelas minhas mãos!
+293 E aí, Genjuro... está a fim de treinar?|Uns golpes de cima podem fazer muito bem!
+294 Você quase nunca vem treinar mesmo...
+295 Mestre?
+296 Ah... Entendi... Ele me venceu...
+297 Ele lutou com a intenção de matar você.
+298 Já o seu objetivo era completamente diferente...
+299 Vá para Edo, Haohmaru...
+300 Sinto que um grande mal se aproxima...
+301 Ele me venceu?!
+302 Sim, porque você cuidou do corpo e se esqueceu da mente!|Falta-lhe o espírito de um samurai!
+303 Ah, Haohmaru! Hum...|Voltou para treinar um pouco?
+304 Acho que sou um adversário à altura.
+305 Então vamos, lute comigo!
+306 Bem-vindo de volta, mestre Nicotine.|Como estão as coisas em Edo?
+307 Hum... O povo parece muito inquieto...|Temo que seja um mau presságio.|Sinto a presença de demônios por perto.
+308 Ah, não! Espero que fiquemos bem.
+309 E como estão Haohmaru e Genjuro? Como sempre, imagino?|Achei que deixá-los competir um com o outro|ajudaria os dois a melhorar, mas...
+310 Sei o que quer dizer...|Haohmaru é tão alegre e simpático...|mas Genjuro é sempre tão frio...|Não consigo evitar um pouco de medo dele...
+311 Bem, quando os vir, peça que venham ao|santuário principal, por favor.
+312 Si... sim, senhor...
+313 Genjuro...|Normalmente, eu não o teria chamado de volta ao templo.|Mas o seu espírito sempre se inclinou para as trevas...|O mundo está em crise, e a era da espada se aproxima.|Não pensaria em mudar de caminho...?
+314 Hmpf... que piada...
+318 Entendo...
+319 E qual é o seu nome, seu atrevido?
+320 É Haohmaru!
+321 E quem lhe ensinou um estilo tão descuidado?
+322 Cale a boca! Aprendi sozinho!!
+323 Entendi!
+324 Parem com isso! O que isso vai provar?!
+325 Cale a boca! Estou mostrando como treina um guerreiro!|Vamos lá!
+326 Você tem que parar! Este dojo é um lugar sagrado!
+327 Chega de conversa, covarde!!
+328 Levante-se... Haohmaru!
+329 Como eu pensava... não é de você que eu preciso!
+330 Ah, Haohmaru! Você está com boa cara...|O governo anda nervoso com esses demônios à solta...|Agora, só passa pelo portão quem tem permissão.|Desculpe, mas, sem o passe, você não pode passar.|Vai ter que voltar...
+331 O-ora, se não é o Genjuro!|Você não tem passe... então não posso deixar passar...|Tem que voltar! E, por favor, não me mate!|...Hmpf.
+332 Ei, Haohmaru! É raro ver você acompanhado!|O seu passe está em ordem... Quer passar?>Sim>Não
+333 Ge... Genjuro... você voltou.|S-seu passe está em ordem... Quer passar?>Sim>Não
+334 Pelo visto, você já tem o passe. Vai para o Kokain, é?|Posso abrir o portão?>Sim>Não
+335 Ah, está sem passe? Então não posso deixar você passar!|Dá para conseguir um em Edo. Que tal perguntar por lá?
+336 Se encontrar o mestre Nicotine, mande lembranças.
+337 Bem, você é quem sabe...
+338 Não sei o que você procura, mas não faça barulho...
+339 Treinando no Kokain? Ei, você é quem sabe...
+340 Ah, Haohmaru! Você está com boa cara...|O governo anda nervoso com esses demônios à solta...|A segurança apertou ainda mais... então, hã, este passe...|Desculpe... não posso deixar passar. Vai ter que voltar.
+341 O-ora, se não é o Genjuro!|N-não posso deixar você passar com esse passe...|Tem que voltar! E, por favor, não me mate!|...Hmpf.
+342 A notícia já correu... ninguém pode entrar em Edo.|O posto de controle de Takazaki está fechado por enquanto.|Não entendo... O que será que está havendo em Edo...?
+343 Ge... Genjuro! O posto de Takazaki está fechado!|Pela sua cara, algo grande está acontecendo em Edo...|Se esperar um pouco no Kokain, logo vamos abrir.
+344 Vejamos... seu passe está em ordem! Vai passar?>Sim>Não
+345 Ouvi dizer que o país inteiro está infestado de monstros...|É verdade? Daqui para a frente não é nada seguro,|mas, ei, a vida é sua...
+346 A Flor Suprema?|Não vai mesmo procurá-la, vai, Ukyo?|Hum... Bem, por favor, sente-se.
+347 Agradeço. Ouvi muitos rumores ultimamente...|Dizem que a Flor Suprema não passa de um mito.|Contaram-me que o senhor entende do assunto...|...então vim aqui para consultá-lo.
+348 Bem, é claro que a conheço.|Eu mesmo nunca a vi, naturalmente...|mas li sobre a sua beleza nos livros.
+349 Então os rumores são verdadeiros? Ela existe em algum lugar?
+350 Não... ou, pelo menos, não neste mundo.|Já no mundo do além, pode ser outra história.
+351 O que quer dizer com mundo do além...?|(cof)... (cof, cof)...
+352 Você está bem?
+353 Estou... doente. É um mal do peito.|Já vai passar...
+354 Ukyo, você devia descansar.|O que o levaria a procurar a Flor Suprema?
+355 O senhor deve conhecer a luz suave que brilha|sobre as águas. A primeira flor da primavera...
+356 ...Então quer dar a flor a alguém...?
+357 ...Como o lírio-do-vale, é a minha última esperança na vida.
+358 Entendo...|Imagino que essa dama seja mesmo muito especial.|Para você ir colher a Flor Suprema nos portões do Inferno.
+359 ? Inferno?
+360 Eu mesmo não sei muito a respeito... Mas dizem que lá moram|o senhor das trevas e os seus seguidores demoníacos.
+361 E onde eu o encontraria?
+362 Bem...|Talvez nas profundezas da terra ou em alguma ilha deserta.|Não sei dizer ao certo. Se quer mesmo saber mais,|deve falar com Yagyu Jubei...
+363 Quer dizer... o famoso mestre da espada?
+364 O ofício dele lhe deu muito conhecimento|sobre o submundo, em todos os sentidos.|Dizem que travou muitas batalhas contra demônios|perto da mansão Yagyu, em Edo.
+365 Entendo.|Muito obrigado, senhor.|Agradeço por ter me recebido.
+366 Ukyo... O Inferno não é lugar para humanos.|Ninguém jamais voltou de lá com vida.|De que vai lhe servir jogar a vida fora...?
+367 ...Com a minha saúde... não vejo por que temer a morte.|Melhor tentar dar sentido aos meus últimos dias...
+368 ...Entendo...
+369 O quê? Já ouviram falar de mim?|Como veem, sou só um velho aposentado.|Duvido que eu saiba algo que já não saibam.|O quê...? Inferno?|Hum, acho que posso investigar um pouco...|Venham me visitar mais tarde.
+372 Querem perguntar algo ao mestre?|No momento, também sou aluna dele.
+373 Já estão de saída? Cuidem-se.
+374 Estou ajudando a cuidar do mestre.
+375 Já vão, então? Tomem cuidado na viagem.
+376 Haohmaru?!
+377 Pensei que nunca mais ouviria a sua voz... Estou tão feliz...
+378 Sempre vou rezar pela sua volta em segurança, Haohmaru...
+379 O mundo anda tão perigoso ultimamente...
+380 Já terminou o seu treinamento?
+381 Pelo jeito, ainda não...|Por favor, não se preocupe comigo.|Eu sempre... vou rezar pela sua volta em segurança.
+382 Uau, visitas! Que raro.|O quê? Uma Pedra Palenque? O que é isso?|Acho que não sei muito a respeito.|Desculpem a pressa, mas podem voltar outro dia?|Preciso cuidar dos meus estudos. Com licença.
+383 O quê? Já ouviram falar de mim?|Como veem, sou só um velho aposentado. Duvido que|eu saiba algo que já não saibam...|O quê...? Inferno?|Amakusa Shiro ressuscitou?|Bem, tem se falado muito em demônios ultimamente...|Conhecem um grupo chamado Saqueadores?|Usam nomes sinistros, como Ceifador e outros do tipo.|Parecem querer apenas matar o maior número de pessoas.|Acho que são a linha de frente dos demônios.|Será que tudo isso é preparação para algo?|Por favor, voltem outra hora. Talvez eu descubra algo novo...
+384 Yagyu Jubei sabe muito mais sobre o Inferno do que eu.|Parece que tem enfrentado muitos demônios ultimamente.|Conhecem um grupo chamado Saqueadores?|Usam nomes sinistros, como Ceifador e outros do tipo.|Parecem querer apenas matar o maior número de pessoas.|Acho que são a linha de frente dos demônios.|Será que tudo isso é preparação para algo?|Por favor, voltem outra hora. Talvez eu descubra algo novo...
+385 Ambra? Dama Ushiwaka?|Monte Fuji... Edo... Ah, não!|A cidade de Edo é protegida por uma barreira espiritual.|Vocês têm que ir até a fonte desse poder e protegê-la!
+386 Vão para o Monte Fuji...?|Bem, não quero incomodar, mas não se esqueçam|de levar antídoto contra veneno.|A propósito... ouvi dizer que há gente conspirando|abertamente para derrubar o xogunato...
+387 Essa tal Palenque parece cheia de poder divino...|É quase como um recipiente feito para contê-lo.|Ambra? Dama Ushiwaka?|Monte Fuji... Edo... Ah, não!|A cidade de Edo é protegida por uma barreira espiritual.|Vocês têm que ir até a fonte desse poder e protegê-la!
+388 O quê?! O portão do Inferno?|Não sei por quê, mas muita gente tem vindo aqui|perguntar sobre isso.|Algo estranho está acontecendo, mas não faço ideia do quê.|Talvez, se falarem com Yagyu Jubei...|Ah, já o conhecem...?|Por favor, voltem outra hora. Talvez eu descubra algo novo...
+389 Haohmaru! Ora, quanto tempo, hein?|Bem, o que este velho tolo pode fazer por você?|Imagino que continue lutando com todo mundo por aí, hein?|Já falou com Oshizu?|Ela deve estar por perto...|É uma ótima moça, de verdade...|Seria uma pena se você não se casasse com ela.
+390 Ora, se não é Ukyo!|E então, conseguiu achar o portão do Inferno?|Ultimamente, só ouço falar de demônios|aparecendo por toda parte...|Algo está fora de equilíbrio. Como se uma catástrofe|estivesse para atingir o mundo...|Talvez tenha a ver com aquela dimensão terrível.|Você devia mesmo falar com Yagyu Jubei.
+391 Ah, a Pedra Palenque!|Eu a conheço... mas isso me preocupa...|Esperem só mais um pouco... Bananas???|Bem... por que não falam com Yagyu Jubei sobre isso?|Estou meio ocupado com essa história de Palenque.
+392 O que foi que disseram sobre a doutrina de Ambra?|...Dama Ushiwaka?|As... as forças do Inferno começaram a invasão?|Depressa, falem com Yagyu Jubei!
+394 O quê?!|Então encontraram uma demônia chamada Dama Toki?|Hum... talvez ela tenha ligação com Amakusa!|Quando era viva... dizem que carregava uma|estátua de Maria para abrir o caminho para Anjou...|Se forem até lá, talvez descubram mais.
+395 Que bom que estão bem... Pelo que vejo, o espírito de Amakusa|está por trás de todas essas histórias de demônios.|Se vão para o oeste, tomem cuidado.|Parece que os demônios são bem comuns por lá.
+396 Amakusa Shiro...|Diz a lenda que, tomado de rancor, ele amaldiçoou o mundo|quando tinha só dezesseis anos...|Ele busca espíritos poderosos para acompanhá-lo|e grandes espadachins para envolver em poder demoníaco.|Isso me preocupa...|Até o xogunato tem se calado sobre o assunto.
+397 Nas montanhas a oeste de Ise,|há uma aldeia de cristãos...|Se for Anjou, lá podem saber mais do passado de Amakusa.
+398 Estou tentando saber mais das duas mulheres de Amakusa...|Dama Ushiwaka? Não, com certeza não aquela demônia.|Por favor, voltem outra hora.

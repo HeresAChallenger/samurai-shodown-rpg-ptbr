@@ -1,0 +1,381 @@
+1892 Espere, Charlotte! Ah, como essa menina dá trabalho...|Mas, @... poderia vir ao escritório?
+1893 Monsieur Sergio... estou um pouco preocupado com ela.|Se me dá licença...
+1894 Não seria certo deixar uma dama andar sozinha.|Você devia ir atrás dela.
+1895 Ei, Charlotte...|@...? Desculpe, mas pode nos dar um momento?
+1896 Charlotte... acho que entendo o que está sentindo...|Mas não pode deixar @ para trás.
+1897 Hum... devemos contar o nosso problema, Belmont?
+1898 Creio que seria sensato, senhor.
+1899 Talvez já tenham ouvido falar...|mas uma relíquia da nossa casa foi roubada.|Estariam dispostos a encontrá-la e trazê-la de volta?|Como podem imaginar, não pudemos perseguir o ladrão,|dada a situação atual.
+1900 Aceitar a busca?>Sim>Não
+1901 Vão ajudar? De verdade? Oh, que peso me tiram dos ombros!
+1902 Então, @...?|Sei que está sem tempo e detesto incomodar...|mas poderia vir ao meu escritório?
+1903 Era o que eu temia...
+1904 Como devem saber, a rainha dará um baile|no Palácio de Versalhes.|Se acharem a relíquia... poderíamos lhes dar o convite.
+1905 Belmont, isso não lhe cabe! Por favor, não liguem para ele.
+1906 O que me dizem?
+1907 Oh, vão ajudar?
+1908 M-muito obrigado!|Por favor, perdoem a minha indelicadeza!
+1909 Que maravilha!|Eu sabia que podia contar com vocês!
+1910 Preciso mesmo pedir desculpas...|Não queria envolver vocês nesses assuntos.
+1911 Não precisa se desculpar. Família é família.
+1912 Os seus pais são muito gentis...|Também tenho pensado muito no meu pai.
+1913 Sem problema!|Ver você com a sua família me fez pensar.|Principalmente no meu falecido pai.
+1914 Devemos sempre tratar a família com respeito.
+1915 Meu irmão me ensinou a ajudar quem precisa!
+1916 Mudaram de ideia? Então, por favor, falem com o patrão.
+1917 Ah, são vocês...|Decidiram aceitar o meu pedido tolo?
+1918 Qualquer coisa que puderem fazer será bem-vinda.
+1919 Acham que os ladrões se esconderam na velha igreja,|nos limites da cidade...|Obrigado pela ajuda.
+1920 (snif snif)...
+1921 Meu nome é Belmont, mordomo da Casa Corday.|Posso saber o que os traz aqui?
+1922 Heh heh... eu sou do Japão, lá do Extremo Oriente.
+1923 Nasci na terra nevada de Kamuy Kotan...|Mas a nossa jornada começou no Japão.
+1924 Viemos do Japão...!|Mas eu nasci em San Francisco.
+1925 De muito longe, a leste, das ilhas do Japão.
+1926 Ei, Pak Pak... não chamavam de Japão ou algo assim? Uuk?
+1927 Ja... Japão?! Então talvez...|Digam... conhecem uma mulher chamada Charlotte?|É a herdeira da casa e uma grande esgrimista...
+1928 Hum... uma moça valente, de cabelo loiro?
+1929 Quer dizer... aquela bela espadachim loira, não é?
+1930 Ah, já sei! A loira linda, certo?
+1931 Ah... fala da mulher loira, bela e valente?
+1932 A moça bonita de cabelo dourado?|Conheço!
+1933 Eu... eu... oh...
+1934 Que grande notícia! Vou avisar já o senhor da casa!|Por favor, entrem...
+1935 Entendo... vocês querem ficar mais fortes...
+1936 Mas não precisam do poder que tenho para dar.
+1937 Querem a minha ajuda?>Sim>Não
+1938 Muito bem... então tentem enfrentar estes.
+1939 Ahh... querem ganhar força só com o próprio esforço.
+1940 Ah, excelente! Vocês são mesmo fortes!
+1941 Mas não se orgulhem dessas novas habilidades.|Usem-nas com sabedoria e cuidado.
+1942 Voltem quando quiserem. São sempre bem-vindos.
+1943 Mas não há mais nada que eu possa lhes ensinar.|Sigam o caminho escolhido e mantenham o foco.
+1944 Entendo... então Charlotte está bem...
+1945 Ainda viva, apesar de ser tão imprudente...
+1946 Uuf...
+1947 Ah, é mesmo!
+1948 É isso! É a relíquia da família Corday!|Tres bien! Vocês merecem uma recompensa!
+1949 Sabem do baile da rainha? Não receberam convite?|Ah, então podem ficar com o da Casa|Corday.
+1950 Aqui está, então. Façam bom proveito.
+1951 Recebeu o Convite.
+1952 Charlotte... Silêncio...|Depressa, antes que a sua mãe perceba... Venha comigo...
+1953 Pai?!
+1954 Você não pode morrer aqui...
+1955 Cuidem... da minha filha...
+1956 Não sei se dá para dizer que eu cuido dela...|Sua filha luta muito bem... é uma das melhores!|É mais ela que cuida de mim.|Mas não vou deixar que nada aconteça com ela.
+1957 Pode deixar!
+1958 Está tudo bem!|Charlotte é de grande ajuda em uma luta.|Acho que o senhor não tem com que se preocupar.
+1959 Charlotte luta de forma esplêndida e é uma ótima aliada.|Por favor, não se preocupe com ela.
+1960 Como assim, cuidar dela?|Tenho que dizer alguma coisa para ela?|???
+1961 Obrigado por atender ao meu pedido egoísta.|A Casa Corday tem uma longa linhagem de soldados.|O convite da rainha é uma honra...|mas não sou mais o guerreiro de antes.|Por favor, vão ao baile no meu lugar e divirtam-se.
+1962 Perdoem-me... onde eu estava com a cabeça...|Eu...
+1963 ...|Bem, que tal irmos andando, então... bela Charlotte?
+1964 ...|Tudo bem para você, Charlotte?
+1965 Você consegue, Charlotte!|Não pode decepcionar a sua família, afinal.|Temos que acabar com St. Germain!
+1966 ...|Está tudo bem, então? Nesse caso...
+1967 Eu também lembro da minha família! É só vencer St. Germain!|Aí a sua família vai poder ficar tranquila!
+1968 ...|Merci... beaucoup...|@...
+1969 Obrigado por tudo o que fizeram naquele dia...|O senhor da casa está descansando.|Com a relíquia de volta, ele pode relaxar.
+1970 Senhorita Charlotte...|O senhor da casa está descansando.|Tenho certeza de que ele adoraria vê-la.
+1971 Por favor, divirtam-se no baile.
+1972 O senhor da casa está descansando agora.
+1973 Atenção, todos! Que bom ver que estão bem.|O senhor Sergio certamente quer ir...|Mas já não tem a força de vinte anos atrás.|Obrigado por aconselhá-lo! Boa sorte a vocês!
+1974 A família está muito ocupada agora. Tenham paciência...
+1975 Sinto muito... mas devo pedir que não façam isso.
+1976 Senhorita Charlotte, eu imploro, reconsidere!|Ao menos vá ver o seu pai antes!|Por favor... pense nos sentimentos dele!
+1977 Falei demais... Por favor, perdoe este velho.
+1978 Esta cidade vai virar um enorme campo de batalha...|Mas é o meu lar... Nasci e cresci aqui...|Não vou virar as costas para ela agora!
+1979 Todos que estavam aqui saíram. Devem ter ido ao palácio.
+1980 Meu nome é Stroheim. Sou mercenário.|Vim acabar com St. Germain.
+1981 Um baile no Palácio de Versalhes...?|Precisamos nos reunir para discutir a tática.
+1982 Mais alguém sentiu esse tremor, ou fui só eu?
+1983 Com tantos homens bonitos num lugar só...|uma dama só pensa em romance, sabem...
+1984 Quem me dera ir... nem que fosse só para ver a rainha.|Dizem que é a mulher mais linda da Europa!
+1985 Já viram Sir Reiser, dos Cavaleiros da Rosa Branca?|Ele é tããããão lindo!
+1986 Eu... consegui! Toquei no Zwarigani!|Hum? Que armas estranhas vocês têm!|Aqui ninguém sabe trabalhar com elas!
+1987 Fui contra isto desde o começo!|Mesmo quando era só a rainha Victoria...|Mas trazer também a irmã mais nova?|A senhorita Stella não devia estar aqui.|Espero que Sir Sieger logo suba ao trono...
+1988 A rainha dará um baile no Palácio de Versalhes!|Quando será que chega o meu convite...
+1989 Sir Sieger saiu em patrulha.|Com tudo isso, queria que tivesse levado um casaco...
+1990 Sou Victoria, do império Drache Reich.|Sir Sieger, do Leão Vermelho, é o meu marido,|além de Príncipe Herdeiro.|Peço desculpas por esta situação incomum...
+1991 É constrangedor, mas a minha irmãzinha, Stella...|ficou tão curiosa que fugiu para explorar a cidade.|Sieger teve que sair à procura dela...
+1992 Vejo que já foram à pousada.|Príncipe Herdeiro? Sim, é verdade.|Não posso dizer que combine comigo.|Sou um soldado... nasci para a linha de frente.|Victoria só concorda de vez em quando.
+1993 ...!|Desculpem... não costumo falar tanto.
+1994 Procura uma criança perdida, certo? A sua cunhada?
+1995 Victoria disse que você procura a sua cunhada?
+1996 É a sua cunhadinha, não é?
+1997 Refere-se à sua cunhadinha, correto?
+1998 É, ouvi falar da menina perdida.
+1999 Sei que parece grave, mas não se preocupem...|Ela faz isso o tempo todo.|É uma viagem perigosa, e ela não queria vir.
+2000 Mas Sir Sieger, o senhor é o Príncipe Herdeiro!|E também o líder dos seus cavaleiros!|Será que o casamento amoleceu o senhor...?
+2001 Na verdade, tenho pensado nisso ultimamente...|Não me olhem assim! A não ser que queiram briga...
+2002 Haha! Tá, calma... calma lá...!|Acho que toquei na ferida.
+2003 Haha... oh, desculpe.|Dá para ver que a sua esposa significa muito para você.
+2004 Oh! Desculpe... não precisa ficar assim!|Foi só uma piada!
+2005 Perdoe a nossa grosseria.|Talvez nos vejamos de novo.
+2006 Opa, opa, desculpa! Reon! É melhor pedir desculpas!
+2007 ...?|Senti um grande mal vindo daqui pelo portão demoníaco.|Mas não agora que chegamos.|Onde estará o Sino da Alma...?
+2008 Relaxe. Com certeza você vai achar a pista.
+2009 É estranho, não é?|O ar está esquisito... mas também não sinto nada.
+2010 Fica frio, Reon.|Você nunca nos levou ao lugar errado. Não estou preocupado.
+2011 Se você sentiu antes... então deve estar por aqui.|Tenho fé de que você vai encontrá-lo.
+2012 Eu não entendo direito, então só vou atrás de você!
+2013 Precisamos de informações! Cadê aquele mensageiro?!|Que diabos está acontecendo?
+2014 O Palácio de Versalhes desabou mesmo?|Droga... como vamos chegar aos nossos homens agora?
+2015 St... St. Germain fez isso com a ciência das trevas?|Incrível...
+2016 Atenção! Não se deixem enganar por ilusões!
+2017 A Guarda Imperial Romanov inteira foi dizimada lá dentro!
+2018 Assim como os cavaleiros de St. Johannes...
+2019 Então ele tem esse tipo de poder...
+2020 St. Germain tem tanto poder assim...?|Isso é inquietante...
+2021 Inacreditável! Não sabia que St. Germain era tão poderoso!
+2022 Pelo visto, não se pode subestimar St. Germain...
+2023 Todo mundo morreu...? Ih...
+2024 St. Germain, é? Da próxima vez, ele prova o meu aço.
+2025 Os mercenários de Stroheim conseguiram sair!
+2026 Vamos nos juntar aos Templários que sobreviveram!
+2027 Nachtmuzik! Alguma notícia dos Ilusionistas de Lou?
+2028 Ele já mandou na frente os homens que restaram, senhor!
+2029 Bom... nunca subestime um velho soldado do norte...|Certo!|Os Cavaleiros do Leão Vermelho não ficarão para trás!
+2030 Stella! Você está bem?!
+2031 Victoria! Sieger! Me desculpem!
+2032 Você sabe que não deve agir assim, mocinha!|Mas que bom que não se machucou.|Desculpe por todo o trabalho que demos, @.
+2033 De fato... não sei como poderíamos agradecer.
+2034 Heh heh... não precisa, de verdade.|Aliás, Sieger, o que foi aquela luz estranha?
+2035 Não foi nada... nem esperávamos encontrá-la.|Mas, mais importante, o que aconteceu?|O que foi aquela luz...?
+2036 Não foi nada. Faz parte do trabalho!|Estou mais preocupado com aquela luz estranha.
+2037 Por favor... não foi nada.|Mas algo me inquieta... o que foi aquela luz?|Seria...?
+2038 Não precisa se preocupar!|Mas o que foi aquele clarão todo?!
+2039 Parece que St. Germain fundiu magia e ciência.|O resultado é uma arma mortal...
+2040 Temos que mudar a nossa tática... Nachtmuzik!
+2041 Senhor!
+2042 O que pretende fazer agora, @?
+2043 Acho que vamos avançar por conta própria...
+2044 Vamos tentar achar St. Germain...
+2045 Acho que vamos tentar um ataque separado.|Um grupo pequeno pode passar despercebido.
+2046 Creio que agiremos por nossa conta.|Se pudermos confirmar onde está o Sino da Alma...
+2047 Eu vou com Reon.
+2048 Faremos uma segunda ofensiva, independente.|St. Germain tem que ser detido!|Boa sorte, Sir Sieger!
+2049 Muito bem... ao campo de batalha!
+2050 Muito... muito obrigada...!|É... é bom vocês voltarem inteiros!
+2051 Pode ficar tranquila...! Heh heh... espere só.|Vamos nos juntar a Sieger e limpar tudo num instante.
+2052 Obrigada! E não se preocupe... Vamos ficar bem!
+2053 A justiça sempre vence no fim! Não se preocupe, princesa.
+2054 Não precisa se preocupar...|Tome cuidado você também, pequenina.
+2055 Deixa comigo! Eu nunca desisto!
+2056 Ficaremos... obrigado!
+2057 Esta é a fortaleza de St. Germain...|Apareceu bem onde ficava a igreja!
+2058 Foi assim que os demônios conseguiram entrar.|Ninguém imaginou que teriam tecnologia do lado deles.|St. Germain está lá dentro! Temos que revidar antes que|ele use aquela arma de novo!
+2059 Hum... não há tempo a perder! Avante!
+2060 Sou Belmont, mordomo da casa.|Posso saber o que os traz aqui hoje?
+2061 Perdoe a intromissão... mas esta é a residência Corday?
+2062 Sim... desejam algo?
+2063 Ouvimos na cidade que vocês foram roubados há pouco.
+2064 E... entendo... não sabia que o boato tinha se espalhado.
+2065 Este não é o lugar certo para falar disso...|Por favor, entrem.
+2066 Ah, Belmont. Algum problema? Quem são as visitas?
+2067 Ah, que tolice a minha... Ainda não perguntei seus nomes.
+2068 Meu nome é Reon...
+2069 De onde tirou que sou seu companheiro?
+2070 !|Bem, você não parecia que ia dizer alguma coisa!
+2071 Se me permitem interromper...
+2072 Ah, é claro.
+2073 Na verdade, trata-se da relíquia da família do senhor.|Talvez esta boa gente possa nos ajudar.
+2074 Mais gente querendo favores...
+2075 Bem... tenho vergonha de dizer que ele tem razão.|É uma pena... mas vamos tentar assim.|A rainha Antonieta dará um baile aqui perto,|no Palácio de Versalhes.|Recebemos um convite formal por escrito.|Poderíamos dá-lo a vocês como pagamento...
+2076 Então, o que acham de Paris? Se gostarem, fiquem o tempo|que quiserem!
+2077 Bonjour! Bem-vindos a Paris, bons viajantes!|O baile vai começar em breve...|Mas acho que isso não é da nossa conta.|Vejamos...
+2078 Oh, céus... mas é a nossa senhorita Charlotte!|Já visitou a casa da sua família?|Se quiser descansar aqui primeiro, claro...
+2079 Não quero.
+2080 Entendo...|Por favor, perdoe o meu atrevimento.
+2081 Estarei aqui, se um dia mudar de ideia.|Volte sempre.
+2082 Sejam bem-vindos, Reon e Genjuro...
+2083 Olá...! Bem-vindos à melhor hospedaria de toda Paris!
+2084 Ah! É isto! É a relíquia da nossa família!|Tres bien! Não tenho palavras para agradecer.
+2085 Pois bem... como combinado, aqui está o convite.|Divirtam-se.
+2086 Se me permitem... de que terra vocês vêm?
+2087 Do Japão, lá no Extremo Oriente.
+2088 Ah, então conhecem uma espadachim chamada Charlotte?
+2089 Receio que não... Sinto muito...
+2090 E... entendo...
+2091 O que tem ela?
+2092 Ela é... minha filha.|Disse que ia partir para eliminar os demônios...|Sabíamos que ia ao Japão, e nada mais.
+2093 E o senhor está preocupado com ela.
+2094 E com razão, eu garanto!|Está na idade de começar a ter filhos...|Mas insiste em ser soldado!|E é a minha única filha...|Mas com que idade um filho deixa de ser um bebê?|Quando os pais devem aprender a soltar?
+2095 Oh, perdão... pensar nela me emociona.|Desculpem a indelicadeza...
+2096 Terminamos aqui?|Se sim, é hora de ir.
+2097 Genjuro... e os seus pais, meu bom senhor?
+2098 ...|Não tenho.
+2099 Reon, se vir a minha filha, por favor, diga...|que a mãe dela está preocupada.
+2100 Charlotte...
+2101 Genjuro... você não tem pais mesmo?
+2102 E daí?
+2103 Não... não é nada... É que os meus também se foram.|A vida toda, meu único propósito foi derrotar Mizuki.
+2104 Heh... pais.|Os meus morreram pelas minhas mãos...
+2105 Espera, o quê?!
+2106 Heh... nada...
+2107 Victoria me disse que vocês vinham me ver.
+2108 Não se ache tanto...
+2109 Ahh! Hã... ah, sim!|Como vai a busca pela menina?
+2110 ...|Ela dá trabalho às vezes, mas não se incomodem.|Faz isso o tempo todo...|Ela nem queria vir nesta viagem, para começar.
+2111 Bem feito, quem manda trazer criança para a guerra... heh.
+2112 Sir Sieger, acho melhor irmos andando.|Falamos com o senhor mais tarde...
+2113 Bah... então as suas habilidades chegaram ao limite?
+2114 Não foi isso que eu quis dizer!
+2115 Então ande logo e ache o Sino da Alma!
+2116 Já entendi, tá?!
+2117 Que bom ver que estão bem...|Devo uma a vocês por ajudarem Stella.
+2118 Não me agrada dever um favor a um homem como você.
+2119 Dever...? Ora, então...|Que tal me entregar a mulher?
+2120 Ah, é você...|É pedir muito, mas...
+2121 Desgraçado! Olha essa boca! Ou então...
+2122 Ora, ora... ou então... o quê?
+2123 Querido, pare, por favor! Foi ele que salvou Stella!
+2124 Mas ele... grrr...
+2125 Por favor, desculpe o meu marido...|Em nome dos dois, obrigada por ajudar a minha irmã.
+2126 ...|Hunf...
+2127 Sir Sieger... senhora Victoria...|Também peço desculpas pelo meu companheiro...|Mas preciso perguntar: o que foi aquela luz?!
+2128 Esta igreja é mal-assombrada...
+2129 Au! Au au!
+2130 Oh, Belmont... que bom que ainda está aqui.
+2131 Se... senhorita... Isto é mais do que eu mereço!
+2132 Onde estão a mãe e o pai?
+2133 Eu matei a minha mãe... não que importe. E você?|Ela aparece nos meus sonhos desde que chegamos aqui.|Que idiotice...
+2134 Hummm? O que você disse...?
+2135 Stella é a irmã mais nova da minha esposa, Victoria...|Uma das herdeiras de Drache Reich...
+2136 Agradeço a sua ajuda...|Tenho certeza de que o falecido imperador seria grato.
+2137 Merci!
+2138 $0 GP para passar a noite. Querem ficar?>Sim>Não
+2139 Bonjour! Gostariam de comprar escargot?|360 GP a porção...>Sim>Não
+2140 Nada me alegra tanto como ver alguém gostar da minha comida!
+2141 A aparência assustou vocês?
+2142 Sinto muito... mas não cabe mais nada!
+2143 Bonsoir! Hoje temos sanduíche de croissant!|São 30 GP a porção... aceitam?>Sim>Não
+2144 Bonsoir! Hoje temos pão francês fresquinho!|10 GP a porção... aceitam?>Sim>Não
+2145 O pão francês é uma delícia, não é? Voltem sempre! Recuperou|um pouco de HP.
+2146 O dinheiro não dá? Que pena.
+2147 Voltem sempre.
+2148 Está trancado.
+2149 Já terminaram...?
+2150 Eu... ainda não estou pronta para ver todos.|Vou esperar aqui. Vão vocês dois na frente...
+2151 Devolveu a Relíquia Corday.
+2152 Mui... muito bem... preciso procurar Stella.|Neste momento, Paris é um campo de batalha...|É perigoso deixá-la sozinha por aí.|Então, se me dão licença...!
+2153 Muito bem... preciso procurar Stella.|Disseram que os samurais do Japão tinham alma nobre...|Mas com licença... eu já vou.
+2154 Ah... calma!|Issoooo... Você foi um bom menino, Balman?
+2155 Oh... oh, céus... Se... senhorita Charlotte?!|Meu Deus! A senhorita Charlotte voltou para casa!
+2156 A casa está muito ocupada hoje...|Talvez possam voltar em outra hora.
+2157 O qu...?! Isso é...?|Com licença, mas de onde vocês vêm...?
+2158 Ei... o que foi?|Tudo bem, amigo?
+2159 Hum... o senhor está bem?
+2160 O que houve? O senhor está bem?
+2161 Algum problema, senhor?|Também está doente?!
+2162 O que foi, moço?! Se machucou?
+2163 Gostoso, não é? Feito na hora! Recuperou um pouco de SP!
+2164 Sir Lou... o senhor conhece os Sinos da Alma?
+2165 Muitos guerreiros do mundo todo estarão reunidos no|Palácio de Versalhes... talvez nos vejamos lá.
+2166 Hum... entendo.|Vou falar com eles.
+2167 E o meu companheiro aqui é Genjuro.
+2168 Ah, qual é, Charlotte... Não seja tão teimosa!
+2169 Charlotte... acho que pode se arrepender dessa teimosia.
+2170 Charlotte...!|Não devia ser tão teimosa.
+2171 Senhorita Charlotte...|Não acha que pode se arrepender de tanta teimosia?
+2172 Ei... Charlotte, vai...|Deixa de ser teimosa...
+2173 ?!|Eu... eu não estou sendo teimosa...
+2174 Ah, para com isso!|Não acredito que você voltou só por causa de uma velharia!|Devia entrar lá de cabeça erguida!|Estou certo ou não estou?
+2175 Não me entenda mal...|Recuperar a relíquia da família é uma causa nobre.|Mas não acha que deve ao menos um sorriso a eles?|Eles adoram você e têm orgulho. Então, vamos!
+2176 Hahaha! Sem problema!|Vem, vamos devolver o tesouro e surpreender os seus pais!
+2177 Você voltou até a sua terra natal...|Devia ao menos aparecer para a sua família...|Eles ainda estão aqui por você... dê valor a isso.
+2178 Assim não dá! Você tem que ser boazinha com a família!|Vive enfrentando demônios e monstros...|E tem tanto medo assim dos seus pais?!|Vem! Eu vou com você, tá?
+2179 Sabe, Haohmaru... às vezes você é um chato insistente.
+2180 Tem razão, Nakoruru... Está bem, vamos.
+2181 Ha... acho que tem razão. Merci, Galford.
+2182 Tem razão, Ukyo... vamos.
+2183 Heh... está bem, Cham Cham. Você é uma boa menina.|Vamos, então... e com cara de coragem para o meu pai!
+2184 Senhor! Todos os comandantes já receberam as ordens!|Leões Vermelhos, avante!
+2185 Magia e ciência juntas para criar armas?|Maldito St. Germain! Não sabia que o Sino fazia isto!
+2186 O Quinto Regimento avança ao norte do palácio!|Preparem-se para o ataque inimigo!|Nachtmuzik, você segura o oeste!|Meu regimento lidera, com o apoio de Lou!|Avante!
+2187 Sim, senhor!
+2188 Quê... Não pode ser... bem como pensei!
+2189 O que foi, Reon...?|Ei! É um Portão Demoníaco!
+2190 O que foi...? Oh...|O que um Portão Demoníaco faz aqui?
+2191 Ah, não! Reon, é um Portão Demoníaco!
+2192 Hum...? Isso é... um Portão Demoníaco!
+2193 Hein? Quê?! O que foi, Reon?|Ei! É um Portão Demoníaco!
+2194 Hum...? O que...|Um Portão Demoníaco...!
+2195 O caminho para o próximo Sino da Alma está aberto...|Mostre o caminho.
+2196 Uau, bebi demais! Estou quase cheio!|O saquê daqui é esquisito, mas não é nada mau!
+2197 Acho que comi demais...
+2198 Digam a Lou que agradeço!|Não comia tão bem desde que saí de San Francisco!
+2199 Aquele tal de... vinho... estava delicioso.
+2200 Nossa, Reon, estou cheia! Não aguento mais nada...
+2201 De fato... nunca comi uma refeição tão boa...|Pena termos que correr, mas há trabalho a fazer.|Vamos achar o próximo Sino da Alma!
+2202 (suspiro)... Bebida. É sempre assim...|Vamos, Genjuro! Mizuki não vai se matar por nós!
+2203 Avante, bravos guerreiros!
+2204 Valeu! A gente agradece! Fiquem bem!
+2205 Muito obrigada! Fiquem bem!
+2206 Obrigado! E continuem lutando pela justiça!
+2207 Muito grato... e com isso...
+2208 Obrigada! A gente também vai continuar firme!
+2209 Obrigada... e adeus.
+2210 Deixem a cidade conosco.
+2211 Ei, Charlotte... tudo bem?
+2212 Charlotte...? Tem certeza disto?
+2213 Vamos indo, Charlotte?
+2214 @! Por favor, esperem! (puf, puf)...
+2215 Stella! Você fugiu de novo?
+2216 Senhorita Stella! Andou aprontando de novo...?
+2217 Stella...! Ora, vamos...|Você não devia sair sozinha.
+2218 ...! Você não devia fugir sozinha de novo...
+2219 O que foi, Stella? Veio sozinha de novo?
+2220 Você de novo! Nunca faz o que mandam?!
+2221 Genjuro! Enfim... Stella...|Você sabe que não devia sair sozinha...
+2222 Desculpem!|Mas eu não podia deixar vocês irem sem agradecer...|Muito obrigada... por favor, cuidem-se!
+2223 Pode deixar, menina. Mande lembranças minhas à Victoria!|E cuide do Sieger!|Ele pode sair atrás de Mizuki a qualquer momento!
+2224 Sim... e mande lembranças à rainha Victoria.|E, em troca, fique de olho no Sieger por mim, tá?|Ele pode sair à caça de Mizuki a qualquer momento.
+2225 Pode deixar... e mande um oi à rainha Victoria por mim.|Ah, e fique de olho no Sieger!|Não deixe ele fazer nenhuma loucura por causa de Mizuki.
+2226 Sim... e, por favor, dê lembranças minhas à rainha Victoria.|Cuide também do Sieger... temo que faça uma loucura.
+2227 Tá! Diga tchau por mim para todo mundo também!|E cuide bem do Sieger!
+2228 Não preciso da sua gratidão...
+2229 Mande um oi à rainha Victoria por nós! E cuide do Sieger!|Ele parece bem teimoso.
+2230 Pode deixar! E calma... ele obedece à esposa mais do que parece.
+2231 Hah! É, eu percebi!
+2232 Haha... sim, tive essa impressão...
+2233 Hahaha! É, eles formam um belo casal!
+2234 Se nenhum dos dois se importa, não há mal nisso.
+2235 Ahhh, tá! Entendi... mas por que ele obedece?
+2236 Hah! Que patético!
+2237 Deem o melhor de vocês!
+2238 Oh, @!|Sieger partiu para seguir vocês...
+2239 Vocês o viram...?
+2240 ...Claro.
+2241 Si... sim...
+2242 Vimos...
+2243 Hum... é, vimos.
+2244 É... vimos ele.
+2245 Onde ele está agora...?
+2246 Majestade...
+2247 Ainda está lutando! A senhora sabe como ele é teimoso...|Duvido que volte antes que Mizuki seja derrotada...
+2248 Entendo... bem, é a cara dele.|Só fico feliz que esteja bem.|Se por acaso o virem de novo, digam a ele...|que a esposa está pensando nele.
+2249 Ah, Lou!
+2250 Haha... não é bonito sair de fininho assim.|Deixem ao menos que eu me despeça.|Além disso, há mais gente querendo falar com vocês.
+2251 Pretendemos voltar para a Finlândia...|Talvez possamos desfazer o estrago pela Europa.|Tomara que esta luta ensine a loucura da guerra.|Mas somos apenas humanos, afinal...
+2252 Paris está em paz de novo... A Europa toda lhes deve isso.
+2253 Sieger...
+2254 A relíquia dos Corday foi devolvida em segurança!|Ainda bem!
+2255 Ouvi que acabaram com os ladrões... mas será?
+2256 Um quartel-general é um alvo certo!|A cidade pode estar fortificada, mas como relaxar?|Isto é um absurdo!
+2257 Demônios?!|E eu que acabei de fazer toda a limpeza!
+2258 Agora posso limpar sem ser interrompida.|A paz é uma coisa maravilhosa...
+2259 Oi... eu sou o Cardin! E este é o meu cachorro, Balman!
+2260 Sergio parece tão aflito... tudo por causa da relíquia.|Queria que entendesse que ele é mais importante...
+2261 Charlotte é um amor, mas preocupa muito a família.|Sei que ela pensa na relíquia, mas devia mesmo|dar atenção ao senhor Sergio...
+2262 Há muita gente como vocês no Japão?|Eu me preocupo com Charlotte...
+2263 Por favor, recuperem o tesouro da família...
+2264 Como será lutar contra um demônio?
+2265 Uau! Vocês... recuperaram!
+2266 Muito bem, Charlotte!
+2267 Prefiro ir a um torneio de esgrima do que a um baile!
+2268 Achei que fosse um terremoto...|Aí vi aquela luz vindo da igreja...|Os demônios começaram a atacar?!
+2269 Grrrr... au au!
+2270 Ei, Charlotte... quando você vai voltar para casa?|Vou mandar cartas por pombo-correio! Trate de responder!
+2271 Minha irmã recebeu a minha última carta... O pombo-correio da|Casa Corday é muito bom no que faz!
+2272 Ah, eu me lembro de vocês... Fiquem à vontade, por favor.

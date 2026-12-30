@@ -1,0 +1,421 @@
+3076 Ainda insistem nessa missão de tolos? Insetos patéticos.|E com isso me insultam também! Isso eu não posso tolerar!
+3077 Agora entendo... que espíritos magníficos vocês têm!|Só por isso chegaram tão longe.|E entendo por que me mandaram cuidar de vocês!
+3078 Pela vontade da grande Mizuki, eu invoco Agou...|Liberte-se da sua prisão em Izumo e venha a mim!
+3079 Espera, Agou? A coisa vermelha que meu mestre petrificou?
+3080 Agou...? Izumo?|O demônio que o mestre Nicotine transformou em pedra?
+3081 Agou...? Izumo?|O demônio que o seu Nicotine transformou em pedra?
+3082 Agou...? Izumo?|O demônio que o velho gagá transformou em pedra?
+3083 Quer dizer que você pode reverter o feitiço?!
+3084 Ha ha ha ha... não é aqui que isto acaba!!
+3085 Juntos ou separados, vocês não são a verdadeira ameaça!
+3086 Cuidado!
+3087 Certo! Vamos!
+3088 Fiquem alertas!
+3089 Hah...!
+3090 Ouça meu chamado, Agou... venha a mim!|Venha ao Templo Negro!
+3091 Alto lá! Não posso deixar você passar assim!
+3092 Você não pode fazer o que bem entende!
+3093 Não vou deixar você à solta por aqui!
+3094 Alto lá! Não pode sair por aí fazendo o que dá na telha!
+3095 Vejamos...
+3096 Você consegue?
+3097 Bizuki... me dê forças!
+3098 Você consegue fazer isto... sem ajuda...?
+3099 Vai tentar...?
+3100 @!|Use o Sino de Prata... Aquele que deixei no templo!
+3101 ...!! Hion? Certo, entendi!|Iaaaahhh!!!
+3102 ...! Hion? É mesmo!|Vou tentar!!
+3103 ...! Hion? Hion, é você? Certo, acho que entendi!|Vamos lá!
+3104 ...! Hion? Tá, entendi! Vamos lá!|Iaaaaaahhhhhhh!!!
+3105 ...!! Hion...? Eu compreendo...!|Muito bem!
+3106 ...! Hion?! Entendi... Quer que eu use o Sino de Prata?
+3107 Com o toque deste sino...|que a minha vontade...|seja feita!!
+3108 Com o toque destes sinos...|que a minha vontade...|seja feita!!
+3109 @!|Derrote Mizuki! Nosso destino está em suas mãos!
+3110 Vai desfazer a petrificação?!
+3111 Está tudo bem?!
+3112 Você está bem?!
+3113 Você está bem?
+3114 Estão todos bem?
+3115 Essa foi por pouco...
+3116 HP e SP totalmente recuperados!
+3117 O que é isto?|Eu não esperava trazer o monge junto!
+3118 Mestre!!
+3119 Mestre Nicotine!
+3120 Seu Nicotine!
+3121 Velhote!
+3122 O que significa isto?!
+3123 Ele foi invocado de Izumo para cá!
+3124 Ele foi invocado de Izumo para cá!
+3125 Ele foi trazido de Izumo por magia!
+3126 Ufaaaa... puxa, como as minhas costas estão duras!
+3127 Então, pelo jeito, isto deve ser Osorezan...|Hum? Ah... Vocês passaram por maus bocados, não é?|Sim, vejo que o seu espírito foi muito bem temperado!
+3128 Rrrggh...?! Hã? Humaaanoss!!
+3129 ?! O Templo Negro? Onde estão os Sinos... e Mizuki?
+3130 Agou!
+3131 Ahhh! Ungou!
+3132 Enfim, a grande Mizuki vai mudar o mundo...
+3133 A ambição de dois séculos atrás! Nosso poder ajudou?|Cometi um erro tolo, e uns humanos me atrasaram...|Espere... que fedor é esse...? Nojento e familiar...
+3134 Sim... logo não passarão de comida! Venha, meu irmão!
+3135 Somos os mais fortes de todo o Inferno, humanos!|Vejam a nossa verdadeira forma... e desesperem-se!
+3136 Nós... somos... Aungou!
+3137 Negação Demoníaca!!
+3138 É ele! Ele me paga pelo que fez em Izumo!|Vou arrancar a carne dos ossos dele!
+3139 Ora, ora... acho que quero entrar nesta briga!
+3140 Entreguem suas almas à grande Mizuki!|Ao Sino da Alma...!
+3141 Então chegou a hora...|Quando eu era rapaz... enfrentei a forma espiritual de Mizuki.|Digamos apenas que... não terminou muito bem.
+3142 A hora das palavras... já passou!
+3143 Fui eu que escolhi isto!|É, comecei só querendo testar a minha habilidade...|Só queria rivais fortes... mas não vou deixar barato!|Mizuki não é só um demônio! É um monstro! Tem que morrer!
+3144 Foi isto que escolhi!|As florestas choram... A Terra grita... O povo sofre...|E Mizuki é a causa de tudo.|Eu sou uma sacerdotisa da Natureza!!|E Mizuki tem que pagar!
+3145 Eu luto pela justiça, cara! E está tudo bem!|Vou derrubar Mizuki... custe o que custar!
+3146 Aham!! Não aguento aquela velha esganiçada!|Sei que ela é muito má, mas vou ficar bem, vovô!|Fiquei bem mais forte desde a última vez!
+3147 Este é o caminho que escolhi trilhar...|É verdade que parti em busca da Flor Suprema...|Mas isto deve vir primeiro!|Mizuki não pode continuar viva...
+3148 Bah... Você é que era fraco demais para isto, velhote...|Só quero um pouco de diversão...|Acredite, não tem nada a ver com você.|Agora, saia da frente!
+3149 Bem... esta é a última ajuda que poderei lhes dar...
+3150 Valeu, cara!
+3151 Muito grato...!
+3152 Quem pediu a sua ajuda...?
+3153 Oh, céus! Espere!
+3154 Todos os seus sonhos... terão o seu fim agora!
+3155 Ahahahahahahahaha!|Agora, provem o ódio que escorre do próprio Inferno!
+3156 Eu sou Rashoujin Mizuki...|e guiarei este mundo sem rumo à ruína completa!
+3157 @! Mizukiiiiiii!!
+3158 Hum...? Humanos? Aqui, no Templo Negro?!
+3159 Não sou um humano qualquer!|Este samurai veio de muito longe para acabar com você!|Então, espero que esteja pronta!
+3160 Foi a mão da Mãe Natureza que me trouxe até aqui...|Você vai conhecer a ira dela e o espírito samurai!
+3161 Não sou um humano comum!|Vim devolver a paz ao mundo, em nome da justiça!|Tenho o espírito de um samurai e vou destruir você!|Prepare-se para morrer!
+3162 Não sou uma humana normal!!|Sou samurai... mais ou menos! Vim bater em você com Pak Pak!|Prepare-se para morrer!
+3163 Creio que verá que sou mais do que alguém comum...|Sou um samurai... e viajei muito para matá-la!|Prepare-se para encontrar o seu destino!
+3164 Vai ver que não sou nada comum, monstro...|Enfim, já que vim até aqui... vamos começar!
+3165 Ohhh, céus! Um samurai!|Que espírito forte... para destruir os meus Sinos da Alma!|Que prazer me dá a sua vinda! Um prazer enlouquecedor!!|Hahahahahaha!!
+3166 A sua vida tem que acabar... pelas minhas mãos!|É... é para isto que a minha lâmina existe!
+3167 Mizuki! Hora de morrer!
+3168 Mizuki! Hoje você morre!
+3169 Mizuki! Você está morta!
+3170 Mizuki! Lute comigo!
+3171 Que beleza! É como se eu tivesse cultivado as suas almas!|O medo e o desespero serão ainda mais doces de colher!
+3172 Rrraaaggkk!! Malditos! Como pude perder para humanos?|Não... não...! Não pode ser...!
+3173 Vocês fizeram bem em me derrotar...
+3174 Raaaaakikikikiaa!! Impossível!|Vocês vão pagar por isto, seus miseráveis!!
+3175 É aqui que tudo acaba!|Minha vida me trouxe a este momento... em que mato você!
+3176 Hahahahaha! Vocês já estão no Inferno!|Jamais poderão vencer!
+3177 Hahaha! Os Sinos juntaram tanta morte e desespero...|Até dos demônios que vocês mataram sem piedade...|Como eu esperava...!
+3178 Lembrem-se de quantos vocês mataram!!|Ouçam agora os gritos de dor e tormento!!|Morraaaaaam!!!!!!!!
+3179 Eu esperava por você... @!|As minhas preces... pela sua própria alma...
+3180 Ter tanta bondade e tanta força...!
+3181 Um espírito afiado como uma navalha!
+3182 Eu sabia que este dia viria... Esperei duzentos anos!
+3183 Muito... obrigada... Quem dera pudesse retribuir!
+3184 Incrível! Gheeyaaaahhh!!|Mas... é magnífico! Este... espírito é seu, humano?!|Como pode crescer ainda mais?! Yeeeaaaggggkkhh!|Daria uma bela oferenda ao meu Senhor das Trevas!
+3185 Seu... Senhor das Trevas?
+3186 Do que está falando?!
+3187 Aarrrgghhaahaha!! Ódio... desespero... terror...|Vocês jamais entenderiam... mas lembro o dia odioso...|As trevas que me envolveram quando criança...
+3188 Heeeeeaaaaakkkk!! Há mil anos... um pacto...|Eu era fraca... e ele me abraçou e me fez sentir segura!
+3189 O mal preso na escuridão... O Senhor das Trevas, Ambrosia!
+3190 Silêncio! Aceite o seu destino, criatura!
+3191 Hahahahahaha! Agora, humanos tolos!|Vejam os últimos momentos de um espírito neste mundo!!
+3192 Aaaaggghhh!
+3193 Mas o que...?!
+3194 O que é isto...?!
+3195 O que é isto?!
+3196 O que está havendo?!
+3197 O que houve?!
+3198 Isto... isto é o Inferno...?!
+3199 Enquanto houver medo no coração dos homens... eu viverei.
+3200 Mizukiiiii!!!
+3201 Você já era, Mizuki!
+3202 A sua morte chegou, Mizuki!
+3203 Hora de morrer, Mizuki!
+3204 Lute comigo, Mizuki!
+3205 Você está morta, Mizuki!
+3206 Eu vou matar você, Mizuki!
+3207 Que delícia...|A sua alma dará o melhor dos medos e desesperos...|Pode vir, então!
+3208 Todos os seus sonhos acabam agora!
+3209 Obrigada... Quem dera eu pudesse retribuir!
+3210 Reúna as suas forças...|Destrua os Sinos da Alma...|E então poderá derrotar Rashoujin Mizuki...|Eu... estarei esperando...
+3218 Hah hah hah... isso... quero sentir o seu desespero...|É tão... tão... doce...!
+3219 Suas almas são bem fortes, para ainda desafiar Mizuki!|Impressionante! Mas agora essas almas são de Ungou!
+3220 E vocês nem compreendem o poder dos Sinos da Alma...|Muito menos o que fazem pela senhora Mizuki... que piada!
+3221 Eu ordeno, Sinos profanos: deem-me poder!
+3222 É o humano que me prendeu!
+3223 Fiquem sempre atentos!
+3224 Perdoem a intromissão neste momento crucial!|Fiquem um instante na minha companhia antes de seguir!
+3225 Provem o desespero que fará do mundo um Inferno!
+3226 Que se cumpra o pacto de mil anos atrás!
+3227 Ninguém sai daqui vivo!
+3229 Malditos... malditos sejam todos os humanos!|Urrrrggggyaaaaaarrrrrhh!!
+3230 Bizuki...?|Acho que fiz você esperar.
+3231 Bizuki! Estou aqui, como prometi!
+3232 Bizuki...?!
+3233 Senhora Bizuki...?
+3234 Bizuki...?
+3235 Ora, ora...|Tenho que admitir, admiro a sua persistência...
+3236 É isso, Reon! Vamos acabar com isto!
+3237 É isso, Reon! Vamos acabar com isto de vez!
+3238 É isso, Reon! Ponhamos fim a isto de uma vez por todas!
+3239 Acho que isto quita todas as dívidas de 200 anos atrás!
+3240 O que foi que disse?!
+3241 Como assim?!
+3242 Reon...|Eu contei que conheci um dos seus ancestrais...
+3243 Reon...|Acho que contei que conheci a avó da sua avó...|Hum, acho que contei...
+3244 Reon...|Creio ter lhe contado que conheci um dos seus ancestrais...
+3245 Ela me disse...|Mesmo que ela não pudesse derrotar Mizuki...|o dever passaria ao filho... e ao neto...|Até que um dia, um deles quebrasse o ciclo...
+3246 Ela me disse...|Mesmo que não conseguisse acabar com Mizuki...|ia ensinar aos filhos, e os filhos aos filhos deles...|Hum... até que um dia, um deles conseguisse...
+3247 Mas está tudo bem...|Que tal acabarmos com Mizuki... por ela!
+3248 Por ela... temos que matar Mizuki!
+3249 Mas está tudo bem...|Podemos acabar com Mizuki... por ela!
+3250 Mas não tem problema!|Se a gente matar Mizuki, todo mundo ganha!
+3251 Por ela, e por mais ninguém... Mizuki deve morrer!
+3252 . . . Com certeza!
+3254 I-isso é...!!
+3255 Ah... deixa para lá...
+3256 Nada no mundo é tão teimoso quanto uma mulher...
+3257 Quê...? Está falando de Mizuki?
+3258 Obteve o Sino de Prata!
+3259 Não paro de sentir que estou esquecendo algo...
+3260 Que estranho... acho que estou esquecendo algo...
+3261 Tenho a estranha sensação de estar esquecendo algo.
+3262 Tem algo aqui...
+3263 Algo se aproxima...
+3264 Tem alguma coisa aqui!
+3265 Está se aproximando...
+3266 Este lugar é... meio esquisito...
+3267 Heh... isto deve ser interessante.
+3268 Aonde a senhora Bizuki for, devemos segui-la e lutar!
+3269 @... ainda tem dúvidas quanto a isto?
+3270 Muito bem... vamos continuar.|Há um demônio poderoso em algum lugar aqui...
+3271 Uau, você impressiona em uma luta!|Acho que não é tão ruim assim, afinal!
+3272 Ggggg... Eu... também... começo a gostar... de você...
+3273 Você conquistou até Haon! Haha! Não é pouca coisa!
+3274 Grgg... se eu fizer o bem na vida, viro humano!
+3275 Haon tenta fazer o bem para ganhar uma alma humana...|Ele tem se esforçado muito para isso!
+3276 Que legal! Prazer em conhecer vocês dois, então!
+3277 Sim... é um prazer conhecer vocês dois!
+3278 Tá! Prazer em conhecer vocês também!
+3279 Hahaha! Acho que a Poppy concorda!
+3280 De fato... é bom conhecer vocês dois...
+3281 Legal! Muito prazer, vocês dois!
+3282 O Pak Pak também acha!
+3283 Vêm mais por aí!
+3284 Outro demônio!
+3285 Mais um!
+3286 Nosso trabalho aqui ainda não acabou!
+3287 Ack! Mais um?!
+3288 Mais um...
+3289 A caverna está desabando! Temos que sair daqui!
+3290 É um demônio de quem a senhora Bizuki tirou a maldição...|Ele é bem mais doce do que parece!
+3291 Eu? Bem... pode-se dizer que sou a guardiã de Haon!|Muito prazer... formalmente.
+3292 Esta é a área de treinamento dos Caffeine...|Um lugar onde os fortes ficam ainda mais fortes!|E os fracos... bem, também ficam mais fortes!
+3293 Mas parece que vocês já sabem tudo o que poderíamos|ensinar aqui...|Receio que não haja mais nada a fazer por vocês...
+3294 Para concluir o treinamento, é preciso vencer|três provas seguidas. Pode ser difícil...|Então, estão prontos para começar?>Sim>Não
+3295 O caminho à frente é íngreme e traiçoeiro...|Eis a primeira prova! Enfrentem estes inimigos!
+3296 Entendo...|Se mudarem de ideia, voltem quando quiserem...
+3297 Muito bem! A segunda prova os espera lá em cima...|Boa sorte!
+3298 Não desistam... Vocês conseguem...
+3299 Mas eu me lembro de que já treinaram aqui...|Deviam testar a nova força em batalha...
+3301 Eis a segunda prova... Enfrentem estes adversários!
+3302 Excelente! Por favor, subam!
+3303 Parece que lhes falta disciplina. Mas não parem de tentar!
+3304 Muito bem... mas mantenham a dedicação!
+3305 Eis a prova final! Lutem contra isto!
+3306 Ah, uma bela exibição!|Fizeram bem em concluir o treinamento.|Mas não dependam só das novas habilidades...|Ainda há muito que podem aprender.
+3307 Ah, vocês estão bem!
+3308 @! Hum? Humanos...? Aqui...?|Na câmara dos Sinos da Alma?
+3309 Sinos da Alma? Aquelas coisas lá atrás?
+3310 São artefatos antigos do Japão!|O que pretende fazer com eles?!
+3311 Farão parte da volta da grande Mizuki...|Vocês trazem... o medo e o desespero da humanidade...|Mizuki ficará encantada, com certeza... Eu sou Agou.|E eu mesmo levarei o seu terror à grande Mizuki!
+3312 Jubei? Do que ele está falando?
+3313 Senhor Jubei, por favor, me diga o que está havendo!
+3314 Jubei...? Sabe o que está acontecendo aqui?
+3315 Então temos que matá-lo e destruir os sinos!
+3316 Então temos que cuidar deste demônio...
+3317 Tá, já chega de papo! Vamos nessa, Jubei!
+3318 Então vamos, Jubei!
+3319 Não fique convencido!
+3320 Ele não é como nenhum inimigo que você já enfrentou!
+3321 Pelo visto, os sinos estão juntando a força deles...|...e, de algum modo, passando para Mizuki...
+3322 Não entendi...!!
+3323 Em resumo, esses sete sinos deixam Mizuki mais forte.
+3324 Isso é ruim! Vamos lá, Pak Pak!
+3325 Não se precipite!
+3326 Os sete Sinos da Alma...
+3327 Nem pense que vai vencer Yagyu Jubei tão fácil...
+3328 Vamos, Haohmaru! Tenha coragem e lute!
+3329 Vamos, Nakoruru!
+3330 Vamos, Galford!
+3331 Vamos, Ukyo! Tenha coragem e lute!
+3332 Vamos, Genjuro!
+3333 Vamos, Cham Cham!
+3334 Certo! Vamos lá!
+3335 É issoooo! Vamos nessa!
+3336 Nenhum mero servo de Mizuki jamais vencerá...|o estilo de espada Shinkage do clã Yagyu!
+3337 O seu poder me intriga...
+3338 Ungh... tome isto, monstro...|Reflexo do Luar Cortante!!!
+3339 Inútil!
+3340 Aaaaaaaarrrrrrgggghhh!!
+3341 Jubei!
+3342 Senhor Jubei!
+3343 Ah, meu Deus! Não pode ser!
+3344 Ah, nãããão!|Seu Jubeeeeeiii!!
+3345 Haohmaru... o verdadeiro inimigo... é Mizuki!|Você precisa... (cof)|Aprimore a técnica... e fique forte!
+3346 Nakoruru... a verdadeira inimiga... é Mizuki!|Você precisa... (cof)|Aprimore a técnica... e fique forte!
+3347 Galford... o verdadeiro inimigo... é Mizuki!|Você precisa... (cof)|Aprimore a técnica... e fique forte!
+3348 Ukyo... o verdadeiro inimigo... é Mizuki!|Você precisa... (cof)|Aprimore a técnica... e fique forte!
+3349 Não chore... pequena Cham Cham. A inimiga é Mizuki!|Você precisa... (cof)|Aprimore a técnica... e fique forte!
+3350 Ah! Haohmaru! Os sinos!|Eles têm que ser destruídos!
+3351 Ah! Nakoruru! Os sinos!|Eles têm que ser destruídos!
+3352 Ah! Galford! Os sinos!|Eles têm que ser destruídos!
+3353 Ah! Ukyo! Os sinos!|Eles têm que ser destruídos!
+3354 Ah! Cham Cham! Os sinos!|Eles têm que ser destruídos!
+3355 ? . . . !!|Jubei! Cheguei tarde demais?!
+3356 Ni... Nicotine... Eu... falhei...|Sinto muito... o resto... é com você...
+3357 Juuuubeeeeeiii!!|Você... Você está morto, monstro!!
+3358 Senhor Jubei...!!
+3359 Nããããão!!! Eu vou vingar você, meu amigo!
+3360 Jubeeeeiii!
+3361 Aaaahhhhh!! Agora fiquei brava de verdade!!!
+3362 Ahh, colhi muito medo e desespero de vocês...|A grande Mizuki ficará satisfeita...
+3363 Maldito...
+3364 Droga!!!!
+3365 Como pode ter tão pouco respeito pela vida humana?
+3366 Eu vou matar você!!
+3367 Não posso deixá-lo viver!
+3368 Ah, eu vou dar uma surra em você!
+3369 Não tenha tanta pressa!
+3370 Vocês, humanos, são criaturas tão estranhas...|Por que lutar se não podem vencer?
+3371 Você jamais poderia entender...|O nosso coração estará sempre fechado para você!
+3372 Mesmo assim, temos que tentar!
+3373 Você jamais poderia entender!
+3374 Nem sei explicar o quanto você está despreparada...|Não de um jeito que entendesse, pelo menos...|!! Muito bem, Cham Cham... senta!
+3376 Nem pensar!
+3377 Você está errado!
+3378 A justiça sempre vence!
+3379 Talvez tenha razão... porém...
+3380 Tudo bem! Quetzalcoatl está comigo!
+3381 O poder do Inferno se acumula...
+3382 O poder de Mizuki ainda cresce...
+3383 E chegará ao auge...|Em breve...
+3384 O mundo inteiro vai sentir e se desesperar!
+3387 Escutem! Vou colocar nele um selo temporário!|Olá, seu Monstro! Que tal brincarmos um pouco?
+3388 Hein? Ainda ousam me desafiar?
+3389 Silêncio!|Agora você vai ver o que é sofrer!
+3390 Selo Demoníaco Supremo...!|Petrificar!
+3392 Mestre!
+3393 Nãããããããão!
+3394 Nicotine...
+3395 Vovô!!
+3396 Muito esperto!|Mas, para seguir juntando o medo da humanidade...|espalharei os Sinos da Alma pelo mundo inteiro!
+3397 Você... ainda consegue se mexer?!
+3398 Rooooaaaagggh! Vão...|E juntem ainda mais poder para a... grande... Mizuki!
+3399 Eu... vou ficar aqui... como pedra...|Para mantê-lo... preso...|Escutem... com... atenção...|Destruam os Sinos da Alma... para deter Mizuki!|Não... percam... isso... de vista...
+3400 Pode contar com isso, mestre!|Você está ferrada, Mizuki!!
+3401 Mestre Nicotine... Mestre Jubei...|A Mãe Natureza chora por vocês... Mas eu vou lutar!|Mizuki vai pagar por isto!
+3402 Aaaarrrrrrgggh! Mizuki!!|Em nome da justiça, vou acabar com você!
+3403 Perseguir uma flor... ou perseguir o mal...|Quando chegar a minha hora, não terei arrependimentos.
+3404 Mizuki é um demônio nojento! Não vou deixar barato!
+3405 Estou impressionado que tenha chegado sozinho até aqui...|Mas não se espera menos dos alunos de Nicotine.
+3406 Chega de conversa fiada, velhote...|Mizuki está aqui ou não?
+3407 Encantador como sempre, pelo que vejo...
+3408 Hum? O que é isso?!
+3410 Ah, qual é! Não me diga que você já acabou!
+3411 Genjuro... me perdoe... não fui forte o bastante...|Sei que me odeia por isto... mas o resto é com você!
+3412 Ah! Genjuro!|Você tem que destruir os sinos!
+3413 Morto... sem nem ver Mizuki...|Bah... E isso nem tem nada a ver comigo.
+3414 Então... qual era o seu nome, demônio? Agou, não é?|Agora vai ter que se ver comigo.
+3415 Espere, Genjuro!
+3416 Heh... e eu achava que você era o mais fraco do mundo...|Não parece que veio até aqui para lutar...
+3420 Ainda acha que tem o direito de me rebaixar, velhote?
+3421 Velho idiota! Até parece que ligo para a sua missão.|Já tomei a minha decisão...|Eu mesmo vou cuidar de Mizuki...
+3422 Reflexo do Luar!
+3423 Humanos são criaturas tão misteriosas...|Que força de espírito impressionante!
+3424 Silêncio!
+3425 Parado, eu disse!|Mizuki tem que ser detida, custe o que custar!|Você não tem força para enfrentar este inimigo!
+3426 Iaaaahhh!!
+3427 Yaaahh!
+3428 Hyahh!
+3429 Ack!
+3430 Hein? O que é isto?|O que uma estátua faz aqui?
+3431 Ah... não é uma estátua qualquer. É o meu mestre, Nicotine...
+3432 Não é uma estátua qualquer...|É o mestre Nicotine...
+3433 Não é uma estátua qualquer...|É Nicotine...
+3434 Não é uma estátua qualquer...|É o tal do seu Nicotine...
+3435 Hah... se não é aquele monge velho e burro, Nicotine...
+3436 Nicotine...?|Queria ter conhecido você em um momento melhor...
+3437 Sinos da Alma? Aquelas coisas enfileiradas lá atrás?
+3438 Bom dia... mas não podem passar daqui!|É perigoso demais! Por favor, saiam já!
+3439 Oh ho ho... ainda há humanos aqui...?
+3440 Ousam me enfrentar...? Eu sou Mekira, o poderoso!|O mestre Haon falou de uns espíritos excepcionais...|De gente que ousaria nos desafiar...|Almas assim devem ser uma iguaria sem igual.|Pena que esse prazer vai ter que ficar para depois...|Estou ocupado procurando uma coisa... hee hee hee...
+3441 Cadê aquele Sabão da Rocha...? Deve estar por aqui...|Se eu não achar logo... brrr. Nem quero pensar no que|o mestre Haon vai fazer comigo.
+3442 O que pensa que está fazendo? Quem diabos é você?
+3443 Por que está fazendo isto?! Quem é você...?
+3444 Ah, não! Ele fugiu!|Certo, já chega! Quem é você, afinal?
+3445 Hum... quem é você, exatamente?
+3446 Certo, que tal me contar o que está tramando?|E, mais importante... quem diabos é você!
+3447 Por que está no meu caminho? E quem é você?
+3448 Fiquem fora disto... ou vão se arrepender.
+3449 Tudo o que quero é o Sabão da Rocha...|Por que insistem em me perseguir com tanta teimosia?|Querem tanto assim ser devorados?
+3450 Não entendem? Logo toda a humanidade estará morta!|A energia que aquece as termas fará o Monte Aso explodir!|Aí, toda Kyushu será banhada em fogo!|Será uma nação em chamas! Heeheeheeheeheeeeeee!!
+3451 Quer parar com essa maldita risada?!|De jeito nenhum vou deixar você escapar desta!
+3452 Você tem que parar! A própria Mãe Natureza exige!
+3453 Não posso permitir isso, em nome da justiça!|Vamos, Poppy! Au!
+3454 Não posso ficar parado e deixar isto acontecer.|Mas lhe darei a honra de me guiar até o Inferno!
+3455 Já acabou de se gabar? Cale a boca e lute!
+3456 Pare de rir! Nada de mares de fogo!
+3457 Então só resta uma opção...|Vou despedaçar vocês!!
+3458 Urrrggh...|Almas tão deliciosas... Eu só queria... provar...|Que... pena... heh heh...|Mizuki... terá... o meu próprio desespero...!
+3459 Foram vocês que mataram aquele demônio...?|Digam... ele levava alguma coisa especial?
+3460 Hum?
+3461 Sabe, estou ficando cansado de ver você por aí!
+3462 Pelo jeito, não sabem... Desculpem o incômodo...
+3463 Você é muito forte, moço samurai!|O demônio falou de colunas de fogo do Monte Aso.|Mas eu roubei o que ele procurava...|E depois fugi para me esconder!
+3464 Você é muito forte, moça!|O demônio falou de colunas de fogo do Monte Aso.|Mas eu roubei o que ele procurava...|E depois fugi para me esconder!
+3465 Você é muito forte, moço!|O demônio falou de colunas de fogo do Monte Aso.|Mas eu roubei o que ele procurava...|E depois fugi para me esconder!
+3466 Opa, é sério?
+3467 É mesmo...?
+3468 Não me diga! Isso é que é obra do destino!
+3469 É verdade?
+3470 Espera aí, pirralho! O que foi que você disse?!
+3471 Uau! Mandou bem!
+3472 Deve ter caído de cima das termas...|Aposto que o demônio precisa disto na Montanha dos Macacos!|Eu também sei lutar, viu?|Não sou forte como um samurai, mas não tenho medo!|É sério! Tem que acreditar em mim!
+3473 Deve ter caído de cima das termas...|Aposto que o demônio precisa disto na Montanha dos Macacos!|Eu também sei lutar, viu?|Não sou forte como você, moça, mas não tenho medo!|É sério! Tem que acreditar em mim!
+3474 Deve ter caído de cima das termas...|Aposto que o demônio precisa disto na Montanha dos Macacos!|Eu também sei lutar, viu?|Não sou forte como você, moço, mas não tenho medo!|É sério! Tem que acreditar em mim!
+3475 Tá, tá... eu acredito, garoto.|Mas não precisa ficar tão agitado...
+3476 Haha... não duvido... mas aqui é perigoso...
+3477 Calma, eu acredito! Você é um garoto valente!
+3478 O que foi que disse da Montanha dos Macacos...?
+3479 Você fala como gente grande, garoto.
+3480 Ei, Pak Pak! Ouviu isso? Montanha dos Macacos!
+3481 Ficou louco?! Sabe como é perigoso aqui dentro?|A mamãe e o papai já se foram...|O que... o que me restaria...|se acontecesse alguma coisa com você também?!
+3482 Mana... eu... eu...
+3483 Escuta, garoto! Nunca faça a sua irmã chorar.
+3484 Não devia preocupar tanto a sua irmã...
+3485 Devia ter vergonha de preocupar a sua irmã assim!
+3486 Um cavalheiro jamais faz uma dama chorar de propósito.
+3487 Hunf...!|Só me mostre esse tal sabão ou o que for.
+3488 Ei!|Nunca faça a sua irmã chorar, viu?!
+3489 Hum... eu... tá...
+3490 Agora, prometa que vai obedecer à sua irmã!
+3491 Promete que vai fazer o que ela mandar?
+3492 Então me prometa que vai cuidar dela!
+3493 Então jura que vai cuidar da sua irmã?
+3494 Vou... eu prometo!
+3495 Bom. Então cabe a você cuidar dela!
+3496 Então use a sua coragem para protegê-la...
+3497 Bom... então você vai ser o guarda-costas dela!
+3498 Então, haja o que houver, proteja-a.
+3499 Pode deixar!|Se um malvado chegar perto dela, ele me paga!|Ah, é! Aqui está o que o demônio procurava.|Pode ficar... talvez ajude vocês!
+3500 Certo... deixe a caça aos demônios com o Haohmaru aqui!
+3501 Não se preocupe com aquela criatura.
+3502 Deixe o monstro comigo!
+3503 Deixe que eu cuido daquela fera...
+3504 Tá! Promete?
+3505 Hã... tá...|Aqui está o que o demônio procurava, moço samurai.|Pode ficar, como agradecimento pela ajuda!
+3506 Muito obrigada...!
+3507 Se precisar da minha ajuda de novo, é só falar, tá?
+3508 Heeheeheehee!! Que almas maravilhosas, tão desesperadas...|Que delícia!
+3509 Obteve o Sabão da Rocha!
+3510 Bom dia... mas não podem passar daqui!|É perigoso demais! Por favor, saiam já... hein?
+3511 Heh heh heh... então aí está você, monstro!
+3512 Então é você o demônio que estávamos procurando!
+3513 Achei você, monstro! Hora do remédio, ao estilo Galford!
+3514 Aí está você, fera! Prepare-se para o seu fim!

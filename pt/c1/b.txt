@@ -1,0 +1,232 @@
+400 Consegui! Descobri quem eram as duas mulheres com Amakusa!|Uma era a Dama Ten... e a outra, a Dama Toki!|Dizem que eram irmãs de beleza sublime.
+401 Ten era a mais velha. Ela e Amakusa se amavam muito,|mas a caçula, Toki, também o amava.|Dama Ushiwaka? Não sei nada sobre ela.|Talvez seja só um espírito do Inferno|no corpo de uma mulher...
+402 Ouvi algo muito interessante. Dois homens da China vieram|ao Japão em busca de guerreiros poderosos|para realizar um sonho... Há de tudo neste mundo, não?
+403 A propósito... já visitaram o velho mago do templo em Kyo?|Ele é famoso e se chama Caffeine. Dizem que enfrentou|demônios há muito tempo. Talvez queiram aprender com ele...
+404 Obrigado por se darem ao trabalho.|Como estão as coisas no oeste? Hum...|Parece que o governo começou a se curvar a Amakusa.|Bem, já ouviram falar de uma cidade chamada Cruz?
+405 Em algum lugar de Kyushu, havia um santuário construído|para o casamento de Amakusa com a Dama Ten...|Se forem à ilha do mar interior de Seto|e falarem com o povo, talvez descubram mais... eu acho.
+406 Descobri onde fica o santuário de Amakusa e da Dama Ten!|Por incrível que pareça, é no fundo da cratera do Monte Aso!|O xogunato proibiu o cristianismo no Japão...|Então, mesmo já construído... depois que a Dama Ten|e o próprio Amakusa morreram na revolta de Shimabara,|ele foi completamente esquecido.
+407 Vão embarcar? Para onde querem ir?>>Ise>Cancelar>Porto de Kamuy
+408 Sinto muito... mas só posso ajudar até aqui.|Muito obrigada.|Sem um passe, você não atravessa os postos de controle|nem embarca em navios...|Algo estranho está acontecendo na cidade...
+409 Não vou incomodar mais.|De agora em diante, finja que não me conhece, está bem?|Entendido... Boa sorte!|Obrigada!
+410 Precisa de um passe para embarcar. Você tem?|Pelo jeito, não... Volte quando tiver.|Talvez consiga um com o mestre Yagyu.|Acho que o xogunato não quer ninguém viajando agora.
+411 Querem embarcar? São 50 GP por pessoa. Para onde?>>Ise>Cancelar>Porto de Kamuy
+412 Se conseguir um, volte aqui e ajudamos você.|Só o mestre Yagyu deve poder arranjar um...|Acho que o xogunato não quer muita gente viajando.
+413 Temos tido muitos tremores ultimamente.|O castelo, lá no norte, também está meio esquisito.|Mas não dá para ir ver: o portão norte está lacrado.|O que será que está acontecendo...?
+414 Oba! O distrito norte finalmente abriu! Hora da festa!|Droga... Esqueci. Não tenho dinheiro nenhum...
+415 Chegamos ao porto de Edo!
+416 Quantos terremotos... ai. Fico toda arrepiada.|Nem sei para onde fugir.
+417 Que bom que os tremores finalmente pararam...|Mas ouvi dizer que também há demônios no oeste.|O que o xogunato está fazendo a respeito...?
+418 O que é que está acontecendo ultimamente?!|Além de a cidade estar cercada de demônios, agora...|eles estão aparecendo até aqui dentro! Não entendo...
+419 Os tremores finalmente pararam. Voltei a me sentir viva...|Mas ainda ouço falar de demônios fora da cidade...|Francamente... o que está havendo com este mundo?
+420 Yagyu Jubei?|Sim... a mansão Yagyu fica no distrito sul de Edo.|O senhor Jubei viajou, e o pajem dele cuida da casa.|Que tal perguntar ao rapaz o que ele sabe?
+421 Os terremotos estão cada vez mais frequentes...|Só pode ser obra dos demônios... Alguém precisa|encontrá-los e acabar com eles o quanto antes...
+422 Muito bem, escute aqui...|Não conte a ninguém que eu trouxe você, certo?|O chefe me mataria. Então, você não me conhece, entendeu?
+423 Hum... tá... acho que tudo bem...|Certo, Pak Pak! Vamos achar o Yagyu Jubei!
+424 Voltei para o sul de Edo, finalmente... Que alívio...|Mas os demônios não continuam andando lá fora?
+425 Quer um passe? Desculpe, só para gente do governo.|Vou lhe dizer uma coisa...|Mais adiante, na rua, há um adivinho que talvez ajude.|Mas não conte comigo... Exterminar demônios, sei...
+426 Já foi à casa de jogos no norte de Edo?|Aquela senhorita Ochou... que mulher linda!|Nunca consigo me concentrar quando a vejo...|Deve ser por isso que vivo sem um tostão.
+427 Conhece o Lorde Ambra?|O meu vizinho não fala de outra coisa. Me deixa louco!
+428 Conhece a Machi?>Sim>Não
+429 Eu entendo... Este mundo logo será do Lorde Ambra!|Você conhece o Lorde Ambra, não conhece?|Eu conheço...
+430 Tive um sonho...|Vi uma mulher de tamancos altos saltando para o oeste...
+431 Tive um sonho...|Um castelo subia no céu do oeste...|E o mundo inteiro morria...
+432 Se procura a mansão Yagyu, é ali.|Está vendo? A casa grande, logo na esquina.
+433 Tem chegado muita gente à cidade...|Todos seguem uma religião nova e estranha, ou algo assim...
+434 Um velho sábio mora a nordeste de Edo...|Acho que se chama Genpaku... Ele sabe muita coisa.|Você devia ir falar com ele!
+435 Desculpe, Poppy... Preciso que espere aqui fora, garota.
+436 Mamahaha, espere por mim aqui fora, está bem?
+437 Espera aqui, tá, Pak Pak?
+438 Quiii!
+439 Uuh, uuh!
+440 Au!
+441 O quê? Quer ver o mestre Jubei?|Acho que ele não está em Edo no momento...|Mas é só o que eu sei.
+442 Buáááááá!|Mamããããe! Papaaaai!|Cadê vocêêêês?! Não quero brincar de esconde-esconde!!
+443 Ebaaaaa! Acabaram os terremotos!
+444 O mestre Jubei correu na direção do castelo!|O povo está tentando enfrentar os demônios por lá...|Mas a maioria só foge! Eu estou bem! Sou durão!
+445 Queria ser tão forte quanto o Yagyu Jubei...|Será que ele me aceitaria como discípulo?
+446 O portão está fechado! Sem exceções. Pode voltar!
+447 O centro do Castelo de Edo não para de tremer...|Não sei o que está havendo... mas a nossa missão é a mesma.
+448 Ah, o portão finalmente está aberto a todos!
+449 A parte norte da cidade está fechada no momento.|Deve reabrir em alguns dias.
+450 Conseguimos levar o povo para um lugar seguro...|Também queríamos fugir, mas o nosso dever é aqui!|Vocês também têm que sair! Não há tempo a perder!
+451 Podem passar para o norte de Edo, mas o Castelo é proibido.|Caso estivessem pensando nisso, digo...
+452 Este é um bar para samurais!|Com os desastres em Edo, muitos guerreiros|de todo o mundo têm se reunido aqui.|Se pretende sair para matar demônios,|entre e encontre dois companheiros dignos|para acompanhar você. Quer entrar?>Sim>Não
+453 E agora, por fim... começa a verdadeira jornada.|Para o Conto da Descida dos Céus Sombrios...|os protagonistas serão três. Escolha dois companheiros.|Quando terminar, fale comigo outra vez.
+454 Bem, agora que tem companheiros, boa viagem.|Ah, sim...|Se por acaso me encontrar de novo, venha dizer olá.|Vou registrar a sua jornada, para que possa descansar.|Então... cuide-se.
+455 Os clientes foram todos embora, o movimento está péssimo...|O que será que houve? Anda tudo tão esquisito por aqui.
+456 Eu sou Haohmaru, o maior guerreiro do mundo!|Se me prometer adversários fortes, vou com você!>Sim>Não
+457 É isso aí!
+458 Azar o seu!
+459 Já tem companhia, hein? Cuide bem dos seus amigos!
+460 Vejo que encontrou bons companheiros.|Tem certeza da sua escolha?>Sim>Não
+461 Então volte e escolha de novo... e pense bem, por favor.|Como dizem, boa companhia melhora qualquer viagem.
+462 O Castelo de Edo logo será do Lorde Ambra...
+463 Tudo no mundo... logo será transformado!!!
+464 Quer embarcar? Desculpe, mas o chefe está meio...|bem, ocupado. De qualquer forma, com esse passe|não poderíamos levar você.
+466 O meu nome é Nakoruru... e este falcão é Mamahaha.|Viemos de Kamuy Kotan para proteger a natureza.|Sabemos que é preciso lutar... então, por favor...|não quer nos ajudar?>Sim>Não
+467 Obrigada. Vamos lutar juntos.
+468 Então lutarei sozinha!
+469 E vai levar a Rimururu?!
+470 Você já tem bons companheiros. Talvez outra hora.
+471 Eu sou a Rimururu. Vim ajudar a minha irmã, Nakoruru...|Tentei fazer ela me levar junto!|Posso ir com você?>Sim>Não
+472 Tá bom, então!
+473 Por favor, Nakoruru! Eu vim de tão longe!|Me deixe lutar ao seu lado!>Sim>Não
+474 Acho que não tenho escolha... Mas escute, Rimururu!|Se ficar perigoso, quero que você fuja, ouviu bem?
+475 Eu sei lutar tão bem quanto você.
+476 Ah, você já tem companhia. Acho que vou para casa...
+477 Conhece a entrada do Inferno? Eu a procuro.|Se os nossos caminhos se cruzam, podemos seguir juntos.>Sim>Não
+478 (cof... cof)
+479 (cof)
+480 Já tem companheiros. Então, siga de cabeça erguida.
+481 O meu nome é Galford. E esta garota aqui é a Poppy.|Que tal lutar conosco em nome da justiça?>Sim>Não
+482 Okay! Prazer em conhecer você!
+483 Tudo bem... Sempre posso contar com a Poppy.
+484 Ah, você já tem companhia. Paciência.|Vamos, Poppy.
+485 Eu sou a Cham Cham! E este aqui é o Pak Pak!|O Amakusa roubou a Pedra Palenque da gente!|A gente veio pegar ela de volta!|Você ajuda a gente?>Sim>Não
+487 Buuuuu! Buuuuu! Buuuu!
+488 Você já tem amigos, então a gente vai sozinho!
+489 Eu sou Charlotte. Vim para proteger a França, minha terra,|e destruir o líder dos demônios! Quer me ajudar?>Sim>Não
+490 Então lutaremos juntos!
+491 Então, desculpe o incômodo.
+492 Já tem companheiros... Talvez nos vejamos de novo!
+493 Eu sou Senryo Kyoshiro. Busco dominar a arte do teatro|assim como domino a da espada. Quer me acompanhar?>Sim>Não
+494 Excelente, de fato!
+495 Ah, que pena...
+496 Vejo que já encontrou companheiros. Muito bem!
+497 Sabe... temos recebido muitas visitas ultimamente.|Quem vem ver o mestre Jubei vai para o bar, eu acho.|Creio que ficam lá, esperando a volta dele.|Talvez queira fazer o mesmo? Ah, sim...
+498 Sim, isso mesmo. Aqui é a mansão Yagyu.|Posso ajudar? O mestre Jubei não está no momento.|Ele foi para o Monte Fuji, pelo posto de Hakone.|Sinto muito, mas não sei quando ele volta.
+499 Saindo daqui, siga a rua para o oeste|e encontrará um santuário. Lá mora o adivinho Hakudou.|Ele e o mestre Jubei conversam muito sobre o que se passa.|Que tal perguntar a ele?
+500 O mestre Jubei foi para o norte da cidade, para o castelo...|Acho que algo grande está acontecendo...
+501 Tenho uma dívida com vocês... Então, vamos ao assunto...|Queriam saber mais do Inferno... Por onde começo?|É um lugar habitado por muito mais do que só humanos...|E é aí que complica.
+502 Hum... tem demônios, como aqueles que a gente enfrentou?
+503 Demônios, espectros, monstros de todo tipo vêm de lá, sim.|Ou é o que achamos... Não temos prova definitiva.|Eles surgem das trevas, com poderes estranhos...|Só podemos chamá-los de demônios, pois humanos não são.
+504 O xogunato tem usado a arte dos adivinhos|para tentar saber mais sobre essas coisas|e sobre a melhor forma de combatê-las...|Infelizmente... ainda descobrimos pouca coisa útil.
+505 Hum... e onde fica esse tal de Inferno?
+506 Eu também quero saber...
+507 Os adivinhos acham que fica nas profundezas da terra...|Os demônios querem conquistar o nosso mundo na superfície...|Desde que acharam uma passagem, os ataques não param.|E os mais recentes têm sido especialmente cruéis.
+508 Um culto que adora demônios está se espalhando.|Vocês o viram no Monte Fuji e sob o Castelo de Edo...|E, não sei como, eles construíram aquele castelo...|Desta vez é diferente... parece um ataque organizado...
+509 Então, quem é esse Amakusa Shiro?
+510 Quem é Amakusa Shiro, então?
+511 E quem é Amakusa Shiro?
+512 E Amakusa Shiro? Quem é ele?
+513 Sim, ele disse que se chamava Amakusa Shiro...|Ele liderou uma revolta popular contra o xogunato, em Kyushu.|Em Shimabara, para ser exato. Há 150 anos.|Morreu lá... de forma bem violenta, devo dizer...|O que nos traz ao presente.|Parece que o fantasma de Amakusa é a chave de tudo...
+514 Mestre Jubei...
+515 Parece que o destino é persegui-lo e enfrentar os demônios.|Se é assim, vão para Ise.|Hakudou deve estar lá... Acho que o conhecem, não...?|Ajudem-no onde eu não posso...|Como guarda do imperador, não posso fazer muito...|Este passe vai ajudar vocês a chegar aonde precisam.
+516 Se pretendem perseguir Amakusa, vão para Ise.|Hakudou deve estar lá... Acho que o conhecem, não...?|Ajudem-no onde eu não posso...|Como guarda do imperador, não posso fazer muito...|Este passe vai ajudar vocês a chegar aonde precisam.
+517 Falem com o encarregado do porto de Edo para ir a Ise.|Se não se sentem preparados, procurem lugares para treinar!|O Dojo Yagyu é um deles, mas não o subestimem!|Limpem a mente e deixem a espada mostrar o caminho!
+518 Eu sou Ono Kotaro! Sou aprendiz do mestre Jubei!|Falta muito, mas um dia vou ser um samurai!
+519 Hã? O quê?! Jubei foi para o Monte Fuji?|Isso é preocupante...|O selo que pus para conter demônios está enfraquecendo!|Você parece capaz... Pode matar este demônio, por favor?
+520 Sinto muito...|Se souber para onde o mestre Jubei foi, me avise!|Estou preso aqui, mantendo o selo de um demônio!
+521 Não adianta! Não vai aguentar!|Teremos que evacuar Edo inteira!|Por favor! Faça alguma coisa! Mate o demônio!
+522 Ai, ai, ai... vai se quebrar a qualquer momento!|O demônio não pode sair deste jardim!|Detenham-no enquanto a barreira ainda o segura!
+523 Conseguiram! Muito obrigado... Mas algo suspeito|está acontecendo! Poderiam ir atrás|do mestre Jubei, no Monte Fuji?
+524 Permitam-me entregar isto...|Vão precisar disto para chegar ao Fuji, passando por Hakone.|É um passe especial.|Mas atenção: só vale para Hakone. Nenhum outro lugar.
+525 Recebeu o Passe de Hakone.
+526 Eu devia ter dito antes... O meu nome é Caffeine Hakudou.
+527 Estão prontos?>Sim>Não
+528 Não adianta! Não vai aguentar!|Teremos que evacuar Edo inteira!|Por favor! Vocês três! Façam algo! Matem o demônio!
+529 Mas... como é que eu vou enfrentar um demônio só comigo?
+530 Aqui não é lugar de só ficar olhando!|Você não parece ter força para usar estas espadas!|Desculpe, mas vai ter que sair!
+531 Ora, ora! Que tal ter o seu próprio Chamado da Tempestade?|Especialidade de Edo! Não há nada igual no mundo!|Só 500 GP!>Sim>Não
+532 Nada como um Chamado da Tempestade no meio da luta!|Tenho certeza de que você vai adorar!
+533 O quêêê? Não gosta de lembrancinhas radicais?
+534 Opa, espere aí! O seu dinheiro não dá para um destes!
+535 Ohhhh, que tristeza! Não dá para carregar mais nada!
+536 $0 GP por noite. Querem se hospedar?>Sim>Não
+537 Durmam bem...
+538 Ah, sinto muito! O dinheiro não é suficiente...
+539 Entendo... Bem, voltem outra hora.
+540 @... Veio treinar?
+541 Mas parece que você já aprendeu o que posso ensinar aqui.|Já viu combates de verdade! Mas não descuide do treino!
+542 Muito bem, então pode treinar, se estiver pronto.>Sim>Não
+543 Prepare-se para lutar!
+544 Entendo... Bem, então, cuidado na viagem.
+545 Muito bem, @!
+546 É preciso treinar todos os dias! Esse caminho não tem fim!
+547 Hum... foi demais para você? Talvez outra tentativa...
+548 Mas você já não terminou o seu treino comigo?
+549 Esperem! Esta não é uma barreira comum!|Preparem-se!
+550 Isto também é obra de Amakusa? Adeus!
+551 Espere! O que é aquilo?!|Hum! Há algo estranho aqui. Vou ajudar vocês!
+552 Cuidem-se bem! Adeus!
+553 Parem! Não subestimem esta aparição!|Cuidado! Eu ajudo vocês!
+554 Então esta terra também está nas mãos dos demônios...|Adeus!
+555 Espera aí!|Isso parece divertido! Vamos fazer barulho!
+556 Esses demônios estão por toda parte! A gente se vê!
+557 Hah hah hah hah!! O fedor! Sinto o cheiro!!|O fedor da morte! De demônios!
+558 O demônio... onde está ele?! Hah hah hah hah hah!!
+559 Mas você não pode ir sem companhia!|Dizem que guerreiros se reúnem no bar perto do porto...|Encontre quem ajude e traga todos aqui!
+560 O mestre Jubei espera por vocês lá dentro.
+561 ...Hein? Quem é você? Isto está certo?
+562 Ei! Eu não disse para fingir que não me conhece?!
+563 Quer embarcar? Desculpe, mas o chefe está meio...|bem, ocupado. De qualquer forma, sem passe não dá.
+564 Para onde será que o chefe foi...?|Ah, que saco...
+565 O chefe mandou avisar que já podemos zarpar.|Mas ainda falta um homem...|Ei, hum... bem... pode ir procurar o chefe?|Parece que estamos parados no porto há séculos.>Aceitar ajudar>Recusar
+566 Hein? Ah... Acho que não encontrou o chefe, né?|Pode se apressar? Digo, se der...>Vou continuar>Já chega
+567 É, é um assunto meio particular. Desculpe o incômodo.|Se precisar viajar, é só falar com a gente.|Pelo que vejo, você já tem o passe certo.
+568 Ah, é mesmo?|Não posso sair do meu posto. A minha tripulação não é lá...|bem, muito confiável. Por favor!|Primeiro... vá para o norte da cidade.|O chefe brigou com a filha porque ela quer ser cantora.|Acho que ela pode estar no teatro, lá no norte...
+569 O chefe não está... então vai sair mais caro.|Querem embarcar? Vamos para Ise, como sempre.|Também costumamos parar no porto de Kamuy...|Mas, sem o chefe, não fazemos essa viagem.|São 80 GP por pessoa.>Ir para Ise>Cancelar
+570 Bem, voltem quando quiserem... desde que o chefe não esteja.|Mas vai sair caro... Quando será que ele volta?
+571 Ihhh... o dinheiro não dá. Sinto muito,|mas negócios são negócios...
+572 O quê?! Ah, não amole! Você nem tem passe!|Por que eu deixaria você embarcar? Esse povo da cidade|não sabe nada de nada... Resmungo, resmungo...
+573 Desculpe por envolver vocês nos meus problemas...|Posso levar vocês ao porto de Kamuy ou a Ise!
+574 Voltem quando quiserem ouvir o rugido das ondas!
+575 Fico devendo uma! A Machi também mandou lembranças!|Agora, então...
+576 Se não fosse por nós, vocês não estariam nessa confusão...|Sinto muito!
+577 Temos tido muitos terremotos assim ultimamente...|Temo que não seja um bom sinal...
+578 Outro terremoto... Que os ancestrais nos protejam...
+579 Machi! Espere!
+580 Papai, você é tão chato!
+581 Como ousa falar assim com o seu pai?!
+582 Seu bobão!
+583 Sua pestinha!|Pare de tagarelar como se fosse uma princesa!|Já é hora de voltar para casa!
+584 Nunca vou voltar para casa!|Só quando eu for uma cantora de verdade! Ouviu bem?
+585 Ei! Espere aí! Volte aqui!!!
+586 Como ousa faltar com o respeito ao seu pai?|Vamos ver! Você só vai cantar no dia em que nevar no inferno!
+587 Pestinha malcriada...!
+588 Hum... É neste bar que os guerreiros se reúnem, certo?
+589 Isso mesmo, senhora.|Muitos guerreiros fortes sempre se encontram aqui.
+590 Entendo...|Então vou ver se há alguém digno lá dentro...
+591 As coisas parecem mesmo estranhas aqui, como eu suspeitava...|Talvez a origem do mal que ameaça a minha terra|esteja neste país, afinal...
+592 Com o Castelo de Edo fechado, não posso ir relaxar no norte.|Isso está me deixando estressado.|O norte de Edo tem casas de jogos e bordéis... o melhor!|Não entendo o que o xogunato quer com isso...
+593 Pelo menos uma vez na vida... eu queria poder ir a Ise...
+594 A minha filha se casou e agora mora em Osaka...|Mas não tenho notícias dela... Estou tão preocupada.
+595 Dizem que o bar do porto está cheio de gente habilidosa...|Com tantos demônios à solta, chame alguém de lá|para viajar com você... Mas o que é que eu sei?
+596 Ora, ora... você é bem forte, não é?|O adivinho da cidade precisa de gente como você.|Que tal ir ver o que ele tem a dizer?
+597 Os demônios têm surgido por toda parte em volta de Edo...|E o xogunato fechou a parte norte da cidade...|que é ligada diretamente ao Castelo de Edo...
+598 Dizem que ainda há demônios em volta de Edo...|Ouvi que estão mandando tropas a Kyushu|para enfrentar o líder deles, ou algo assim...
+599 Aí está você!
+600 Hein?! Mamãe! Mamããããe!!
+601 Bobinho... Agora, venha comigo...|Mandaram evacuar a cidade. Não há tempo a perder!
+602 Quer ir para Hakone? Então precisa de um passe.|Fale com Hakudou, o adivinho. Talvez ele ajude.
+603 Vocês ajudaram o mestre Hakudou com o demônio? Uau!|Mas ainda há algo estranho na cidade...|Será que vocês descobrem o que é?
+604 Ah, conseguiu o passe? Que bom.|No seu lugar, eu sairia logo de Edo.|Esses terremotos são perigosos.|Eu? Ah, não, nasci e cresci aqui. Não saio!|Não dá para abandonar a própria casa, não é?
+605 É mesmo? Que ótimo!|A Machi tem muito talento, sabe...!|Ela canta para mim desde pequenininha!|Vai ser uma grande estrela! Estou com ela até o fim!
+606 Não ficou sabendo?|Edo tem uma nova estrela: Machi! E é minha protegida!|Vai ser uma grande estrela! Estou com ela até o fim!
+607 Tive um sonho... com um fantasma...|Era um belo rapaz, sorrindo...|enquanto via um castelo pegar fogo...
+608 O mestre Jubei partiu para o Monte Fuji...|Se quiser saber mais, fale com Hakudou...|Dizem que os campos fora da cidade estão cheios de demônios...|Quando tudo se acalmar, talvez eu possa voltar|a estudar com o doutor Genpaku...
+609 Yagyu Jubei?|A mansão dele fica no fim desta rua.|Perto do portão sul, à beira-mar! Não tem erro.
+610 Tive notícias do mestre Jubei! Mas... agora Edo corre perigo!
+611 Os tremores pioraram muito, e o povo está nos abrigos.|Vão ao Castelo de Edo, pelo norte da cidade...
+612 Depressa, por favor!
+613 Vai para Ise? Conheço alguém lá...|Caffeine Gatsuzen... Estudamos juntos há muito tempo.|Se algo acontece no oeste, ele deve saber.|Se for mesmo a Ise, não deixe de falar com ele.
+614 Parece que a fonte de todo o problema está em Kyushu.|E a corte imperial está se mexendo, pelo visto...|para dar um jeito nesse tal de Amakusa Shiro...
+615 Edo continua animada, mesmo depois daquele terremoto!|Ainda é a bela flor do Japão!
+616 Ah, que desastre...|Os negócios vão bem, mas mesmo assim tive que correr...|E os clientes meio que vieram atrás de mim!|Pelo menos a minha casa está inteira!
+617 Edo está em paz de novo, mas ouvi que há problemas no oeste...
+618 Ah, o dinheiro não dá. Desculpe, não posso ajudar...
+619 Tudo bem, então.|Se precisar viajar, é só me avisar...
+620 Ah, esse passe não vale aqui!|Só serve para o posto de Hakone!|Francamente, esse povo da cidade... nunca aprende...|Ah, só estou falando sozinho... Não se preocupe.
+621 Certo! É só me seguir!
+622 Vocês, hum... não iam atrás do mestre Jubei...?|Então, vão logo para o Monte Fuji!
+623 Não...! O selo do demônio está enfraquecendo...
+624 Jubei me contou toda a história...|Excelente trabalho.|Mas... algo terrível está acontecendo no oeste...|Não posso sair daqui, mas tenho companheiros em Ise e Kyo.|Falem com eles. Ah, e... mais tarde, talvez...|queiram conversar de novo com o mestre Jubei.
+625 Ah! Eu estava à espera de vocês!
+626 Ah? Já falaram com ele? Entendo...
+627 Devido aos distúrbios na região de Kanto,|todos devem ficar em casa até nova ordem!
+628 Devido aos terremotos, todos devem permanecer|nos abrigos, longe do castelo!
+629 Por decreto imperial, devido aos distúrbios,|todas as estradas estão fechadas até nova ordem.
+630 Obrigada. Vamos lutar juntas.
+631 Obteve o Passe Secreto!
+632 Todos os samurais que estavam aqui embarcaram|em navios e partiram para o oeste.|Dizem que a origem dos demônios fica para lá...
+633 Volte sempre!

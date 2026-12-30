@@ -1,0 +1,314 @@
+1578 ...|Primeiro o sino tocou, e uma aura estranha cobriu o palácio.|Pequim nunca mais foi a mesma...|Também conseguem sentir, forasteiros...?
+1579 Hum... Sinto em você um espírito muito bondoso!|Que a sua fonte de compaixão nunca seque...
+1580 Hum... Sinto em você um espírito agressivo e perturbado!|Só buscar a luta fará mais mal do que bem...|Tempere a alma tanto quanto a lâmina...
+1581 Aham... como disse, senhor?
+1582 Quem é o senhor, vovô?
+1583 E quem diabos é você, velhote?
+1584 Ha ha ha ha ha...
+1585 Era... o mago da montanha?! Será mesmo...?
+1586 Como é?! A lenda do homem que vive de ar?!
+1587 O mago da montanha?! Incrível... Achei que fosse um mito...
+1588 Quanto mistério há em 4000 anos de história!|O mago da montanha... é mais impressionante que os ninjas!
+1589 O mago da montanha... então...|Ah, maldição!|Eu poderia ter perguntado sobre a Flor Suprema...|Ah, paciência...
+1590 Nevasca? Que nevasca?|Não seja bobo, Reon! Nem está frio!
+1591 Mago da montanha? Heh... sei. Tanto faz...
+1592 Este é o dojo de Wan-Fu, o mais forte do mundo!|Meu pai vai unificar a nossa nação dividida!
+1593 O senhor Wan-Fu não volta do palácio há mais de uma semana...|Espero que nada tenha acontecido com ele...|A esposa dele, Ming Ming, deve estar aflita.
+1594 Todos dizem que Wan-Fu está bem, que tudo vai dar certo...|Mas me preocupo mais com o nosso filho, Dae-Fu.|Ele tem que estar à altura do grande legado do pai.
+1595 A dama Youkihi era só mais um demônio... e... e eu...|Obedeci às ordens dela sem questionar nada...|(suspiro)...|Mas obrigado! Agora não preciso mais ser porteiro!
+1596 Com licença, bons viajantes!|Vocês parecem querer aprimorar as suas habilidades...|Se estiverem dispostos, que tal subir até o dojo?
+1597 O que acharam do nosso treinamento?
+1598 Ei, eu vi! Vi Wan-Fu com os meus próprios olhos!|Não tem como confundir!
+1599 Esta não é uma naçãozinha qualquer!|Pequim conta com a presença do poderoso Wan-Fu!|Com um rosto dado pelos próprios deuses,|ele fez desta uma terra de muito orgulho!
+1600 Não quero acreditar! Mas, mesmo assim...|Estávamos seguindo as ordens de um demônio...
+1601 Inacreditável! Onde estávamos com a cabeça?!
+1602 Vi algo perto dos portões de Tiananmen...|Uma coisa saindo do palácio!|Foi ontem à noite... mas voltou direto para dentro!
+1603 Não entendo o que acontece à noite, sério!
+1604 Como vamos aguentar isto o tempo todo?|Não há ninguém que possa nos ajudar?!
+1605 Se eu não tivesse visto com meus olhos, não acreditaria.
+1606 Ninguém vai vir nos ajudar...?
+1607 Não acredito no que contam do senhor Wan-Fu...
+1608 Não acredito... Não, eu me recuso a acreditar...
+1609 Bons viajantes... posso lhes fazer um pedido?|Precisamos saber a verdade sobre o palácio!|Admito, Wan-Fu sempre quis unificar este país...|Mas acredita em fazer isso com um governo justo!|Não creio que ele agiria como um tirano...
+1610 Também preciso pedir...|Se ele estiver mesmo sendo usado pelos demônios...|eu imploro, vão socorrê-lo!
+1611 O que será que o irmão de Wan-Fu anda aprontando...|Puxa... causar tanto problema para o próprio gêmeo...
+1612 Então ele tem um irmão gêmeo idêntico...?
+1613 Então ele tem um irmão gêmeo idêntico?
+1614 Então ele tem um irmão gêmeo idêntico...
+1615 Wan-Fu também tem um irmão mais velho?
+1616 O palácio está fechado. Desculpem o transtorno...|Agradecemos muito a paciência.
+1617 Sim... o nome dele é Wan-Long.|Quando jovens, os dois tinham o mesmo sonho...|Foram até estudar juntos no mesmo palácio Shaolin.|Mas, em algum ponto, os caminhos começaram a mudar...|Viam modos diferentes de chegar ao mesmo objetivo...
+1618 Wan-Fu acredita na diplomacia e na justiça.|O irmão achava que a força militar resolve tudo.|Como podem imaginar, quase nunca concordavam.
+1619 Não acredito nesses boatos!|Por favor, vão ao palácio e ajudem o senhor Wan-Fu!
+1620 Daqui não podemos fazer nada... É uma pena.
+1621 Por favor... pelo grande tigre...
+1622 Obrigado! Muito obrigado pela ajuda!
+1623 Enfim tenho ingredientes de novo! Muito obrigado!
+1624 Queria agradecer com a melhor comida de Pequim...|Mas só tenho rabos de porco como ingrediente...|Quem dera alguém ajudasse os mercadores...|Com eles aqui, eu poderia preparar os meus pratos...
+1625 Obteve o Pão de Carne!
+1626 Será que o porteiro levaria um recado ao senhor Wan-Fu...?|Talvez quando vocês lhe levarem esse pão de carne...?
+1627 Comeram rolinhos Mankan. Que delícia! E ainda|recuperaram um pouco de HP!
+1628 Minha resposta não vai mudar, não adianta tentar...|Mas o que... hein? Aiaaaaaaa!
+1629 Vocês parecem gente boa...|Acho que não vão fazer nada de ruim...
+1630 @! Moço samurai? Moço!|É verdade que o meu pai é um demônio? Ele fez isso?!|Só pode ser engano... tem que ser!
+1631 @! Ei, moça? Moça?!|É verdade que o meu pai é um demônio? Ele fez isso?!|Só pode ser engano... tem que ser!
+1632 @! Ei, moço? Senhor?!|É verdade que o meu pai é um demônio? Ele fez isso?!|Só pode ser engano... tem que ser!
+1633 ...|Escuta, garoto... mesmo que seja, você tem que ser forte.
+1634 Ei... garotinho...|Se... se fosse mesmo verdade sobre o seu pai...
+1635 Diga, garoto...|O que você faria se os boatos fossem verdade?
+1636 ...|Mesmo que ele seja, pequeno, você precisa ter coragem.
+1637 Hum... espera, quem disse que o Wan-Fu é um demônio?!
+1638 E eu lá sei, garoto...
+1639 Você nasceu filho de um guerreiro...|Sabe que um dia talvez tenha que lutar com ele.|Precisa estar pronto para isso!
+1640 Precisa estar pronto para lutar com qualquer demônio!|É o seu dever como filho de Wan-Fu, não é?
+1641 Se for verdade, e o seu pai tiver virado um monstro,|então a justiça exige que você lute contra ele.
+1642 Você nasceu filho de um guerreiro...|Se chegar o dia em que tiver de enfrentá-lo,|deve estar preparado para essa possibilidade.
+1643 Demônio é mau, então tem que morrer!
+1644 Hah! Demônio só serve para ser morto!
+1645 Vá esperar no dojo.
+1646 Por que não vai esperar no dojo por enquanto?
+1647 A justiça sempre vence, garoto. Agora vá esperar no dojo.
+1648 É melhor você esperar no dojo por enquanto...
+1649 Você vai voltar para o dojo?
+1650 Agora, some daqui! Vá para casa ou algo assim!
+1651 Ele era só uma criança, sabe...
+1652 É, bem...
+1653 O que eu podia dizer a ele...?
+1654 O que mais eu podia dizer...?
+1655 Eu falei algo errado?
+1656 Tenho uma enorme dívida com vocês... O país está em caos.|Acharei um modo de guiá-lo de volta à união...|Talvez então nos vejamos mais uma vez!
+1657 Obrigado por salvar o meu pai!
+1658 Boa sorte na batalha contra Mizuki...
+1659 Senhor Wan-Fu! O seu irmão... Wan-Long acordou!
+1660 Ah! Ele tem sorte! Talvez mais do que merece.|@... talvez ele e eu ainda possamos unir esta terra.
+1661 Parece um bom plano!
+1662 Com o senhor no comando, tenho certeza de que vai dar certo.
+1663 É só manter viva a causa da justiça, cara!
+1664 Seria um excelente desfecho, de fato...
+1665 Vocês dois, nada de brigar!
+1666 Tanto faz...
+1667 Acho que... deve ser bom... ter um irmão.|Eu não tenho ninguém... Vivo só neste mundo...
+1668 Não é verdade, seu Reon... Você tem a gente!
+1669 ...|Acho que sim.
+1670 É melhor irmos...!
+1671 Vamos, Reon!
+1672 Vamos indo, Reon?
+1673 Anda, Reon!
+1674 Meus amigos mercadores ainda estão presos lá dentro...|Por favor! Vocês não vão ajudá-los?
+1675 Ainda bem que os demônios não nos comeram...|Mas ainda não temos nada para comer.
+1676 Nosso cozinheiro-chefe voltou, mas faltam ingredientes.|Os mercadores ainda não voltaram...
+1677 Muito obrigado por libertarem o povo!
+1678 Os mercadores enfim voltaram.|Agora não precisamos mais nos preocupar com comida...
+1679 Agora temos comida de novo...|Mas ainda há demônios no palácio...
+1680 Enfim podemos comer de novo... nossa, que fome.
+1681 Estou me exercitando, porque comi demais!
+1682 Agora não precisamos mais temer o domínio dos demônios!|Muito obrigado.
+1683 Nossa cidade voltou ao normal, graças a vocês...
+1684 Que bom ver que estão bem.
+1685 Graças a vocês, podemos viver em paz de novo...!
+1686 É, aqui se come a melhor comida do país!
+1687 O senhor Wan-Fu parece bem mais feliz com o irmão em casa...
+1688 Ouvi que o senhor Wan-Long voltou ao dojo!|A adversidade forma o caráter, sabem...|Agora o dojo vai prosperar ainda mais.
+1689 Muito obrigado... por tudo o que fizeram...
+1690 Ahh, cozinhar é mesmo o máximo. E a comida chinesa é a melhor|do mundo!
+1691 O que acham? Agora teremos paz aqui... Não é?
+1692 Os senhores Wan-Fu e Wan-Long são ótimos governantes.|Todos vibraram quando fizeram as pazes!
+1693 Todo mundo está bem melhor agora.
+1694 A paz é uma coisa maravilhosa.
+1695 Vieram comer mais da nossa ótima comida?|Eu entendo bem por quê!
+1696 Achei que era morango, mas era pimenta!|Nossa, como ardia!
+1697 O senhor Wan-Long parece mais animado... ainda bem.
+1698 Com os senhores Wan-Fu e Wan-Long no governo,|viveremos em paz por muito tempo!
+1699 Eu era muito tímida quando conheci os dois...|Mas, desde então, o dojo ficou muito popular.
+1700 Podem pedir para ele não se esforçar demais?|Eu me preocupo tanto com ele...
+1701 Aiá! Quando chegaram visitas tão ilustres?|Por favor, fiquem à vontade! São sempre bem-vindos!|Nenhum favor paga uma dívida destas!
+1702 Vocês ajudaram muito o meu pai... Eu também vou me esforçar!
+1703 Vou continuar ao lado do meu irmão para unir esta nação.
+1704 Com Wan-Fu ao meu lado, não vou me perder de novo!
+1705 Obrigado por nos ajudarem!
+1706 Os mercadores já reabasteceram o nosso estoque...|Muito obrigado por tudo o que fizeram.
+1707 Queria poder retribuir, mas não tenho nada...|Não é muito, mas aceitem isto, por favor...
+1708 Obteve Pó <7>.
+1709 Certo, agora vamos aos negócios.
+1710 Durmam bem...!
+1711 Receio que o dinheiro não seja suficiente...
+1712 Ei, o que me dizem? Tenho aqui um Saquê Fino...|Só 1000 GP...>Sim>Não
+1713 Quando o SP acabar, tomem um gole disto!
+1714 O que foi? Não gostam do sabor?
+1715 O dinheiro não dá para comprar...
+1716 Oh, céus... sinto muito, mas não cabe mais nada.
+1717 Ainda saem demônios de Tiananmen!|Se eu fosse vocês, não entraria lá...!
+1718 Relaxem e divirtam-se aqui, bons viajantes.
+1719 Ahh, a paz é uma coisa maravilhosa.
+1720 Aqui se serve a melhor comida do país!
+1721 Achei que era morango, mas era pimenta!|Nossa, como ardia! Nunca mais roubo comida!
+1722 Paz e harmonia são o que há de melhor!
+1723 Este dojo é muito famoso, sabiam?
+1724 Às vezes me preocupo com ele...|Só não quero que se esforce demais.
+1725 Minha comida é tão gostosa que vocês nunca vão esquecer!
+1726 Vocês ajudaram o meu pai, então também vou me esforçar.
+1727 Eu sou Wan-Fu! E varri os demônios desta cidade!|Ouvi histórias sobre vocês!|Viajam pelo mundo para destruir os Sinos da Alma...|É uma tarefa enorme, e rezo pelo sucesso de vocês!
+1728 Eu sou Wan-Long... irmão de Wan-Fu, um pouco mais velho.|O Sino da Alma da nossa terra já foi destruído!|Mas não podemos sair daqui, então o resto é com vocês!
+1729 Então Wan-Fu tem um irmão gêmeo...
+1730 Isso... isso é... um pão de carne?!|É o meu prato favorito! Não me diga que foi o cozinheiro|do restaurante que fez... Foi! Eu sei! Esse cheiro,|essa aparência... Não... não aguento só olhar...|Eu preciso comer!
+1731 O quê?!|Vão me dar esta delícia assim, de graça?!|Vocês devem ser as pessoas mais bondosas do mundo!|Ah, querem passar? Claro, vão em frente!|O palácio fica logo adiante!|Mas há paredes invisíveis, é fácil se perder!|E está cheio de demônios! Muito cuidado!
+1732 É bom vocês matarem a dama Youkihi, viu...|Senão, vou ficar muito encrencado.
+1733 Aqui é Pequim...|Nosso herói, Wan-Fu, expulsou os demônios do|palácio ao norte!|Todos estão animados com a reconstrução!|Fiquem o tempo que quiserem.
+1734 Aqui é Pequim...|Os demônios fizeram um estrago, mas vamos ficar bem.|E é a vocês que devemos isso!
+1735 Graças a vocês, os mercadores voltaram.|Logo vamos repor os ingredientes...|Esperem só, e todos vão comer bem de novo!
+1736 E então, como estava o pão de carne?
+1737 E como o senhor sabe disso, vovô?
+1738 Então o senhor... de algum modo sabe de tudo...?
+1739 Hein?! Ei, moço... quem diabos é o senhor...?
+1740 Quê...?! Ele sumiu!
+1741 Ai! Mas o que...?! Aonde ele foi?
+1742 Uau! Isso foi ninjutsu?!
+1743 Hum! Que coisa bizarra...!
+1744 Opa! Que diabos?!
+1745 Mas o que...?! Era... mais um demônio?
+1746 Heh heh heh...|Só queria agradecer pelo seu trabalho duro...!|Heh heh... hã...
+1747 Só queria que soubesse que admiro muito o seu trabalho.|Então... hum... tome...
+1748 Bommm dia! Parece que hoje o dia vai ser lindo!
+1749 Aqui está...
+1750 Está com fome?
+1751 Hunf... que cara amarrada é essa...?|Ei, Reon! Vê se acorda!
+1752 Dar o Pão de Carne ao porteiro?>Sim>Não
+1753 (snif snif)...|O que... que cheiro maravilhoso é esse...?
+1754 (Pelo jeito, sobrou para mim.)|Trouxemos um presente pelo seu trabalho duro...
+1755 A propósito, faz tempo que não vejo o senhor Wan-Long...|Não sei por quê, mas isso me preocupa...
+1756 Talvez os demônios o tenham enfeitiçado...|Por favor, não vão ajudá-lo? Sei que têm força para isso!
+1757 Bem, falando assim, como posso dizer não?|Certo! Então fique aqui.|Vou dar um jeito de entrar naquele palácio...|e tirar Wan-Fu da prisão!
+1758 Entendo. Então faremos o que pede.|Ajudaremos com prazer, como pudermos...|E, quem sabe, livraremos Pequim de vez dos demônios!
+1759 Certo! Já entendi.|Vamos invadir o covil dos vilões e trazer Wan-Fu!|Pela justiça! Vamos, Poppy! Vamos, pessoal!
+1760 Nunca soube dizer não a uma bela mulher.|Ainda que sejamos de nações diferentes...|a saudade de quem amamos é sempre igual...|Não tema. Pode contar comigo.|Apesar da minha pobre técnica, farei o que puder...
+1761 Pode deixar! Deixa tudo comigo!|Vou bater nos malvados e trazer Wan-Fu para casa!
+1762 Hahaha... Ora, que surpresa...|Todos os seus governantes precisam de mim, ou só este?
+1763 Heh... por que eu arriscaria o pescoço para salvá-lo?|Ele se meteu nisso por burrice; que pague o preço.|Prefiro ir beber... Vamos, Reon.
+1764 (suspiro)...|Entendo... deixe o Wan-Fu comigo.|Juro que o trarei de volta!
+1765 Muito obrigada...
+1766 Os boatos sobre o senhor Wan-Fu estão me abalando...|Queria entrar no palácio e descobrir a verdade.|Mas o próprio Wan-Fu me mandou ficar e guardar o dojo.|Não posso desobedecer a uma ordem direta, posso?
+1767 Estou tão feliz por ter Wan-Fu de volta em casa...|Muito obrigada...
+1768 Acho que o senhor Wan-Long...|Bem, ele deve querer saber o que o irmão está pensando...|Malditos demônios!
+1769 Seja como for, uma criatura capaz de levar grandes homens|a atos tão terríveis deve ser mesmo pavorosa...
+1770 O senhor Wan-Fu recobrou o juízo sozinho...|Mas o senhor Wan-Long...|Os dois só parecem ver o governo de modos diferentes.
+1771 Só esta pousada e a farmácia estão abertas...|Todos foram presos em Tiananmen.
+1772 Todos estão a salvo de novo! Obrigado!|Mas... o que passou pela cabeça da dama Youkihi?
+1773 A dama Youkihi era um demônio?!|É verdade?!|Não acredito...
+1774 Os senhores Wan-Fu e Wan-Long estão juntos de novo...!|Agora Pequim inteira pode relaxar!
+1775 Há pouco tempo, Pequim estava infestada de demônios!|Mas, graças a Wan-Fu e Wan-Long, está tudo bem agora!
+1776 Entendo... bem, voltem outra hora, então.
+1777 Xie xie!
+1778 Wan-Long não está mais no dojo...|Ele e o meu marido, Wan-Fu, brigaram, e ele partiu...
+1779 Muito obrigada!|Wan-Fu voltou são e salvo ao dojo...|Embora só tenha gritado para saber se eu estava bem...|Logo saiu de novo, para o palácio ao norte.|Não consigo deixar de me preocupar com ele...
+1780 Como... como Wan-Long pôde fazer coisas tão terríveis...?|Aliar-se a demônios e lutar contra o próprio irmão...|Que homem horrível...
+1781 Bons viajantes, vocês são mais do que aparentam...|Ouçam as divagações de um velho gagá...|Já fui Grão-Camareiro da Cidade Proibida, sabiam?|A dama Youkihi já foi uma ótima pessoa! Mas mudou...|De repente, começou a prender todo o povo nas|celas de Tiananmen e isolou tudo da cidade.|A famosa Cidade Proibida está cheia de demônios.|Tentei fazê-la parar... mas ela não me ouviu...|Na verdade, mal saí de lá com vida...
+1782 O senhor Wan-Fu nunca trairia o povo!|Pode ser meio seco, mas é um bom homem!|Ele só deve discutir política com a dama Youkihi!
+1783 O senhor Wan-Long sempre abusou da força bruta...|Acho que esse sempre foi o seu ponto fraco.|É igual ao irmão no rosto e na força,|mas falta muito para ser tão bom governante.
+1784 Minha senhora...|Vejo que é hora de um velho voltar a servir...
+1785 Quê? O senhor Wan-Fu está bem? Ainda bem!|Mas devia estar sob um feitiço muito forte...
+1786 Ah, então era isso! Eu sabia desde o começo...|O senhor Wan-Fu nunca faria mal ao próprio povo!
+1787 Este portão está fechado há muito tempo...|Serve para manter os demônios do lado de fora...|O problema é que também não dá para fugir por ele.
+1788 O senhor Wan-Fu sempre foi tão bom...|E tão forte...|Eu... eu nunca mais vou acreditar em ninguém!
+1789 Ebaaaaaa!!|O portão logo vai abrir, e vou poder brincar lá fora!
+1790 Com Wan-Fu aqui, aqueles demônios nunca mais vão chegar|perto de Pequim!
+1791 Droga... será que o meu pai está mesmo com os demônios...?
+1792 Eu ainda digo que o meu pai vai voltar bem.
+1793 Ah, são vocês! Há tempos lhes devo muito!|Correm muitas histórias sobre os seus feitos...|Vocês enfrentaram os demônios e desfizeram o mal da|dama Youkihi e do meu irmão... e o Sino da Alma!|Vamos frustrar os planos de Mizuki!
+1794 Foram vocês que ajudaram os nossos governantes...|Muito obrigado!
+1795 Este é o dojo de Wan-Fu, mas o mestre não está.|Posso ajudar em algo?
+1796 Vocês são incríveis! Eu não pude ajudar em nada...
+1797 Vieram treinar para ficar mais fortes?>Sim>Não
+1798 Então tentem enfrentar estes...
+1799 Entendo. Bem, avisem se mudarem de ideia.
+1800 Muito bem! Excelente técnica.
+1801 Muito bem! Vou rezar pela segurança de vocês...
+1802 Que pena... Voltem quando quiserem tentar de novo.
+1803 Vocês estão bem? Parecem ter passado por lutas duras.|Meu nome é Sieger.|Vão à pousada e procurem os Cavaleiros do Leão Vermelho.|Juntos, atacaremos o lacaio de Mizuki, St. Germain!|Vamos, Nachtmusik!
+1804 Eu sou Lou, chefe da trupe dos Ilusionistas. Muito prazer.|Vocês procuram os Sinos da Alma, certo?|Estamos juntando informações sobre eles.
+1805 St. Germain...? Temos que nos preparar!
+1806 St. Germain tem um poder incrível...|Tomem cuidado.
+1807 Espadachins de toda a Europa estão se reunindo...|O que será que está acontecendo?
+1808 Os demônios começaram o ataque!|Paris está perdida!
+1809 Os demônios querem Paris? É sério?
+1810 Os Cavaleiros da Rosa Branca foram dizimados!|Quem vai defender Paris agora?!
+1811 Espadachins de muitas nações vieram a Paris para um|ataque conjunto contra St. Germain...|As ruas ficam fechadas até isso se resolver!
+1812 O que houve com os fuzileiros?! Foram comer, por acaso?|Não me digam que debandaram!!
+1813 Anda havendo muitos roubos nas mansões dos nobres...|Demônios e ladrões... o que mais falta?
+1814 Primeiro ladrões, agora fantasmas! O que há com este país?!
+1815 Eu acredito em Sieger... Tenho fé nele.
+1816 Viemos de tão longe para ver...|Quando o Arco do Triunfo vai abrir?!
+1817 Nossa... hoje a noite vai ser ótima! Quê?! Não fui convidado...
+1818 O que acham? É uma marca famosíssima em Paris!|É uma legítima bolsa Joe Higashi! Não é linda?
+1819 Hum... isso não é... pele de jacaré?|Não ouve o grito das criaturas mortas...?|Isto...! A Mãe Natureza choraria ao ver isto!
+1820 Hã, eu fico com as bananas...
+1821 Queremos passear. Ainda não dá para sair?
+1822 Vim a Paris... em busca de um pouco de amor...
+1823 Haverá um baile para animar as tropas.|Faz sentido, mas não vai atrair demônios?
+1824 Dizem que a própria rainha Antonieta organiza o baile...|Se eu pudesse vê-la uma só vez...|Ah, paciência.
+1825 Quero ir ao Palácio de Versalhes!|Nem que seja só para ver a rainha...
+1826 Um ladrão invadiu a Casa Corday, no oeste da cidade!|Será aquele gigante de quem tanto falam...?|E a Casa Corday é bem rica...|Devia ter muita coisa para atrair um ladrão...
+1827 Vi uma camponesa tentando vender flores.|Ela é de classe inferior à minha, mas...|pensei em convidá-la para o baile no palácio...|Que bobagem a minha, não? Haha!
+1828 Apareceu algo no lugar da igreja?
+1829 Agora o baile está arruinado! Pobre rainha...|O quê?! A rainha era um demônio?!|Que absurdo!
+1830 Que barulhão... o que houve com o palácio?
+1831 Então o Arco do Triunfo saiu do subsolo?|Ei, espere...|Quem deu esse nome, afinal?
+1832 Eu queria muito ir com todo mundo...|Mas vou ter paciência.
+1833 Como o Arco do Triunfo saiu do chão?
+1834 O Palácio de Versalhes sumiu?!
+1835 Onde será que o meu amor me espera?
+1836 Que terrível... e eu me sinto tão impotente...
+1837 Os demônios estão atacando? O que vamos fazer?!
+1838 Espero que as pessoas no palácio estejam bem...
+1839 Então, Reon... o que pretende fazer?
+1840 Os demônios se foram! Eba!
+1841 Viva o nosso exército! Paris está livre de novo!|Daqui, podemos partir para limpar a Europa!
+1842 Sem os demônios, agora podemos relaxar.
+1843 Agora podemos viver em paz de novo. Merci beaucoup!
+1844 Paris não é linda?
+1845 Droga... um dia ainda vou brilhar em um baile!
+1846 Onde vocês moram? Já pensaram em ficar aqui?
+1847 O Arco do Triunfo está sendo consertado...|Logo será mais um monumento à glória de Paris!
+1848 Tenho medo do Arco do Triunfo.|Eu nunca entraria lá.
+1849 Que bom que vim para cá!
+1850 Ainda não achei o meu amor aqui... (snif)
+1851 O palácio está em reforma.
+1852 Estamos em obras... Desculpem o transtorno.
+1853 Então o proletariado e a burguesia podem cooperar!|Quando o lar está em jogo, tudo pode acontecer.
+1854 St. Germain foi derrotado, e os seus lacaios se foram!|Talvez agora a Europa possa ser livre.
+1855 Queria que alguém me convidasse para o baile.
+1856 Por que não recebi um convite?|Adoraria dançar com um cavalheiro forte e bonito.
+1857 Senhorita Charlotte, não precisa se esforçar tanto.|O seu lar estará sempre aberto para você.
+1858 Se a jornada pesar, senhorita, o seu lar a espera.
+1859 Não se preocupe, irmã!|Serei forte como você para proteger a Casa Corday!
+1860 Ah, minha querida... só posso lhe dar conselhos,|mas, por favor, cuide-se.
+1861 Se virem uma espadachim chamada Charlotte...|podem pedir que ela volte para casa?
+1862 Se virem uma moça chamada Charlotte na viagem,|digam que a mãe dela está com saudades, sim?
+1863 Eu também quero ficar forte...|Quando eu crescer, vocês me ensinam a usar a espada?
+1864 Parece que temos uma dívida com vocês. Tudo está melhorando.
+1865 (resmungo)
+1866 Só entra quem tiver convite por escrito!|Não podem simplesmente ver a rainha Antonieta!|Com tantos demônios à espreita, toda Paris...|aliás, toda a Europa corre perigo!
+1867 Bem-vindos ao Palácio de Versalhes!|Têm o convite? Ótimo!|Muitas autoridades já chegaram!
+1868 Bem-vindos ao Palácio de Versalhes!|Por favor, entrem!|Entrando agora... @ e o seu estimado grupo!
+1869 O palácio está em ruínas! Que diabos foi aquela luz?!
+1870 O baile vai ser um grande evento!|Não é de espantar, com tantos heróis num só lugar!|Uma festa digna da rainha!
+1871 Bem-vindos ao Palácio de Versalhes!|Nossa... que exóticos...
+1872 Bem-vindos ao Palácio de Versalhes!|Por favor, divirtam-se!
+1873 Meu Deus... o palácio... mas a rainha está bem?|O quê?! Ela era um demônio?! Não...!|Então Paris está perdida!
+1874 Quero ajudar a combater os demônios, mas não me deixam!
+1875 A rainha Antonieta vai escolher um cavaleiro como par...|Queria ter recebido um convite...
+1876 Irmã...? Charlotte, é você?!
+1877 Oh, Cardin! Que bom ver você! Está com ótima cara...!|O Balman está com você?
+1878 Está lá dentro, mas anda deprimido desde que roubaram|as nossas relíquias. Talvez nunca mais saia.
+1879 Senhorita Charlotte, que bom vê-la.|Devo lembrá-la de que não precisa se esforçar tanto.|Como mordomo da Casa Corday, estarei sempre aqui!|Mesmo velho, sempre penso no seu bem.|Oh... preciso avisar o senhor da casa!
+1880 Oh, céus! Charlotte!
+1881 Oh... minha menina... é você mesmo?
+1882 Pai... mãe... perdoem a longa ausência sem cartas.
+1883 Caçar demônios é perigoso demais para uma mulher...|Por favor, encerre essa missão e volte para casa...|Na sua idade, já devia estar se casando.|Quem sabe com este belo rapaz.
+1884 Mã... mãe... podemos falar disso depois?|Não na frente dos meus amigos...
+1885 Oh, céus, tem razão. Que falta de modos a minha.
+1886 Então me diga, de qual destes cavalheiros você gosta?
+1887 Mãe, por favor! Agora não é hora!
+1888 Deixe de bobagem, querida. Não precisa ter vergonha.
+1889 Muito prazer. Sou a mãe de Charlotte...|E então, já marcaram a data do casamento...?
+1890 Viajei ao Japão para deter um ser chamado Mizuki.|É uma criatura vil, também por trás da crise na França!|Peço humildemente a sua compreensão e ajuda!
+1891 @? Sinto muito, mas com licença!

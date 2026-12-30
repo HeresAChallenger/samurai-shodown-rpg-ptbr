@@ -1,0 +1,521 @@
+4729 Hahaha... esta alma... e este corpo... me servem bem...
+4730 Haha... sim... posso usar isto... Hahaha... serve muito bem!
+4731 Eu ainda não... fui... vencida!!
+4732 Raagkgk? O espírito... ainda se rebela!
+4733 . . . Prisão! Selo da Ruína!
+4734 Ggggrrrrgyaaaagghhh!!!! Mal... dita...!!
+4735 Rrryaakkkkgggg!!|Eras se passaram desde que me manifestei neste mundo...|Magnífico! Agora, tolos mortais... tremam de desespero!!
+4736 Ressonância da Alma Divina!!
+4737 Demônio que quer virar humano não pode me ferir, verme!
+4738 Kaaahrrgh! Tome isto!
+4739 Ghrrrrgggkk... rraaagggkkkk!
+4740 Conseguimos?
+4741 Acabou...?
+4742 Bom trabalho, pessoal!
+4743 Parece que tivemos êxito.
+4744 Hunf... e eu esperando me impressionar.
+4745 Conseguimos!
+4746 Não...|Receio que ainda não...
+4747 . . . Acho que não...
+4748 Sinto tanto poder!
+4749 Ah-ha...
+4750 Está tão forte quanto antes?!
+4751 Não podemos desistir agora!
+4752 Está ainda mais forte que antes!
+4753 Mantenham o foco!
+4754 Droga!!!
+4755 Eu me lembro... algo sobre um demônio... O que era...?|Não entendo... mas acho que preciso procurar por aí.|Deve haver uma pista em algum lugar de Kyo...
+4756 Ei, você!
+4757 Tenho que continuar procurando...
+4758 ...Ei!!
+4759 Ai!!
+4760 Isso doeu!
+4761 Você está procurando alguma coisa, não está?
+4762 Como o senhor sabe?!
+4763 Hohoho!|A gente sabe de muita coisa quando chega à minha idade...|Meu nome é Caffeine Nicotine... um sacerdote, é claro.
+4764 Eu sou Hisame Shizumaru.|Estou procurando... um demônio.
+4765 Hum, um demônio, é...?
+4766 Sim...|Ouvi rumores sobre Kyo, então pensei em vir aqui...|Hã... por acaso o senhor sabe de alguma coisa?
+4767 Hum...|Não sei se o seu demônio tem a ver com os desastres|recentes... mas sei de algumas coisas...|Tenho umas perguntas. As respostas decidirão o seu|caminho. Vamos... começar?
+4768 Primeiro, esse demônio...|Acha que ele é o culpado pelos desastres recentes?>Acho que sim>Acho que não
+4769 E, quando o encontrar... o que fará?>Vou matá-lo>Vou falar com ele
+4770 Se ele não tiver culpa, você investigará o desastre?>Sim>Não
+4771 ...Some daqui!
+4772 ...|(cof cof cof!)
+4773 Ei, você conhece o meu irmão, Tam Tam?
+4774 Não tem nenhum adversário forte aqui em Kyo?
+4775 Adoro como o Konril é geladinho!
+4776 Já fechamos por hoje. Volte outro dia, por favor!
+4777 Poppy e eu defendemos a paz aqui em Kyo!
+4778 Vou assar vivo qualquer inimigo com as minhas chamas!
+4779 Onde será que a Yuri se meteu?
+4780 Por favor, seja sempre gentil com a natureza!
+4781 E então? O caminho já está aberto faz tempo...
+4782 Roupa, vida e lavanderia!
+4783 Eu... sou... Rugal...|Você... quer ir... ao lado sul... da cidade?>Sim>Não
+4784 Você é feliz...?
+4785 Volta aqui, Kazuki!!
+4786 Droga, Sogetsu! Você nunca desiste?!
+4787 Grrrr... Eu sou Shishioh...|Quer ir ao lado norte da cidade...?>Sim>Não
+4788 É!!
+4789 Ainda não fiz nada... Não adianta correr...|Não adianta...
+4790 ...|Não preciso de nada daqui. Vou procurar em outro lugar.
+4791 Está fechado... Vou procurar em outro lugar.
+4792 A pressa é inimiga da perfeição... não há outra conclusão.|No norte de Kyo há um espadachim chamado Haohmaru.|Você devia ir vê-lo.|Ele parece um brutamontes, mas de bobo não tem nada...
+4793 Ei! Se não é o Shizumaru! O que o traz aqui?
+4794 Ah... olá, Haohmaru... hã...|Por acaso ouviu algo sobre o demônio?
+4795 Demônio...? Ah, sim, isso...
+4796 Então sabe de alguma coisa?!
+4797 Já soube do que anda acontecendo aqui em Kyo?
+4798 Passaram dezesseis samurais por aqui neste mês!|E cada um deles foi cortado como bambu.
+4799 Uma das vítimas disse que foi um demônio que a atacou...|Pouco antes de morrer...
+4800 Morto... pelo demônio...
+4801 É só isso que eu sei.|O resto, você vai ter que descobrir por conta própria.
+4802 Acho que sim. Obrigado, Haohmaru.
+4803 Boa tarde, senhor Ukyo!
+4804 (cof cof...) Ora, se não é o Shizumaru...
+4805 Hã... o senhor está com boa aparência.
+4806 A tosse não lhe diz nada?!|Mas estou melhor do que de costume, na verdade...
+4807 (Será mesmo...?)
+4808 Enfim... o que o traz aqui?
+4809 Bem, para ser sincero...
+4810 Hum...|Luz da lua nova, noite sombreada por nuvens,|sombras ainda restam. Ukyo|(cof)... O agressor costuma aparecer tarde da noite.
+4811 Entendi. Obrigado, senhor!
+4812 (cof cof)... Shizumaru!|Criança tem que ir cedo para a cama!
+4813 (cof cof) (cof cof cof)...!!!
+4814 Até logo, senhor Ukyo!
+4815 Ah... oi, Rimururu!
+4816 ...Olá...
+4817 O que foi? Você parece chateada com alguma coisa...
+4818 Pareço...?
+4819 Não está com aquele seu jeito despreocupado.
+4820 Hã... despreocupado...? Ah, quieto! Não é para dizer isso!
+4821 Hein...? Dizer o quê...?
+4822 Estou tentando mudar de imagem e ficar mais popular!|Quero parecer menos atrevida e mais recatada!
+4823 Ha... hahahaha... hã, tá. Entendi. Boa sorte com isso.
+4824 Mas o que você faz aqui?
+4825 Ah, é... você ouviu falar de um demônio?
+4826 O que anda aprontando por toda Kyo?
+4827 Sim... qualquer informação ajuda.
+4828 Bem, só sei que ele tinha uma espada enorme...|E ele mesmo era bem grande...
+4829 Ah, é! Aposto que Nakoruru sabe mais.|Ela está na hospedaria, no sul de Kyo.
+4830 Está?? Obrigado, Rimururu!
+4831 Ah, oi, Rimururu!
+4832 Oi... Até mais...
+4833 Hein...? Que estranho...
+4834 Tomara que a senhorita Nakoruru saiba de alguma coisa.
+4835 Aieeeee...
+4836 ...?! Sinto...
+4837 Shizumaru, cuidado!!
+4838 Senhorita Nakoruru!
+4839 Tome cuidado, Shizumaru...
+4840 Unnghh...
+4841 Obrigado, senhorita Nakoruru...
+4842 Sim... mas... aquele era o demônio assassino, não era?
+4843 Sim... a sede de sangue dele era assustadora...|Sem falar que...
+4844 Não senti nele remorso pelas vidas que tirou...|Mas também não senti alegria nenhuma...
+4845 Então... por quê...?
+4846 Isso, receio que eu não saiba...
+4847 Mas, afinal, o que o traz aqui?
+4848 Ah, é mesmo! Sabe alguma coisa sobre aquele demônio?
+4849 Ahh... Sugiro que fale com a sacerdotisa, Asamiya Athena...|Ela deve saber bem mais.
+4850 Asamiya... Athena...?!
+4851 Deve estar perto do Teatro Hashimoto.
+4852 Certo, vou até lá.|Já vou indo, então... obrigado pela ajuda!
+4853 Cuide-se!
+4854 Hã... com licença... você é Asamiya Athena?
+4855 Sim... e você é?
+4856 Meu nome é Hisame Shizumaru. Disseram que você...|sabe muito sobre o demônio.
+4857 E daí...?
+4858 Por favor... preciso saber tudo o que puder me contar!
+4859 E por que você quer saber?
+4860 Claro... é que...
+4861 Certo... Eu entendo.
+4862 Bem... Há um homem aqui em Kyo...|Há pouco, perdeu a humanidade e virou uma espécie de demônio.|Seu poder é indescritível, e seu nome é Minazuki Zankuro.
+4863 Minazuki... Zankuro.
+4864 Ele busca sem descanso uma força cada vez maior...|Com o tempo, o sangue em sua lâmina o consumiu...|Hoje só resta uma criatura assassina.
+4865 Não sei se ele é o demônio de que você se lembra.|Mas vai encontrá-lo antes do fim da sua jornada.|Isso eu consigo ver.
+4866 Precisa encontrar Zankuro... o demônio em pessoa...|Se quer mesmo saber.
+4867 ...Eu...
+4868 Prevejo que ele aparecerá hoje, à meia-noite...|na rua principal do sul de Kyo. Cabe a você decidir se vai|encontrá-lo.
+4869 Certo... obrigado, senhorita Athena.
+4870 Ir à rua principal do sul de Kyo?>Sim>Não
+4871 Uma brisa move a relva sob o luar prateado...|Ouve-se um pequeno ruído... e lá estava o demônio.
+4872 Rrrr... você...
+4873 (É quase como se eu...) Você... me conhece de algum lugar?
+4874 Se quer que eu responda às suas perguntas...|então me derrote em batalha!
+4875 O ar pesa com o silêncio e uma terrível escuridão...|E então um vento fraco começa a soprar...
+4876 Dizem que é agora que o demônio aparece... e cá estou.|Procurei tanto por ele... então por que eu...
+4877 Será que só tenho medo dele...?|Ou tenho medo de descobrir mais sobre mim mesmo...?
+4878 Sim... já sei quem ele é. O demônio, Minazuki Zankuro...
+4879 Uuk! Uup uuuukkkk!! (Mas eu estou bem aqui...!!)
+4880 Espere...!
+4881 Ih!?
+4882 ...|(cof cof cof cof!)
+4883 Já fechamos por hoje. Volte outro dia, por favor!
+4884 E então? O caminho já está aberto há um tempo...
+4885 Grrrr... Eu... sou Shishioh...|Quer ir ao lado norte da cidade...?>Sim>Não
+4886 Ah, sim...|Há alguém no norte de Kyo que estudou o demônio...|Creio que se chama Yamauchi Renshin...
+4887 Yamauchi... Renshin?
+4888 Onde é que ele estava... hum. Não me lembro bem.|Por ora, sugiro ir ao Teatro Hashimoto e tentar|falar com a sacerdotisa, Asamiya Athena.|Ela pode saber algo de útil.
+4889 Hã, com licença... você conhece Yamauchi Renshin?
+4890 Ele está em apuros...?
+4891 Não, só quero perguntar uma coisa a ele.
+4892 ...E o que seria?
+4893 É só... sobre o demônio...
+4894 ...!!|Quem lhe falou disso?!
+4895 Um homem chamado Caffeine Nicotine, na verdade...
+4896 Ah, sim, aquele velho...|Bem, o senhor Renshin morou uns três anos no segundo|andar da hospedaria... mas está de mudança...|Para algum lugar no norte de Kyo, acho.
+4897 Ela também não sabia de nada...
+4898 Desculpe não poder ajudar mais.
+4899 Já achou o senhor Renshin...?
+4900 Procuro alguém chamado Yamauchi Renshin...|Você o conhece...?
+4901 Hum? E por que está procurando essa pessoa...?
+4902 Tenho umas perguntas sobre o demônio...
+4903 Ora, ora... o demônio.|O que você poderia querer com ele?
+4904 Também tenho umas perguntas para fazer a ele...
+4905 Ah, entendi... mas isso não é perigoso?
+4906 Não tem problema... Eu sou espadachim!
+4907 Tá! Então vou ajudar você!
+4908 Hein? Bem, hã...
+4909 Não se preocupe...|As pessoas têm que se ajudar, né?
+4910 Mas... escute...
+4911 Vou com você até o fim!
+4912 Estou procurando o demônio!
+4913 Nossa, que legal. Boa sorte!!
+4914 Sabe alguma coisa sobre o demônio?
+4915 Não... Nada que lhe sirva.
+4916 Ah, tudo bem. Obrigado pela atenção.
+4917 Com licença... você aí, com maquiagem de defunto!|Conhece alguém chamado Yamauchi Renshin?
+4918 Que falta de educação, meu jovem... (cof cof)
+4919 Ah! Senhor Tachibana Ukyo! Há quanto tempo!|Está com ótima aparência hoje!
+4920 (cof cof)... ah, senhorita Rimururu! Notou?|Faz tempo que não me sinto tão bem.
+4921 Nossa! Que ótimo ouvir isso!
+4922 Mas devo perguntar... (cof)... O que faz aqui?
+4923 Vim com este garoto porque ele vai matar o demônio...
+4924 Eu podia fazer isso sozinho...
+4925 . . . Entendo.|Nesse caso, permitam que eu também ajude.
+4926 Sério? Seria uma ajuda enorme! Não é ótimo, Shizumaru?
+4927 Pare de falar por mim!!
+4928 Não é bom um jovem ser tão tímido... (cof cof)...|Dizem que o demônio aparece à meia-noite.|Mulheres e crianças estão aflitas, como podem imaginar...|Eu mesmo não conheço esse Renshin.|Mas soube de um fanático por lavanderia no norte de Kyo.|Que tal irmos procurá-lo?
+4929 Eba! Em três, vai ser ainda mais fácil!
+4930 (suspiro) Tá... façam o que quiserem...
+4931 Ei! Moço! Você aí, o pálido!
+4932 (cof, cof)!!
+4933 (cof cof)... S... sim?
+4934 Conhece alguém chamado Yamauchi Renshin?
+4935 Hum... receio que não. Mas, o mais importante...
+4936 O mais importante...?!
+4937 Você... por acaso conhece um bom médico?
+4938 Hã... não...
+4939 Qual é a de vocês?
+4940 Bem, o filho do primo da amiga da filha da irmã mais|velha do Renshin é... este garoto!
+4941 Senhorita Rimururu...|Acho que aí já é demais.
+4942 É, acho que sim...|Ah! Parece alguém do norte de Kyo!|No pagode de três andares, acho.
+4943 Ebaaa! Obrigada, moço!
+4944 Eu ajudei...?
+4945 T-tá bom, vamos!
+4946 É aqui...
+4947 ...?!|Sinto cheiro de sangue...
+4948 Ah, não! Temos que chamar o médico!
+4949 Por favor, aguente firme!
+4950 Ugh... quem... quem são vocês...?
+4951 Vim perguntar sobre o demônio...
+4952 O... demônio...? Leve... isto...
+4953 Você precisa... detê-lo...|...
+4954 Bem, é melhor sairmos daqui...
+4955 Mas quem fez aquilo...?
+4956 Foi... o demônio...
+4957 O que o demônio ia querer com ele...?
+4958 Leiam isto...|É um diário... sobre como criar um demônio.
+4959 Hum...|Parece que ele era mesmo Yamauchi Renshin...|E, ao que parece, também estudava inglês.|Tinha uma filha chamada Sayo... Mas, há três anos...
+4960 ...|E então?
+4961 Parece que um oficial de Kyo a matou num acidente...
+4962 Renshin guardou um rancor terrível e jurou vingança.|Até que um dia...|ele topou com alguma coisa em Nagasaki.
+4963 6 de março - Levou dois anos, mas a criação está pronta.|Fiz um demônio do próprio espírito da noite.|Agora, enfim, terei a minha vingança.
+4964 9 de março - Testei a força dele.|Matou cinco samurais quase sem esforço...|A vingança será coisa simples.
+4965 17 de março - Ele age de modo estranho. Às vezes parece|ter vontade própria. O que está havendo...?
+4966 15 de abril - É um fracasso colossal!|Já não obedece às minhas ordens. Não sei mais o que fazer...|Talvez seja melhor destruí-lo.
+4967 As anotações param aí...
+4968 Talvez a criatura é que o tenha matado...
+4969 Que tolo criaria um demônio para se vingar...?
+4970 O que foi?
+4971 Este... não é o demônio que eu procuro.
+4972 É o que parece...
+4973 Mas eu vou matar este demônio.|Este homem deteve o demônio que há em mim...|Então farei isso, por ele e pela filha!
+4974 É assim que se fala!
+4975 É só eu virar as costas um segundo... e você já fica todo|maduro.
+4976 Há quanto tempo está aí?
+4977 Mais ou menos desde o 'Foi... o demônio...'
+4978 Então ficou aí parado esse tempo todo?!
+4979 Então... e agora?
+4980 A gente se separa para procurar?
+4981 Não, nem precisa.|Ele com certeza virá até um grupo de guerreiros.
+4982 Vou chamar todo mundo!
+4983 ...!|Acho que ele está aqui!
+4984 Shizumaru!!
+4985 Parece que chegamos bem na hora, garoto!
+4986 Eu também vim!
+4987 Quanta gente à toa por aqui, viu...
+4988 M a t a r . . . s a m u r a i. M a t e m . . . p o r   f a v o r . . .
+4989 Hein?!|Tem algo estranho acontecendo aqui...
+4990 M a t e m . . . m e . . . M a t e i . . . p a i.|N ã o . . . q u e r o . . . m a t a r . . . v o c ê s . . .
+4991 Que diabos...?!
+4992 Ela sofreu tanto... por tanto tempo.|Mas eu vou pôr um fim a tudo isto!!
+4993 Uuk! Uup uuukk!! (Mas eu estou bem aqui...!!)
+4994 Chamei todo mundo para cá!
+4995 Senhorita Nakoruru! E Galford!
+4996 Eu sou adulto, droga!!
+4997 No sul de Kyo...|Primeiro, você devia ir ao santuário Kusanagi.|Pode descobrir alguma coisa lá.|Quem sabe até algo sobre o seu demônio.
+4998 Qual é a sua?
+4999 Com licença... hã...
+5000 Entendo... bem...
+5001 Sabe alguma coisa sobre os rumores de Kyo?
+5002 Hum...|Talvez...
+5003 Por favor, conte... o que anda acontecendo em Kyo...?|E-eu talvez...
+5004 ...?|Acho que você tem os seus motivos.
+5005 Então... qual é o seu nome?
+5006 Ah, desculpe!!|Sou Hisame Shizumaru. Eu... ando viajando.
+5007 Viajando...?|Bem, eu sou Kusanagi Kyo!|Dá para dizer que eu sou... hã...|meio que... o sacerdote-chefe de Kyo.
+5008 Você é sacerdote? Eu nunca ia adivinhar...
+5009 Eu falei ou não falei 'meio que'?!
+5010 Tá... desculpe.
+5011 Bem, não precisa ficar tão tenso...|Então, o que você queria saber?
+5012 Eu queria descobrir o que aconteceu aqui em Kyo...
+5013 Abaixe-se!
+5014 Não imaginava que o selo estivesse tão fraco...
+5015 O que foi aquilo...?
+5016 Você... você conseguiu ver? Que diabos...?!
+5017 ...? Ver o quê?|Aquela... luz branca e turva?
+5018 ...|Entendo.
+5019 Se você conseguiu ver...
+5020 Se conseguiu ver, então quer dizer que... ah, não pode ser!
+5021 Ah, desculpe...|Só estou brincando com você. Não é nada de mais.|Relaxe.
+5022 Bem, para ser sincero...|Há uma lenda passada aqui em Kyo há dois mil anos.
+5023 Uma lenda...?
+5024 Em repouso eterno ele jaz, preso pela Espada de Kusanagi.|Ou seja, é o poder do meu sangue, dos Kusanagi, que|mantém um certo demônio preso...
+5025 E... entendo.
+5026 Ela diz ainda que só o juramento do sangue antigo|pode romper o selo, na Conjunção 45 dos Céus.
+5027 Conjunção 45 dos Céus?
+5028 É mais ou menos agora, com dois ou três anos de folga.
+5029 Então...?!
+5030 ...|Bem, não sei o que significa a parte do sangue antigo...|Mas sei que o antigo selo está enfraquecendo.|E, seja quem for essa pessoa da lenda, com certeza não é|um homem qualquer... Está me acompanhando?
+5031 E então... o que eu vi...
+5032 Exato.|Sei que esses demônios antigos são difíceis de sentir,|mesmo para os do meu sangue. Com algumas exceções...
+5033 Quer dizer...
+5034 Pode haver um motivo maior para você estar aqui agora.|Está disposto a me ajudar?>Sim>Não
+5035 Certo, então vamos já!
+5036 Ah, qual é...?
+5037 Aonde vamos...?
+5038 Tem outra exceção... eu acho.
+5039 Outra o quê...?!
+5040 Mas não faço ideia se ele vai topar...|Bem, vamos andando!
+5041 Ei, espere...!
+5042 É aqui!
+5043 Aqui...?
+5044 Saia da frente!
+5045 Não... não tem ninguém...
+5046 Não é bem assim!
+5047 Zzzzzzzzz...
+5048 Quê... que diabos...?!
+5049 (arf, arf, arf)... Quem está aí?!
+5050 E aí? Há quanto tempo!
+5051 Kusanagi...
+5052 Isso.
+5053 O que faz aqui?!
+5054 Bem, você deve saber o que anda acontecendo...
+5055 Heh... é óbvio.
+5056 Então não adianta ficar aqui conversando.|Não temos muito tempo!
+5057 Eu sei.
+5058 Quero perguntar uma coisa ao pirralho...|Não é da sua conta... entendido?
+5059 Você sabe o que é que eu guardo?>Sim>Não
+5060 Então o que é?>O sol>A lua
+5061 Hum... tudo bem, então... mas não gosto disto.|Pode vir conosco!
+5062 Sim, ele quer o selo!
+5063 Patético... você não sabe nada de mim...|Vou perguntar mais uma vez!
+5064 É aqui!
+5065 É aqui... que fica o selo...?
+5066 Isso... terra em que é totalmente proibido pisar...|O Antigo...
+5067 Então... acho que o senhor Yagami não vem mesmo...
+5068 Senhor Kusanagiii...!
+5069 Já acabaram de enrolar...?|Se vamos fazer isto, andem logo!
+5070 Yagami!!
+5071 Senhor Yagami...
+5072 Vamos, venha, seu verme... Ou... está com medo de mim?!
+5073 Vamos acabar com isto!
+5074 (arf, arf)...
+5075 Senhor Yagami...? Tudo bem?
+5076 Fique longe de mim, nanico!
+5077 Yagami... ah, não...!
+5078 Grooooaaaaaaaooooo!!
+5079 A Fúria... do Sangue...
+5080 Pare, senhor Yagami... por quê...? Por quê...?!
+5081 Agora não adianta...|Shizumaru!!
+5082 S-sim?!
+5083 Vá na frente e cuide do selo!!
+5084 Mas... mas eu...
+5085 Vai logo!!|Você não tem mais coisas a fazer?!
+5086 Vá! Por mim... e pelo Yagami...|E pelo sangue amaldiçoado!
+5087 Kyo... acabou... Acabou mesmo...
+5088 Grrrrrr...
+5089 No dia seguinte...|Shizumaru partiu em viagem...|Embora longa e árdua...|ele não procura ninguém menos que...|Yagami!
+5090 Tome isto!
+5091 Entendo... Acho que você tem que fazer o que precisa.
+5092 Desculpe...
+5093 Não foi nada... mas, pensando bem...|No norte da cidade, no pagode de três andares, há|uma menina chamada Cham Cham. Dizem que rastreia bem...|Por que não vê se ela pode ajudar?
+5094 Meu nome é Hisame Shizumaru... Estou... procurando um demônio.
+5095 Uuuk uuk uup uuk uuuup! (Espera, Cham Cham!)|Uuk uuk uuk! (Tem algo estranho aí!)
+5096 Uuk uuk uup uuk! (Eu disse que tem algo estranho!)
+5097 Entendi.|Você acha que devemos ajudar a procurar o demônio.
+5098 Uup uup uuk! (Quer me escutar um pouco?)|Uup! (Eu não disse nada disso...)
+5099 Tá, Shizumaru! Eu sou ótima em achar coisas!|Então vou ajudar você!
+5100 Hã...|Acho que o seu amigo macaco não gostou muito da ideia...
+5101 Tsc tsc tsc...|Você é que não entende ele! Ele é sempre assim...
+5102 Bem... posso imaginar o motivo...
+5103 Quer dizer alguma coisa?
+5104 Ah, hã, não... nada mesmo...
+5105 Tá, então vamos achar esse demônio!!
+5106 Tá...
+5107 Uuk uuk uuk! (De jeito nenhum, tô fora!)
+5108 O Pak Pak também está doido para ir!
+5109 Uuk... (Você nunca me escuta...)
+5110 Vamos, Shizumaru!
+5111 Uuk uuk uuk... (Isso não vai prestar...)|Uup uuk uuk uup. (Tenho que impedir ela...)
+5112 Acho que o Pak Pak está com fome!
+5113 Ah... hã, é mesmo?
+5114 Aham.|Não é bom caçar demônio de barriga vazia!
+5115 E... entendi...|Bem, vamos indo...?
+5116 Mas por que você está procurando esse demônio?
+5117 Quer dizer, o que vai fazer quando achar?
+5118 Bem... pretendo matá-lo.
+5119 Hummm... tá... (Não entendi...)
+5120 É... é aqui?
+5121 Bem, a gente começa por aqui.
+5122 Começa?!
+5123 Desculpe...
+5124 Com licença...!!
+5125 Ei! E aí, Shizumaru?
+5126 Traga o demônio! A gente vai matar ele.
+5127 Demônio... espera, demônio?!
+5128 Ei... demônio?! Shizumaru! Que história é essa de demônio?!
+5129 A-achei que você tinha entendido o que procuramos.
+5130 Alguma coisa para matar?
+5131 Não!
+5132 Deve estar aqui em algum lugar...
+5133 Ah, eu não sabia que estava aqui! Ei, garoto!
+5134 Senhor?!
+5135 Deixe comigo! Eu cuido desse demônio...!!|Vai, Poppy!
+5136 Ele se foi...
+5137 Aonde será que ele foi...?
+5138 Acho que... aquele não era o demônio?
+5139 Você faz alguma ideia de onde está o demônio...?
+5140 Ainda não achou, é?
+5141 Grrr... ele é o demônio!
+5142 Não se deixe enganar...
+5143 Shizumaru! O demônio! O demônio!!
+5144 Certo...
+5145 Desculpe!
+5146 Hein? O que foi, Shizumaru?
+5147 Hã... sobre o demônio...
+5148 Ah, isso...|Você devia ir à loja de tecidos no norte de Kyo...|Pode descobrir algo de útil lá...
+5149 Com licença, então... e muito obrigado.
+5150 Vem, Shizumaru! Para a loja de tecidos!!
+5151 Certo, vamos lá...
+5152 Vamos láááá!!
+5153 Hã... não foi isso que eu acabei de dizer...?
+5154 (arf, arf...)
+5155 Você é um demônio, não é?! Desculpe por isto!
+5156 Q... quê...?!
+5157 Preciso matar o demônio...
+5158 Sim?!
+5159 Shizumaru! O demônio está aí?!
+5160 Então finalmente chegaram...
+5161 Não é nada... não se preocupe.|Vamos matar o demônio!
+5162 Opa, opa! Esperem um segundo!|Que história é essa de demônio?
+5163 Você não é um demônio? Mas...|O senhor Haohmaru disse que o cara da loja de tecidos era...
+5164 Ah, isso de novo...
+5165 Bem, para ser sincero, há tempos rola um jogo lá em cima...|Ganhei uma bolada de uns jovens bem afobados...|Mesmo que... bem, eu tenha trapaceado.
+5166 Acho que me empolguei com tudo o que ganhei...|Fui pego... e, bem, aqui estou.|Desde então, só trabalho aqui...
+5167 Então... estão ouvindo?
+5168 Então... você não é um demônio?
+5169 Bem... tenho que voltar para a roupa suja...
+5170 Você vai desistir...?
+5171 Acho que esse cara não é o demônio...|Ou, ao menos, não é o que eu procuro...
+5172 Acho... acho que já vou indo.|Parece que o demônio não está por aqui.|Mas obrigado pela ajuda...
+5173 Fico lhe devendo...
+5174 Heh heh heh... se cuida, tá?
+5175 Pode deixar... Você também...
+5176 Enquanto isso...
+5177 Uuk uuk... (Cham Cham...)|Uup uuk uuk... (O demônio... morreu...)|Uuk uuk uuk uuk uup. (E cadê você...)
+5178 Uuk uuk... uup. (Quando vou ter meu corpo de volta?)|Uup uuk uuk uuk... (Logo, espero...)
+5179 Bem, no sul de Kyo... há algo suspeito perto do|Teatro Hashimoto... Talvez você deva olhar lá...?
+5180 Hã...!!
+5181 Psychoboo-ruga hikari hanachi Athenanosugata terashi dasuno
+5182 Sou Asamiya Athena! Sou uma Psycho Sold... não quer saber...|Sou uma ídola que canta e dança. Quem é você?
+5183 Sou Hisame Shizumaru. Ultimamente, eu só...
+5184 Ei... o que achou da música...?>Achei boa>Não gostei muito
+5185 Obrigada. Mas já estou meio cansada de cantar sozinha.|Ando pensando em achar uma parceira.|Você procura uma para mim?>Sim>Não
+5186 Hummm... Não me espanta. Precisa de mais gente além de mim...|Senão nunca vai ser a melhor música do mundo.
+5187 Hã, bem... (Melhor música do mundo...?)
+5188 Já sei!|Talvez seja bom cantar em grupo, para variar...|Você procura alguém para mim, Shizumaru?>Sim>Não
+5189 Procura? Obrigada!!
+5190 ... (Ah, bem...)
+5191 Ah, vai... por favooooor?>Sim>Não
+5192 Ache alguém logo...|Vou ir pensando em uns passos novos.
+5193 Hum? O que foi?
+5194 Ãh... bem, eu...
+5195 Ahh! É a Athena!|Fico pronta num instante! Espere lá fora, tá?
+5196 . . . . . . . . . . . . . . . . . . . . . . . .|Nossa, Nakoruru está demorando. O que será que houve...?
+5197 Ver como ela está?>Sim>Não
+5198 As meninas demoram um pouco para se arrumar...|Acho que vou esperar mais um pouco.
+5199 Senhorita Nakoruru...? Está tudo bem?
+5200 Mas o que é isto...? Ela está toda congelada...|O que pode ter feito isto...?
+5201 Hã, com licença...
+5202 Eu sou a Cham Cham, e este é o meu amigo, Pak Pak!
+5203 Sou Hisame Shizumaru.|Bem... hã... eu...
+5204 Hummm... Não entendi direito, mas eu gosto de cantar...
+5205 Parece divertido! Vou tentar!
+5206 Sério?! Então vamos ver a Athena...!
+5207 Será que isto vai dar certo...?|Ah, eu também tenho que ir...
+5208 Ah! O que é aquilo?!
+5209 O que foi, senhorita Cham Cham?
+5210 Ne... netariro... kuwakake...
+5211 Não... ela está coberta de gelo...
+5212 Que estranho...
+5213 Ah, bem... então vou procurar outra pessoa.
+5214 Já são duas pessoas...|Estranho... talvez eu deva falar com a Athena...
+5215 Ah, o que foi, Shizumaru?
+5216 Ãh... bem... eu...
+5217 O quê...? Nakoruru e Cham Cham foram atacadas?
+5218 . . . Não pode ser...?
+5219 Senhorita Athena...?
+5220 Ah, não é nada...|Você pode continuar procurando para mim...?
+5221 Você pode continuar procurando para mim...?
+5222 Hã... senhorita Rimururu, posso perguntar uma coisa?
+5223 Claro...!
+5224 Por que está tão animada?
+5225 Ah, hã, estou? Deve ser impressão sua.|O que você queria...?
+5226 Bem, na verdade... eu... hã...
+5227 Athena precisa de uma parceira?! Eu topo!!|Eu estava querendo mesmo!!
+5228 Haha... hahahaha...|Bem, então vamos voltar para onde a Athena está...
+5229 É, tá bom...
+5230 Tá... Entendi... Até mais, Shizumaru...
+5231 Que... coisa estranha... ah, bem... É melhor eu voltar.
+5232 Ah, Shizumaru! Muito obrigada por tudo o que fez...
+5233 Hã... senhorita Athena...
+5234 Bem... eu...
+5235 Senhorita Athenaaaa...!
+5236 Estou pronta...!
+5237 Muito bem, Rimururu! Até mais, Shizumaru...
+5238 Ah... tá... Ah, bem...
+5239 Bem-vindos, bem-vindoooos!|Obrigado por virem ao Teatro Hashimoto!!|A seguir, uma genuína superídola moderna!!|Asamiya Athena e a sua convidada muito fofa, ao vivo!|Senhoras e senhores... lá vamos nóóós!|Athena... e Rimururuuuu!
+5240 Sai kobo- ruga hikari hanachi
+5241 . . . . . . . . . . . .|Hummm... parece que há alguma resistência...
+5242 ...?! O que é isto que eu sinto?
+5243 Lá em cima!!
+5244 Rrrrooooooaaarrr!!!!
+5245 Aieeee!! É... é um monstro!!
+5246 Aieeeeee! Socorroooo!!
+5247 Isso é... um demônio?!
+5248 Rrrooooooaaarrrr!!
+5249 Estávamos à sua espera, monstro! É aqui que isto acaba!|Vamos, Rimururu! Me dê cobertura!

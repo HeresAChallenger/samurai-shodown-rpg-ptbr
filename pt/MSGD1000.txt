@@ -1,0 +1,112 @@
+0 Ouço vozes estranhas vindas do sul...|Você também ouve, Nakoruru?|Acho que algo está ferindo a floresta de Kamuy.
+1 Oh, Nakoruru... o que houve? Você parece tão aflita...|Tente se animar um pouco...
+2 Este frio repentino é mesmo muito estranho.|Parece que ele vem avançando lá do sul...|Será que alguma desgraça atingiu a Mãe Natureza?
+3 Esquentou um pouquinho nos últimos dias...|mas acho que a Mãe Natureza ainda está de luto.
+4 Que tempo esquisito... Sinto que algo sinistro está acontecendo.
+5 Para onde foi o Rametoku?|Entendi... Sinto muito, Nakoruru.|As coisas vão melhorar...
+6 A floresta de Kamuy está chorando. Você ouve, não é?|O que será que aconteceu?
+7 A floresta está gritando! Mas... de algum modo, parece triste...
+8 Tenho um mau pressentimento sobre tudo isto.|Há algo na floresta de Kamuy... Você não sente?
+9 Um vento vindo de muito longe trouxe uma voz...|uma voz de tristeza e ódio...|Você não sente? É o presságio de uma catástrofe que se aproxima.
+10 Mamãe disse que este frio é culpa de gente má...|Por isso não posso sair da aldeia. Por quê, Nakoruru?
+11 Ei, Nakoruru! Tem demônios de verdade fora da aldeia?|É perigoso sair?
+12 {7,c}Está mais frio do que nunca. Onde será que o papai está?*
+13 {6,0}Ele sentiu algo maligno na floresta e foi investigar.|{6,0}Deve ser por isso que o tempo anda tão ruim.*
+14 {7,c}Tomara que ele esteja bem... O que você acha, Nakoruru?*
+15 {6,0}Claro que está, Rimururu. Ele é um guerreiro de Kamuy.
+16 {7,10}Mas ele está demorando...
+17 {6,0}Ele pediu que esperássemos aqui. Não podemos sair.
+18 {6,0}Esse grito! É a Mamahaha?!
+19 {6,5}O que faz aqui?!*
+20 {7,10}Ei, o que é isso? Por que a Mamahaha voltou sozinha?|{7,10}E o papai? O que aconteceu com ele?!
+21 {6,0}O que é isto...?|{6,0}É a Chichiushi... a espada sagrada de Kamuy!
+22 {7,10}Não... não me diga que...*
+23 {6,5}Já chega, Rimururu!
+24 {7,10}Mas a Mamahaha deixou o mestre dela para trás...|{7,10}E ainda por cima trouxe a Chichiushi de volta...*
+25 {6,0}Deve haver algum engano!|{6,0}Tenho certeza de que ele está bem!
+26 {7,10}Na... Nakoruru...
+27 {6,0}Ele ainda está vivo... Tem que estar!
+28 Ah, não... A Mamahaha voltou? Hum...|Isso também me preocupa. Vá atrás de Rametoku...*{6,0}Sim, senhora...
+29 Ouço a voz da Mãe Natureza.|Ela concedeu a você sua força e sua proteção...
+30 Entendo... Rametoku voltou para os braços de Kamuy...|Você tem uma alma bondosa, Nakoruru...|Eu não pediria que você o sucedesse tão cedo...|Conserve essa bondade... e ouça sempre a voz da natureza.
+31 Nakoruru... você é a sacerdotisa escolhida da Mãe Natureza...|E a guerreira escolhida de Kamuy... Seja sempre forte.
+32 Você deve estar cansada. Que tal descansar um pouco?{2}Sim{3}Não{3}
+33 Então, boa noite...
+34 Está bem... mas não se esforce demais.
+35 Tome cuidado...
+36 Que Kamuy olhe por você e abençoe a sua jornada!*
+37 {7,c}Papai...|{7,c}Eu não sei o que fazer...
+38 {7,10}Nakoruru, eu vou com você!*
+39 {6,5}Não, Rimururu... você precisa ficar aqui com a vovó.|{6,1}Por favor, entenda...
+40 {7,10}Mas... mas eu...|{7,c}Está bem.
+41 {7,c}Ele não pode estar morto... por favor...|Prometa que ele não morreu...
+42 Escute a voz de Kamuy, Nakoruru.|A Mãe Natureza sempre estará ao seu lado para lhe dar forças.
+43 Oh, vocês são viajantes?|É raro alguém de fora aparecer por aqui.
+44 Oh, Nakoruru! Você voltou! Conte para nós como foi a viagem.
+45 Ora, se não é a Nakoruru! Você está com ótima aparência...|Por favor, conte as suas aventuras para nós.
+46 Bem-vindos a Kamuy Kotan. A viagem deve ter sido bem fria.|Já viram o campo de treinamento a leste da aldeia?
+47 Ah, Nakoruru... como você ficou corajosa.|Já foi ao campo de treinamento a leste da aldeia?
+48 Ora, se não é a Nakoruru! Você virou uma grande guerreira!
+49 Vocês não sentem frio com essas roupas tão finas?
+50 Nakoruru... seus amigos deviam ter vindo mais agasalhados.|Você não avisou?*
+51 Hein?____Nakoruru!|Você voltou!*
+52 Minha nossa... é raro termos visitas na aldeia...*
+53 Ah, oi, Nakoruru. Essas pessoas são suas amigas?*
+54 Ah, oi, Nakoruru. Como você está?|Que tal parar um pouco e descansar?*
+55 Bem-vindo, viajante. Se veio tão ao norte para treinar...|talvez queira procurar mais a leste.*
+56 Vocês devem estar com frio. Fiquem e descansem um pouco.*
+57 Hum? Pelas florestas! Se não é a Nakoruru!|Você está ótima!*
+58 O que os traz à nossa aldeia?*
+59 Que bom que voltou, Nakoruru! Parece que você mudou muito...*
+60 Ei, é a Nakoruru! Essas pessoas são suas amigas?
+61 Ah, Nakoruru... você está com ótima aparência.*
+62 Você sabe o que deve fazer, Nakoruru...|Agora vá e cumpra a sua missão.*
+63 Não há tempo para ficar parada em dúvida...|Acredite em si mesma e vá!*
+64 Então Rimururu foi mesmo para Edo, como eu suspeitava...|Que preocupação... mas acho que, no fim, deu tudo certo.*
+65 Nakoruru!!|Ah... então você estava com a sua irmã, Rimururu.*
+66 Não há mais nada a dizer, Nakoruru... siga o seu destino.|E você, Rimururu... obedeça à sua irmã em tudo.|Cumpram a sua missão!*
+67 Vão, Nakoruru e Rimururu! A Mãe Natureza está com vocês!*
+68 O que será que os traz a um lugar tão frio?|Treinamento? Nesse caso, tentem um pouco mais a leste.*
+69 Devemos muito à minha neta, Nakoruru...|Nossa aldeia é pequena, mas sintam-se em casa.*
+70 Devemos muito à minha neta, Rimururu...|Nossa aldeia é pequena, mas sintam-se em casa.*
+71 Devemos muito às minhas duas netas...|Elas ainda são inexperientes. Por favor, cuidem delas.|Nossa aldeia é pequena, mas sintam-se em casa.*
+72 A bênção de Kamuy está com quem enfrenta o mal!*
+73 Ah, quanto tempo...|Sei que a sua luta tem sido dura, Nakoruru, mas|tudo é pela harmonia da Mãe Natureza...|Ah, sim... já foram ao campo de treinamento, a leste?*
+74 Por que não descansam aqui por hoje?{2}Sim{3}Não{3}
+75 Então, durmam bem.*
+76 Não se esforcem demais...*
+77 Já foram ao campo de treinamento a leste da aldeia?*
+78 Não chore a morte de Rametoku, Nakoruru...|O espírito dele estará sempre ao seu lado.
+79 Estou impressionado. Vir a uma aldeia tão distante...|A viagem não deve ter sido nada fácil.
+80 Pelo brilho nos seus olhos, Nakoruru...|você se tornou uma verdadeira guerreira.*
+81 Ah, olá, Nakoruru.|Veja que belo exemplo você se tornou para o nosso povo...*
+82 Querem passar a noite na Pousada Reushi?|{5,0} GP por noite.{2}Sim{3}Não{3}
+83 Então, durmam bem...
+84 Sinto muito, mas o dinheiro não é suficiente...
+85 {6,0}Shikuruu?
+86 {6,1}O que foi? Você também quer vir comigo?
+87 {6,0}Bem, não posso levar vocês dois...|{6,0}Um de vocês precisa ficar e proteger a aldeia.{2}Levar Mamahaha{3}Levar Shikuruu{3}
+88 {6,0}Desculpe, Shikuruu... Preciso de você aqui, está bem?
+89 {6,1}Está bem... venha cá.|{6,1}Desculpe, Mamahaha. Cuide da aldeia por mim!
+90 {6,0}Mamahaha!*
+91 {6,1}Obrigada... você também quer vir comigo?*
+92 {7,c}Ei...! Por que a gente não vai se encontrar com ele?
+93 {6,0}Desculpe, Mamahaha... Preciso de você aqui, está bem?*
+94 {6,1}Está bem... venha cá.|{6,1}Desculpe, Shikuruu. Cuide da aldeia por mim!
+95 Quiiiii!*
+96 Grr...*
+108 Oh... Nakoruru? O que posso fazer por você, querida?|Se quer dormir, não devia estar na sua própria casa?|Mas... bem, negócios são negócios, afinal...
+109 Nakoruru, se está voltando de Edo, por que ficar aqui?|A sua casa não fica longe... mas, se é o que você quer...
+110 Olá, Nakoruru.|Não quer ficar na sua própria casa? Tudo bem, então...
+111 Olá, Rimururu.|Não quer ficar na sua própria casa? Tudo bem, então...
+112 Olá, Nakoruru...|E ainda trouxe a Rimururu!|Não querem ficar na sua própria casa? Tudo bem, então...
+113 Bem-vindos à nossa aldeia, depois de tão longa viagem!
+114 Entendi. Então, até mais tarde.
+115 Que Kamuy olhe por vocês!
+116 Que tal descansarem por hoje?{2}Sim{3}Não{3}
+117 Nakoruru! Rimururu! Que bom que voltaram!|Vocês duas ficaram bem mais valentes desde a última vez.*
+118 Oh, Nakoruru! E a Rimururu! Essa pessoa é amiga de vocês?
+119 Oh, Rimururu! Esses dois são seus amigos?
+120 Devido a sinais de presença demoníaca, está proibido|entrar na floresta a sudoeste.~~~~~~~~~~~~- Rametoku
+121 Devido à atividade demoníaca, os navios que usam|o porto ao sul só viajam de e para Edo.
+122 Bem-vindos a Kamuy Kotan.|O campo de treinamento fica na praia, duas montanhas a leste.
