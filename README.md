@@ -38,7 +38,7 @@ Por isso, salve com frequência e em mais de um espaço.
 
 Você precisa da sua própria cópia do jogo **já com a tradução para o inglês 1.10**. O arquivo usado é o **Track 01 (.bin)**, com 286.722.912 bytes (CRC32 `7ab83e03`). **Este repositório não contém o jogo nem a BIOS**, e pedidos deles serão fechados. A versão japonesa original e a inglesa 1.0 não servem.
 
-1. Baixe [o aplicador](aplicador/samurai-rpg-ptbr-aplicador.html) (na página do arquivo, use o botão "Download raw file") e abra no navegador, em um computador.
+1. Baixe o pacote na página de [releases](../../releases), descompacte e abra `samurai-rpg-ptbr-aplicador.html` no navegador, em um computador.
 2. Escolha o Track 01 da versão em inglês 1.10. Tudo acontece no seu computador e nada é enviado.
 3. Baixe o Track 01 novo e coloque numa **cópia** da pasta do jogo, no lugar do antigo e com o mesmo nome. As outras faixas e o `.cue` continuam iguais.
 4. Se usa `.chd`, gere o arquivo de novo a partir dessa pasta.
